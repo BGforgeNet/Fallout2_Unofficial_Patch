@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:10+0000\n"
-"PO-Revision-Date: 2026-12-01 17:36+0000\n"
+"PO-Revision-Date: 2026-12-01 17:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -31363,23 +31363,23 @@ msgstr "Ta vad du vill."
 
 #: dialog/ecfrmwfe.msg:108 dialog/echomwfe.msg:208
 msgid "Please, don't kill me."
-msgstr ""
+msgstr "Snälla, döda mig inte."
 
 #: dialog/ecfrmwfe.msg:109 dialog/echomwfe.msg:209
 msgid "I hated farming anyway."
-msgstr ""
+msgstr "Jag hatade jordbruk ändå."
 
 #: dialog/ecfrmwfe.msg:110
 msgid "Please don't burn the house down."
-msgstr ""
+msgstr "Snälla, bränn inte ner huset."
 
 #: dialog/ecfshrmn.msg:100
 msgid "You see a Fisherman."
-msgstr ""
+msgstr "Du ser en fiskare."
 
 #: dialog/ecfshrmn.msg:101
 msgid "You are just in time to witness the blessings of the Goddess of the Sea."
-msgstr ""
+msgstr "Du hinner precis i tid för att bevittna havsgudinnans välsignelser."
 
 #: dialog/ecfshrmn.msg:104
 msgid ""
