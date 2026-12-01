@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:10+0000\n"
-"PO-Revision-Date: 2026-11-27 11:38+0000\n"
+"PO-Revision-Date: 2026-12-01 15:10+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -21597,7 +21597,7 @@ msgstr ""
 
 #: dialog/dcmetzge.msg:222
 msgid "You just going to stand there or are you going to say something?"
-msgstr ""
+msgstr "Ska du bara stå där, eller tänker du säga något?"
 
 #: dialog/dcmetzge.msg:223
 msgid "Speak up. I don't have all day for this crap."
