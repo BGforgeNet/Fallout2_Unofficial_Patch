@@ -6,6 +6,6 @@
 {105}{}{Döda mig inte.}
 {106}{}{Jag har fått nog.}
 {107}{}{Ta vad du vill.}
-{108}{}{Please, don't kill me.}
-{109}{}{I hated farming anyway.}
-{110}{}{Please don't burn the house down.}
+{108}{}{Snälla, döda mig inte.}
+{109}{}{Jag hatade jordbruk ändå.}
+{110}{}{Snälla, bränn inte ner huset.}

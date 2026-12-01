@@ -9,7 +9,7 @@
 {205}{}{Döda mig inte.}
 {206}{}{Jag har fått nog.}
 {207}{}{Ta vad du vill.}
-{208}{}{Please, don't kill me.}
-{209}{}{I hated farming anyway.}
+{208}{}{Snälla, döda mig inte.}
+{209}{}{Jag hatade jordbruk ändå.}
 {210}{}{Please, don't burn the house down.}
 {220}{}{Don't bother me.}
