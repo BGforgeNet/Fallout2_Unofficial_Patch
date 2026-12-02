@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:10+0000\n"
-"PO-Revision-Date: 2026-12-01 18:38+0000\n"
+"PO-Revision-Date: 2026-12-02 21:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -2599,7 +2599,7 @@ msgstr "Du ser en ung man med stora muskler och en mycket självsäker utstråln
 
 #: dialog/acklint.msg:103
 msgid "Good day to you, "
-msgstr "God dag på dig,"
+msgstr "God dag på dig, "
 
 #: dialog/acklint.msg:104
 msgid ". You have not completed the trial of the Elder and may not pass."
@@ -2628,7 +2628,7 @@ msgstr "Visst, nu ska jag göra prövningen."
 
 #: dialog/acklint.msg:109
 msgid "(sigh) "
-msgstr "(suck)"
+msgstr "(suck) "
 
 #: dialog/acklint.msg:110
 msgid ". You go temple. You take test. You not come back here until take test. Obey Elder. Go!"
@@ -2808,7 +2808,9 @@ msgstr ""
 
 #: dialog/acmorlis.msg:154
 msgid "Well... Oh, very well. Here is the flint. I wish you a safe journey, child. "
-msgstr "Jaha... Åh, mycket bra. Här är flintan. Jag önskar dig en säker resa, mitt barn."
+msgstr ""
+"Jaha... Åh, mycket bra. Här är flintan. Jag önskar dig en säker resa, mitt "
+"barn. "
 
 #: dialog/acmorlis.msg:155
 msgid "No, I don't. Now stop wasting my time and get out of here!"
@@ -2852,7 +2854,7 @@ msgstr "Så, mitt barn. Ännu en gång står du framför mig. Är du tomhänt ä
 
 #: dialog/acmorlis.msg:212
 msgid "Listen, "
-msgstr "Lyssna,"
+msgstr "Lyssna, "
 
 #: dialog/acmorlis.msg:213
 msgid ". People are dying, cattle are dying, and crops are failing. Everyone is either hungry, sick, or both. Our time draws near. If you do not find the GECK soon, we are doomed. Do you understand me?"
@@ -3485,8 +3487,9 @@ msgid ""
 "Chosen One! Please tell me that you have completed your quest. Our village is dying, and so\n"
 " are our people. "
 msgstr ""
-"Utvalde! Snälla, säg att du har slutfört ditt uppdrag. Vår by håller på att dö, och så\n"
-" gör vårt folk."
+"Utvalde! Snälla, säg att du har slutfört ditt uppdrag. Vår by håller på att "
+"dö, och så\n"
+" gör vårt folk. "
 
 #: dialog/acmynoc.msg:419
 msgid "No, me still look."
@@ -3938,7 +3941,7 @@ msgstr "Du ser Cameron."
 
 #: dialog/actemvil.msg:103 dialog/ncsalvat.msg:640
 msgid "Greetings, "
-msgstr "Hälsningar,"
+msgstr "Hälsningar, "
 
 #: dialog/actemvil.msg:104
 msgid ""
@@ -4134,7 +4137,7 @@ msgstr "Okej, då. Återvänd och säg till när du är redo för din utmaning."
 
 #: dialog/actemvil.msg:139
 msgid "Are you ready for your challenge, "
-msgstr "Är du redo för din utmaning,"
+msgstr "Är du redo för din utmaning, "
 
 #: dialog/actemvil.msg:140 dialog/dcmetzge.msg:1361 dialog/dcmetzge.msg:1365
 #: dialog/ecbridge.msg:112 dialog/ecmobstr.msg:107 dialog/ecmobstr.msg:110
@@ -4910,8 +4913,9 @@ msgid ""
 "The holy Thirteen? I cannot help you. Only the Vault Dweller knew. His tales have\n"
 " the sound of a perilous journey. "
 msgstr ""
-"Det heliga Tretton? Jag kan inte hjälpa dig. Bara Valvinvånaren visste. Hans berättelser har\n"
-" toner av en farofylld resa."
+"Det heliga Tretton? Jag kan inte hjälpa dig. Bara Valvinvånaren visste. Hans "
+"berättelser har\n"
+" toner av en farofylld resa. "
 
 #: dialog/ahelder.msg:150
 msgid "I see. There is much I need to know."
@@ -5479,7 +5483,7 @@ msgstr "Tid kan varken slösas bort eller sparas - den måste alltid vara nu. De
 
 #: dialog/ahhakun.msg:157
 msgid "Uh, right. Like I said, I've got to go. Goodbye. "
-msgstr "Ja, just det. Som jag sa, jag måste gå. Hej då."
+msgstr "Ja, just det. Som jag sa, jag måste gå. Hej då. "
 
 #: dialog/ahhakun.msg:158
 msgid "You know, talking to you makes me wonder about that time can't be wasted idea. I'm outta here. "
@@ -12852,8 +12856,9 @@ msgid ""
 "He's got some kind of insignia on his chest that different from any of the others you've seen\n"
 " around here. "
 msgstr ""
-"Han har något slags märke på bröstet som skiljer sig från alla andra du sett\n"
-" häromkring."
+"Han har något slags märke på bröstet som skiljer sig från alla andra du "
+"sett\n"
+" häromkring. "
 
 #: dialog/ccmaster.msg:103
 msgid "<Skzzzt-spork> -the armory!"
@@ -40188,59 +40193,61 @@ msgstr ""
 
 #: dialog/fckenlee.msg:119
 msgid "Dood day!"
-msgstr ""
+msgstr "Dod dag!"
 
 #: dialog/fckenlee.msg:120
 msgid "I am Ken Lee. I am the advisor to the Emperor of the Shi. I bring forth the wisdom of the Emperor. And who are you?"
 msgstr ""
+"Jag heter Ken Lee. Jag är rådgivare åt Shi-kejsaren. Jag förmedlar Kejsarens "
+"visdom. Och vem är du?"
 
 #: dialog/fckenlee.msg:121
 msgid "I'd like to see the Emperor."
-msgstr ""
+msgstr "Jag skulle vilja träffa Kejsaren."
 
 #: dialog/fckenlee.msg:122
 msgid "I am"
-msgstr ""
+msgstr "Jag är"
 
 #: dialog/fckenlee.msg:123
 msgid "You sound like an overgrown flunky to me."
-msgstr ""
+msgstr "Du låter som en övervuxen lakej i mina öron."
 
 #: dialog/fckenlee.msg:124
 msgid "No one important. Goodbye."
-msgstr ""
+msgstr "Ingen viktig. Hej då."
 
 #: dialog/fckenlee.msg:125
 msgid "This is the Steel Palace of the Emperor. This is the heart of Shi-town."
-msgstr ""
+msgstr "Detta är Kejsarens Stålpalats. Detta är hjärtat av Shi-staden."
 
 #: dialog/fckenlee.msg:126
 msgid "And where is the Emperor?"
-msgstr ""
+msgstr "Och var är Kejsaren?"
 
 #: dialog/fckenlee.msg:127
 msgid "What sort of research do you do here?"
-msgstr ""
+msgstr "Vilken typ av forskning bedriver ni här?"
 
 #: dialog/fckenlee.msg:128
 msgid "What's the history of the place?"
-msgstr ""
+msgstr "Hur ser platsens historia ut?"
 
 #: dialog/fckenlee.msg:129
 msgid "I see. So long."
-msgstr ""
+msgstr "Jag förstår. Vi ses."
 
 #: dialog/fckenlee.msg:130
 msgid "If you wish to see the Emperor then you must give me your own name."
-msgstr ""
+msgstr "Om du vill träffa Kejsaren måste du uppge ditt eget namn för mig."
 
 #: dialog/fckenlee.msg:131
 msgid "Oh. Right. I'm"
-msgstr ""
+msgstr "Åh. Visst. Jag är"
 
 #: dialog/fckenlee.msg:132
 msgid "Sure. My name is"
-msgstr ""
+msgstr "Visst. Jag heter"
 
 #: dialog/fckenlee.msg:135
 msgid "Not everyone is granted a chance to see the Emperor. You must first prove your worth. Are you willing to prove yours?"
@@ -40292,15 +40299,15 @@ msgstr ""
 
 #: dialog/fckenlee.msg:154
 msgid "No. My real name is"
-msgstr ""
+msgstr "Nej. Mitt riktiga namn är"
 
 #: dialog/fckenlee.msg:155
 msgid "It's all the name you need, old man."
-msgstr ""
+msgstr "Det är allt du behöver veta om namnet, gamle man."
 
 #: dialog/fckenlee.msg:156
 msgid "That will be quite impossible. Good day."
-msgstr ""
+msgstr "Det kommer att vara helt omöjligt. Ha en trevlig dag."
 
 #: dialog/fckenlee.msg:158
 msgid "Surely you must give me more credit than that. I know how the \"biz\" works. I have traveled to New Reno before."
@@ -161758,7 +161765,8 @@ msgstr "Jag har hört att de gör hemska saker mot slavarna i New Reno."
 
 #: dialog/vcslav2.msg:143 dialog/vcslave.msg:143
 msgid "The Citizens brought my entire tribe inside the City to serve as servants. "
-msgstr "Medborgarna tog med sig hela min stam in i staden för att tjäna som tjänare."
+msgstr ""
+"Medborgarna tog med sig hela min stam in i staden för att tjäna som tjänare. "
 
 #: dialog/vcslav2.msg:144 dialog/vcslave.msg:144
 msgid "The Citizens brought me in out of the wastes and taught me to read."
@@ -175146,18 +175154,14 @@ msgid "blinded"
 msgstr ""
 
 #: game/combat.msg:257
-#, fuzzy
-#| msgid "Me kill!"
 msgctxt "female_pc"
 msgid "were killed"
-msgstr "Jag döda!"
+msgstr "dödades"
 
 #: game/combat.msg:258
-#, fuzzy
-#| msgid "Shit!"
 msgctxt "female_pc"
 msgid "hit"
-msgstr "Skit!"
+msgstr "träff"
 
 #: game/combat.msg:261
 msgctxt "female_pc"
@@ -175309,18 +175313,14 @@ msgid "blinded"
 msgstr ""
 
 #: game/combat.msg:407
-#, fuzzy
-#| msgid " kill!"
 msgctxt "female_npc"
 msgid "was killed"
-msgstr " döda!"
+msgstr "dödades"
 
 #: game/combat.msg:408
-#, fuzzy
-#| msgid "Shit!"
 msgctxt "female_npc"
 msgid "hit"
-msgstr "Skit!"
+msgstr "träff"
 
 #: game/combat.msg:411
 msgid "had her armor bypassed"
