@@ -5,6 +5,12 @@
 1. Killap has made a lot of changes for RP, that complicates maintenance a lot. Converging them back is not a top priority, but a priority. The ultimate goal is to be able to compile both UPU and RPU from the same source, using just an extra define. While it might never be achieved, it's worth to strive for.
 1. Reaction system fix/restoration. [Reaction](https://github.com/BGforgeNet/Fallout2_Unofficial_Patch/issues/4) was never properly implemented. It's unclear if it's worth changing. It may have drastic effect on gameplay. On the other hand, if it's not going to have a noticeable effect, then why bother?
 
+### Build
+
+`extra/full.sh` builds and packages the mod on Linux, as CI does. The installer step (`extra/package/inno.sh`) runs
+the Inno Setup compiler from the container image pinned as `INNO_IMAGE` in `extra/env.sh`. That image runs the compiler
+under Wine, because Inno Setup is a Windows program; no other build step uses Wine.
+
 ### Formatting
 
 1. Fallout's code mostly uses uncommon 3-space indentation. It can be changed to a more common 4-space.

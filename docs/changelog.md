@@ -43,7 +43,7 @@ Sometimes UPU or RPU may be updated independently, which is why you might see ga
 
 ### General
 
-- Sfall updated to 4.5.1.
+- Sfall updated to 4.5.2.
 - Doors and containers are now reliably closed and locked on map entry, so they can no longer end up ["locked open"](https://github.com/BGforgeNet/Fallout2_Restoration_Project/issues/381).
 - Crowbar [nerf](https://github.com/BGforgeNet/Fallout2_Unofficial_Patch/issues/101): characters with Strength 3 or less cannot pry anything open, and metal doors can no longer be pried open. Lock messages now consistently say "bust the lock off".
 - Scripted skill increases (trainers and the like) now add at least the intended amount to tagged skills, which the game could only raise in even steps.
