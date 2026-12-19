@@ -243617,8 +243617,6 @@ msgstr "Skladiště"
 msgid "Interior"
 msgstr "Vnitřek"
 
-#, fuzzy
-#| msgid "was killed"
 msgctxt "female"
 msgid "was killed"
 msgstr "byl zabit"

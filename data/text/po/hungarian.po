@@ -44235,16 +44235,10 @@ msgstr "Ez remek, de ki az a személy Menedékvárosban, aki egyáltalán kezéb
 
 #: dialog/gcbrain.msg:283
 msgid ""
-"Why don't you talk to that old windbag, that stinking sack Festus, in the "
-"power plant and\n"
-" see if he can dredge some useful information out of his rotting skull. He "
-"may know of a means of optimizing the power plant.\n"
+"Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and\n"
+" see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.\n"
 " I'll let our comrades here in Gecko know of your mission."
-msgstr ""
-"Az erőműben van egy vén trotli, egy büdösbogár, úgy hívják Festus. Beszélj "
-"vele, hátha megerőlteti azt a tök fejét és kiráncigál belőle néhány "
-"használható információt. Lehet, hogy tudja az erőmű optimalizálásának "
-"részleteit. Gekkóbeli társaim mind tudni fognak küldetésedről."
+msgstr "Az erőműben van egy vén trotli, egy büdösbogár, úgy hívják Festus. Beszélj vele, hátha megerőlteti azt a tök fejét és kiráncigál belőle néhány használható információt. Lehet, hogy tudja az erőmű optimalizálásának részleteit. Gekkóbeli társaim mind tudni fognak küldetésedről."
 
 #: dialog/gcbrain.msg:284
 msgid "That sounds like a good idea. Goodbye."
@@ -53301,12 +53295,8 @@ msgid "Download."
 msgstr "Letöltés."
 
 #: dialog/gsterm.msg:220
-msgid ""
-"Uplink with central PoseidoNet initiated. Enter Primary Security Access Code "
-"Sequence: 70Y644, 008Z21, 9X7299, A46123."
-msgstr ""
-"Kapcsolódás a PoseidoNetre... Kérem, adja meg az elsődleges biztonsági "
-"kódsort: 70Y644, 008Z21, 9X7299, A46123."
+msgid "Uplink with central PoseidoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123."
+msgstr "Kapcsolódás a PoseidoNetre... Kérem, adja meg az elsődleges biztonsági kódsort: 70Y644, 008Z21, 9X7299, A46123."
 
 #: dialog/gsterm.msg:221 dialog/gsterm.msg:311 dialog/gsterm.msg:321
 msgid "70Y644"
@@ -77006,33 +76996,16 @@ msgid "You take good care of my nephew."
 msgstr "Bánjon jól a gyermekemmel."
 
 #: dialog/mcgrisha.msg:1228
-#| msgid ""
-#| "Boy, don’t even try to explain this. I don’t want to hear it. I’m gonna get "
-#| "the preacher, make\n"
-#| " this all lawful like, and you will leave and take my son with you when you "
-#| "go."
 msgid ""
-"Boy, don't even try to explain this. I don't want to hear it. I'm gonna get "
-"the preacher, make\n"
-" this all lawful like, and you will leave and take my nephew with you when "
-"you go."
-msgstr ""
-"Fiú, ne is próbáld megmagyarázni. Nem akarom hallani. Hívatom a plébánost, "
-"törvényes keretet adunk a dolognak, és ha elmész, magaddal viszed az "
-"unokaöcsémet."
+"Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make\n"
+" this all lawful like, and you will leave and take my nephew with you when you go."
+msgstr "Fiú, ne is próbáld megmagyarázni. Nem akarom hallani. Hívatom a plébánost, törvényes keretet adunk a dolognak, és ha elmész, magaddal viszed az unokaöcsémet."
 
 #: dialog/mcgrisha.msg:1229
-#| msgid ""
-#| "I can’t say I’m not just a little turned on by this, but I can’t have her "
-#| "living in this house\n"
-#| " now that I’ve seen it. You two are going to have to get hitched and leave."
 msgid ""
-"I can't say I'm not just a little turned on by this, but I've got to do what "
-"Grisham would've\n"
+"I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've\n"
 " wanted. You two are going to have to get hitched and leave."
-msgstr ""
-"Nem mondanám, hogy nem izgat fel egy kicsit a dolog, de azt kell tennem, "
-"amit Grisham akart volna. Ti ketten összeházasodtok, aztán elmentek."
+msgstr "Nem mondanám, hogy nem izgat fel egy kicsit a dolog, de azt kell tennem, amit Grisham akart volna. Ti ketten összeházasodtok, aztán elmentek."
 
 #: dialog/mcgrisha.msg:1230
 #, fuzzy
@@ -89489,12 +89462,8 @@ msgid "We ain't interested in ghoul pictures. Get him outta here."
 msgstr "Ghoulos filmet nem csinálunk! Vidd ki innen azonnal!"
 
 #: dialog/nccorbro.msg:302
-msgid ""
-"*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here "
-"before I pass out."
-msgstr ""
-"Atyám, ez a ghoul úgy bűzlik, mint a pöcegödör! Hozzatok egy légfrissítőt, "
-"mert rögtön beájulok!"
+msgid "*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out."
+msgstr "Atyám, ez a ghoul úgy bűzlik, mint a pöcegödör! Hozzatok egy légfrissítőt, mert rögtön beájulok!"
 
 #: dialog/nccorbro.msg:310
 msgid "Well, the lighting is all off..."
@@ -95951,15 +95920,9 @@ msgstr "Hol van a vadászterülete?"
 
 #: dialog/ncjules.msg:925
 msgid ""
-"He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, "
-"so don't go paying a visit unless you got REAL\n"
-" business with him. (Smiles evilly.) And keep yer business away from his "
-"wife. AND his daughter."
-msgstr ""
-"A 2. utcában lévő Shark klubban szokta elütni az időt. Egy rakás őr veszi "
-"körül, szóval ha nincs igazi üzleti ügyed vele, ne nagyon szaglássz náluk. ("
-"Gonosz módon vigyorog.) És az üzleti dolgokat tartsd távol a feleségétől... "
-"na meg a lányától."
+"He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL\n"
+" business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter."
+msgstr "A 2. utcában lévő Shark klubban szokta elütni az időt. Egy rakás őr veszi körül, szóval ha nincs igazi üzleti ügyed vele, ne nagyon szaglássz náluk. (Gonosz módon vigyorog.) És az üzleti dolgokat tartsd távol a feleségétől... na meg a lányától."
 
 #: dialog/ncjules.msg:926
 msgid "Uh, business?"
@@ -101740,14 +101703,9 @@ msgstr "Nem hinném, hogy tudnék segíteni, Lloyd. Szerintem felejtsük el, hog
 
 #: dialog/nclloyd.msg:405
 msgid ""
-"Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of "
-"town. Escort me\n"
-" to the Golgotha plain to the south, and I can pay you some chips for your "
-"trouble."
-msgstr ""
-"Hmmmm... elég jól felszereltnek tűnsz, hogy akár testőr is lehess. Segíts "
-"kijutnom a városból! Vezess el, kérlek, a délen fekvő Golgota mezőhöz, és "
-"kapsz tőlem némi pénzt a fáradozásodért!"
+"Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me\n"
+" to the Golgotha plain to the south, and I can pay you some chips for your trouble."
+msgstr "Hmmmm... elég jól felszereltnek tűnsz, hogy akár testőr is lehess. Segíts kijutnom a városból! Vezess el, kérlek, a délen fekvő Golgota mezőhöz, és kapsz tőlem némi pénzt a fáradozásodért!"
 
 #: dialog/nclloyd.msg:407
 msgid "Done. Let's go. (Follow him.)"
@@ -110119,12 +110077,9 @@ msgstr "Megyek... ::aztán magadban hozzáteszed:: kopasz kurva."
 
 #: dialog/ncresear.msg:345
 msgid ""
-"Hmmmm. All right then. Let me give you a run-down on what we do here: we "
-"test the effects and potency of a methamphetamine\n"
+"Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine\n"
 " called Jet."
-msgstr ""
-"Hmmmm. Jól van. Hadd vázoljam, mit is csinálunk itt. Egy Jetnek nevezett "
-"metamfetamin hatásait és hatékonyságát vizsgáljuk."
+msgstr "Hmmmm. Jól van. Hadd vázoljam, mit is csinálunk itt. Egy Jetnek nevezett metamfetamin hatásait és hatékonyságát vizsgáljuk."
 
 #: dialog/ncresear.msg:346
 msgid "I see. And how is the research coming?"
@@ -110269,12 +110224,8 @@ msgid ""
 msgstr "Ó, annyira azért nem vagyok elfoglalt... heh... mindegy, épp eléggé elfoglalt vagyok. Úgy értem, főleg drogteszteket végzünk és néhanapján van egy-két megkergült rabszolgánk..."
 
 #: dialog/ncresear.msg:446
-msgid ""
-"Doesn't purposely injecting experimental methamphetamines into enslaved "
-"humans make you question your basic humanity?"
-msgstr ""
-"A kísérleti metamfetamin rabszolgasorba hajtott emberi lényekbe való "
-"szándékos injektálása nem kérdőjelezi meg az alapvető emberiességét?"
+msgid "Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?"
+msgstr "A kísérleti metamfetamin rabszolgasorba hajtott emberi lényekbe való szándékos injektálása nem kérdőjelezi meg az alapvető emberiességét?"
 
 #: dialog/ncresear.msg:447
 msgid "Wow. That sounds dangerous. You ever get hurt? Do you have many patient fatalities?"
@@ -117576,7 +117527,6 @@ msgid "Bad Mojo"
 msgstr "Rossz Mojó"
 
 #: dialog/newr1.msg:465
-#| msgid "Tank"
 msgctxt "made_man_name"
 msgid "Tank"
 msgstr "Tank"
@@ -162417,7 +162367,6 @@ msgid "Well, if you had access to our Vault Central Computer, you might be able 
 msgstr "Én a helyedben a Menedék Központi Számítógépében keresném, az majd talán kiadja a koordinátákat. Sajnos oda csak Polgárok léphetnek be."
 
 #: dialog/vcrandal.msg:146
-#| msgid "Tanks"
 msgctxt "low_iq_thank_you"
 msgid "Tanks"
 msgstr "Kösz."
@@ -169311,9 +169260,7 @@ msgid ""
 "The reason for brahmin having two heads is due to\n"
 " early exposure of radiation to what used to be called a\n"
 " cow."
-msgstr ""
-"A tehenek ki voltak téve a sugárzás káros hatásainak, ezért egyel több fejük "
-"nőtt. Így lett a tehenekből brahmin."
+msgstr "A tehenek ki voltak téve a sugárzás káros hatásainak, ezért egyel több fejük nőtt. Így lett a tehenekből brahmin."
 
 #: dialog/zcbrahmn.msg:104
 msgid ""
@@ -177473,55 +177420,46 @@ msgid "peppered with fragments"
 msgstr "beterítettek a repeszek"
 
 #: game/combat.msg:250
-#| msgid "knocked out"
 msgctxt "female_pc"
 msgid "knocked out"
 msgstr "kiütött"
 
 #: game/combat.msg:251
-#| msgid "knocked down"
 msgctxt "female_pc"
 msgid "knocked down"
 msgstr "padlóra küldött"
 
 #: game/combat.msg:252
-#| msgid "crippled your left leg"
 msgctxt "female_pc"
 msgid "crippled your left leg"
 msgstr "szétroncsolta a bal lábad"
 
 #: game/combat.msg:253
-#| msgid "crippled your right leg"
 msgctxt "female_pc"
 msgid "crippled your right leg"
 msgstr "szétroncsolta a jobb lábad"
 
 #: game/combat.msg:254
-#| msgid "crippled your left arm"
 msgctxt "female_pc"
 msgid "crippled your left arm"
 msgstr "szétroncsolta a bal kezed"
 
 #: game/combat.msg:255
-#| msgid "crippled your right arm"
 msgctxt "female_pc"
 msgid "crippled your right arm"
 msgstr "szétroncsolta a jobb kezed"
 
 #: game/combat.msg:256
-#| msgid "blinded"
 msgctxt "female_pc"
 msgid "blinded"
 msgstr "megvakított"
 
 #: game/combat.msg:257
-#| msgid "were killed"
 msgctxt "female_pc"
 msgid "were killed"
 msgstr "végzett veled"
 
 #: game/combat.msg:258
-#| msgid "hit"
 msgctxt "female_pc"
 msgid "hit"
 msgstr "eltalált"
@@ -177532,13 +177470,11 @@ msgid "on fire"
 msgstr "égsz"
 
 #: game/combat.msg:261
-#| msgid "had your armor bypassed"
 msgctxt "female_pc"
 msgid "had your armor bypassed"
 msgstr "átütötte a páncélzatodat"
 
 #: game/combat.msg:262
-#| msgid "your weapon exploded"
 msgctxt "female_pc"
 msgid "your weapon exploded"
 msgstr "felrobbant a fegyvered"
@@ -177558,49 +177494,41 @@ msgid "dropped your weapon"
 msgstr "Használd a legjobb fegyvered!"
 
 #: game/combat.msg:265
-#| msgid "lost your next turn"
 msgctxt "female_pc"
 msgid "lost your next turn"
 msgstr "kimaradsz a következő körből"
 
 #: game/combat.msg:266
-#| msgid "hit yourself"
 msgctxt "female_pc"
 msgid "hit yourself"
 msgstr "eltaláltad magad"
 
 #: game/combat.msg:267
-#| msgid "lost the rest of your ammo"
 msgctxt "female_pc"
 msgid "lost the rest of your ammo"
 msgstr "elvesztetted a maradék muníciód"
 
 #: game/combat.msg:268
-#| msgid "fired a dud shot"
 msgctxt "female_pc"
 msgid "fired a dud shot"
 msgstr "csütörtököt mondott a fegyvered"
 
 #: game/combat.msg:269
-#| msgid "hurt yourself"
 msgctxt "female_pc"
 msgid "hurt yourself"
 msgstr "megsebezted magad"
 
 #: game/combat.msg:270
-#| msgid "hit randomly"
 msgctxt "female_pc"
 msgid "hit randomly"
 msgstr "véletlenszerűen talált el"
 
 #: game/combat.msg:271
-#| msgid "crippled a random limb"
 msgctxt "female_pc"
 msgid "crippled a random limb"
 msgstr "véletlenszerűen roncsolta szét egy végtagod"
 
 #: game/combat.msg:272
-#| msgid "peppered with fragments"
 msgctxt "female_pc"
 msgid "peppered with fragments"
 msgstr "beterítettek a repeszek"
@@ -177698,13 +177626,11 @@ msgid "peppered with fragments"
 msgstr "beterítették a repeszek"
 
 #: game/combat.msg:400
-#| msgid "knocked out"
 msgctxt "female_npc"
 msgid "knocked out"
 msgstr "kiütötték"
 
 #: game/combat.msg:401
-#| msgid "knocked down"
 msgctxt "female_npc"
 msgid "knocked down"
 msgstr "padlóra küldték"
@@ -177726,19 +177652,16 @@ msgid "crippled her right arm"
 msgstr "szétroncsolta a jobb kezét"
 
 #: game/combat.msg:406
-#| msgid "blinded"
 msgctxt "female_npc"
 msgid "blinded"
 msgstr "megvakította"
 
 #: game/combat.msg:407
-#| msgid "was killed"
 msgctxt "female_npc"
 msgid "was killed"
 msgstr "meghalt"
 
 #: game/combat.msg:408
-#| msgid "hit"
 msgctxt "female_npc"
 msgid "hit"
 msgstr "eltalálta"
@@ -177779,7 +177702,6 @@ msgid "lost the rest of her ammo"
 msgstr "elveszette a maradék munícióját"
 
 #: game/combat.msg:418
-#| msgid "fired a dud shot"
 msgctxt "female_npc"
 msgid "fired a dud shot"
 msgstr "csütörtököt mondott a fegyvere"
@@ -177789,19 +177711,16 @@ msgid "hurt herself"
 msgstr "megsebezte magát"
 
 #: game/combat.msg:420
-#| msgid "hit randomly"
 msgctxt "female_npc"
 msgid "hit randomly"
 msgstr "véletlenszerűen találta el"
 
 #: game/combat.msg:421
-#| msgid "crippled a random limb"
 msgctxt "female_npc"
 msgid "crippled a random limb"
 msgstr "megsérült az egyik végtagja"
 
 #: game/combat.msg:422
-#| msgid "peppered with fragments"
 msgctxt "female_npc"
 msgid "peppered with fragments"
 msgstr "beterítették a repeszek"
@@ -177880,8 +177799,7 @@ msgstr "%s Hát ezt elcseszted, és megsebesítetted magad. Vesztettél 1 ÉP-t"
 #: game/combat.msg:534
 msgctxt "male_pc"
 msgid "%s critically missed and took %d hit points"
-msgstr ""
-"%s Nagyon melléfogtál, és csúnyán megsebesítetted magad. %d ÉP-t vesztettél"
+msgstr "%s Nagyon melléfogtál, és csúnyán megsebesítetted magad. %d ÉP-t vesztettél"
 
 #: game/combat.msg:559
 #, fuzzy
@@ -178075,7 +177993,6 @@ msgid "%s critically missed and took %d hit points"
 msgstr "%s kritikusan elhibázta a lövést és %d ÉP-t vesztett"
 
 #: game/combat.msg:708
-#| msgid "Oops! %s was hit instead of you!"
 msgctxt "female_npc"
 msgid "Oops! %s was hit instead of you!"
 msgstr "Hehe... %s kapta az áldást!"
@@ -178088,97 +178005,81 @@ msgid "Oops! %s was hit instead of %s!"
 msgstr "Hoppszla! A szerencsés %s helyett a kevésbé szerencsés %s szívta meg!"
 
 #: game/combat.msg:711
-#| msgid "%s was critically hit in %s for %d hit points"
 msgctxt "female_npc"
 msgid "%s was critically hit in %s for %d hit points"
 msgstr "%s csúnyán megsérült %s, %d ÉP-t vesztett"
 
 #: game/combat.msg:712
-#| msgid "%s was hit in %s for %d hit points"
 msgctxt "female_npc"
 msgid "%s was hit in %s for %d hit points"
 msgstr "%s megsérült %s, %d ÉP-t vesztett"
 
 #: game/combat.msg:713
-#| msgid "%s was hit for %d hit points"
 msgctxt "female_npc"
 msgid "%s was hit for %d hit points"
 msgstr "%s megsérült, %d ÉP-t vesztett"
 
 #: game/combat.msg:714
-#| msgid "%s critically missed"
 msgctxt "female_npc"
 msgid "%s critically missed"
 msgstr "%s kritikusan elhibázta a lövést"
 
 #: game/combat.msg:715
-#| msgid "%s missed"
 msgctxt "female_npc"
 msgid "%s missed"
 msgstr "%s elvétette a célt"
 
 #: game/combat.msg:720
-#| msgid "%s was critically hit for %d hit points"
 msgctxt "female_npc"
 msgid "%s was critically hit for %d hit points"
 msgstr "%s súlyosan megsérült, %d ÉP-t vesztett"
 
 #: game/combat.msg:721
-#| msgid "%s was critically hit in %s for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was critically hit in %s for 1 hit point"
 msgstr "%s apró sebet kapott %s, és 1 ÉP-t vesztett"
 
 #: game/combat.msg:722
-#| msgid "%s was hit in %s for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was hit in %s for 1 hit point"
 msgstr "%s könnyebben megsebesült %s, és 1 ÉP-t vesztett"
 
 #: game/combat.msg:723
-#| msgid "%s was hit for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was hit for 1 hit point"
 msgstr "%s 1 ÉP-t vesztett"
 
 #: game/combat.msg:724
-#| msgid "%s was critically hit for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was critically hit for 1 hit point"
 msgstr "%s ezt szinte meg se érezte. 1 ÉP-t vesztett"
 
 #: game/combat.msg:725
-#| msgid "%s was critically hit in %s for no damage"
 msgctxt "female_npc"
 msgid "%s was critically hit in %s for no damage"
 msgstr "%s jelentéktelen sebet kapott %s. Meg sem érezte"
 
 #: game/combat.msg:726
-#| msgid "%s was hit in %s for no damage"
 msgctxt "female_npc"
 msgid "%s was hit in %s for no damage"
 msgstr "%s könnyebben megsebesült %s. Apró karcolás az egész"
 
 #: game/combat.msg:727
-#| msgid "%s was hit for no damage"
 msgctxt "female_npc"
 msgid "%s was hit for no damage"
 msgstr "%s ezt meg sem érezte"
 
 #: game/combat.msg:728
-#| msgid "%s was critically hit for no damage"
 msgctxt "female_npc"
 msgid "%s was critically hit for no damage"
 msgstr "%s megúszta egy karcolással"
 
 #: game/combat.msg:733
-#| msgid "%s critically missed and took 1 hit point"
 msgctxt "female_npc"
 msgid "%s critically missed and took 1 hit point"
 msgstr "%s kritikusan elhibázta a lövést és 1 ÉP-t vesztett"
 
 #: game/combat.msg:734
-#| msgid "%s critically missed and took %d hit points"
 msgctxt "female_npc"
 msgid "%s critically missed and took %d hit points"
 msgstr "%s kritikusan elhibázta a lövést és %d ÉP-t vesztett"
@@ -190909,16 +190810,14 @@ msgstr "Az autodoki rendszeres használata kicsivel tovább növelte az életpon
 
 #: game/perk.msg:1211
 #, fuzzy
-#| msgid ""
-#| "Your hit points have been lowered slightly by repeated use of the autodoc."
+#| msgid "Your hit points have been lowered slightly by repeated use of the autodoc."
 msgctxt "rank_one"
 msgid "Your hit points have been lowered slightly by repeated drunkeness."
 msgstr "A gyakori részegség kissé csökkentette az életpontjaidat."
 
 #: game/perk.msg:1212
 #, fuzzy
-#| msgid ""
-#| "Your hit points have been lowered slightly by repeated use of the autodoc."
+#| msgid "Your hit points have been lowered slightly by repeated use of the autodoc."
 msgid "Your hit points have been lowered slightly by repeated drunkeness."
 msgstr "A gyakori részegség tovább csökkentette az életpontjaidat."
 
@@ -190932,16 +190831,12 @@ msgstr "Az autodoki rendszeres használata kicsivel tovább növelte az életpon
 
 #: game/perk.msg:1215
 msgctxt "rank_one"
-msgid ""
-"Your hit points have been lowered slightly by repeated use of the Auto-Doc."
-msgstr ""
-"Az autodoki rendszeres használata kevéssel csökkentette az életpontjaidat."
+msgid "Your hit points have been lowered slightly by repeated use of the Auto-Doc."
+msgstr "Az autodoki rendszeres használata kevéssel csökkentette az életpontjaidat."
 
 #: game/perk.msg:1216
-msgid ""
-"Your hit points have been lowered slightly by repeated use of the Auto-Doc."
-msgstr ""
-"Az autodoki rendszeres használata tovább csökkentette az életpontjaidat."
+msgid "Your hit points have been lowered slightly by repeated use of the Auto-Doc."
+msgstr "Az autodoki rendszeres használata tovább csökkentette az életpontjaidat."
 
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
@@ -193234,13 +193129,8 @@ msgstr ""
 
 #: game/pro_item.msg:5401
 msgctxt "inactive_item"
-msgid ""
-"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
-"field that transmits the reflected light from one side of an object to the "
-"other."
-msgstr ""
-"\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, "
-"amely a visszavert fényt a tárgy másik oldalára irányítja."
+msgid "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other."
+msgstr "\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, amely a visszavert fényt a tárgy másik oldalára irányítja."
 
 #: game/pro_item.msg:5500
 msgid "Water Chip"
@@ -194125,13 +194015,8 @@ msgid "Stealth Boy"
 msgstr ""
 
 #: game/pro_item.msg:21001
-msgid ""
-"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
-"field that transmits the reflected light from one side of an object to the "
-"other."
-msgstr ""
-"\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, "
-"amely a visszavert fényt a tárgy másik oldalára irányítja."
+msgid "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other."
+msgstr "\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, amely a visszavert fényt a tárgy másik oldalára irányítja."
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."

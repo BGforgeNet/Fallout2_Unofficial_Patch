@@ -218683,55 +218683,46 @@ msgid "peppered with fragments"
 msgstr "foi atingido por estilhaços"
 
 #: game/combat.msg:250
-#| msgid "knocked out"
 msgctxt "female_pc"
 msgid "knocked out"
 msgstr "te deixou fora de combate"
 
 #: game/combat.msg:251
-#| msgid "knocked down"
 msgctxt "female_pc"
 msgid "knocked down"
 msgstr "derrubada"
 
 #: game/combat.msg:252
-#| msgid "crippled your left leg"
 msgctxt "female_pc"
 msgid "crippled your left leg"
 msgstr "perna esquerda quebrada"
 
 #: game/combat.msg:253
-#| msgid "crippled your right leg"
 msgctxt "female_pc"
 msgid "crippled your right leg"
 msgstr "perna direita quebrada"
 
 #: game/combat.msg:254
-#| msgid "crippled your left arm"
 msgctxt "female_pc"
 msgid "crippled your left arm"
 msgstr "braço esquerdo quebrado"
 
 #: game/combat.msg:255
-#| msgid "crippled your right arm"
 msgctxt "female_pc"
 msgid "crippled your right arm"
 msgstr "braço direito quebrado"
 
 #: game/combat.msg:256
-#| msgid "blinded"
 msgctxt "female_pc"
 msgid "blinded"
 msgstr "cega"
 
 #: game/combat.msg:257
-#| msgid "were killed"
 msgctxt "female_pc"
 msgid "were killed"
 msgstr "você morreu"
 
 #: game/combat.msg:258
-#| msgid "hit"
 msgctxt "female_pc"
 msgid "hit"
 msgstr "te deixa ferida"
@@ -218742,73 +218733,61 @@ msgid "on fire"
 msgstr "em chamas"
 
 #: game/combat.msg:261
-#| msgid "had your armor bypassed"
 msgctxt "female_pc"
 msgid "had your armor bypassed"
 msgstr "perfura sua armadura"
 
 #: game/combat.msg:262
-#| msgid "your weapon exploded"
 msgctxt "female_pc"
 msgid "your weapon exploded"
 msgstr "sua arma explodiu"
 
 #: game/combat.msg:263
-#| msgid "destroyed your weapon"
 msgctxt "female_pc"
 msgid "destroyed your weapon"
 msgstr "sua arma foi destruída"
 
 #: game/combat.msg:264
-#| msgid "dropped your weapon"
 msgctxt "female_pc"
 msgid "dropped your weapon"
 msgstr "sua arma caiu"
 
 #: game/combat.msg:265
-#| msgid "lost your next turn"
 msgctxt "female_pc"
 msgid "lost your next turn"
 msgstr "perdeu seu próximo turno"
 
 #: game/combat.msg:266
-#| msgid "hit yourself"
 msgctxt "female_pc"
 msgid "hit yourself"
 msgstr "acertou em você mesma"
 
 #: game/combat.msg:267
-#| msgid "lost the rest of your ammo"
 msgctxt "female_pc"
 msgid "lost the rest of your ammo"
 msgstr "perdeu o resto de sua munição"
 
 #: game/combat.msg:268
-#| msgid "fired a dud shot"
 msgctxt "female_pc"
 msgid "fired a dud shot"
 msgstr "disparou um projétil defeituoso"
 
 #: game/combat.msg:269
-#| msgid "hurt yourself"
 msgctxt "female_pc"
 msgid "hurt yourself"
 msgstr "você se feriu"
 
 #: game/combat.msg:270
-#| msgid "hit randomly"
 msgctxt "female_pc"
 msgid "hit randomly"
 msgstr "foi atingida ao acaso"
 
 #: game/combat.msg:271
-#| msgid "crippled a random limb"
 msgctxt "female_pc"
 msgid "crippled a random limb"
 msgstr "fraturou um membro ao acaso"
 
 #: game/combat.msg:272
-#| msgid "peppered with fragments"
 msgctxt "female_pc"
 msgid "peppered with fragments"
 msgstr "foi atingida por estilhaços"
@@ -218902,13 +218881,11 @@ msgid "peppered with fragments"
 msgstr "foi atingido por estilhaços"
 
 #: game/combat.msg:400
-#| msgid "knocked out"
 msgctxt "female_npc"
 msgid "knocked out"
 msgstr "ficou fora de combate"
 
 #: game/combat.msg:401
-#| msgid "knocked down"
 msgctxt "female_npc"
 msgid "knocked down"
 msgstr "derrubada"
@@ -218930,19 +218907,16 @@ msgid "crippled her right arm"
 msgstr "quebrou seu braço direito"
 
 #: game/combat.msg:406
-#| msgid "blinded"
 msgctxt "female_npc"
 msgid "blinded"
 msgstr "cega"
 
 #: game/combat.msg:407
-#| msgid "was killed"
 msgctxt "female_npc"
 msgid "was killed"
 msgstr "morreu"
 
 #: game/combat.msg:408
-#| msgid "hit"
 msgctxt "female_npc"
 msgid "hit"
 msgstr "foi atingida"
@@ -218981,7 +218955,6 @@ msgid "lost the rest of her ammo"
 msgstr "perdeu o resto de sua munição"
 
 #: game/combat.msg:418
-#| msgid "fired a dud shot"
 msgctxt "female_npc"
 msgid "fired a dud shot"
 msgstr "disparou um projétil defeituoso"
@@ -218991,19 +218964,16 @@ msgid "hurt herself"
 msgstr "você se feriu"
 
 #: game/combat.msg:420
-#| msgid "hit randomly"
 msgctxt "female_npc"
 msgid "hit randomly"
 msgstr "foi atingida ao acaso"
 
 #: game/combat.msg:421
-#| msgid "crippled a random limb"
 msgctxt "female_npc"
 msgid "crippled a random limb"
 msgstr "fraturou um membro ao acaso"
 
 #: game/combat.msg:422
-#| msgid "peppered with fragments"
 msgctxt "female_npc"
 msgid "peppered with fragments"
 msgstr "foi atingida por estilhaços"
@@ -219085,103 +219055,86 @@ msgid "%s critically missed and took %d hit points"
 msgstr "%s erro critico, perdeu %d pontos de vida"
 
 #: game/combat.msg:559
-#| msgid "Oops! %s were hit instead of %s!"
 msgctxt "female_pc"
 msgid "Oops! %s were hit instead of %s!"
 msgstr "Oops! %s foi atingida, em vez de %s!"
 
 #: game/combat.msg:561
-#| msgid "%s were critically hit in %s for %d hit points"
 msgctxt "female_pc"
 msgid "%s were critically hit in %s for %d hit points"
 msgstr "%s foi gravemente atingida %s, perdendo %d pontos de vida"
 
 #: game/combat.msg:562
-#| msgid "%s were hit in %s for %d hit points"
 msgctxt "female_pc"
 msgid "%s were hit in %s for %d hit points"
 msgstr "%s foi atingida %s perdendo %d pontos de vida"
 
 #: game/combat.msg:563
-#| msgid "%s were hit for %d hit points"
 msgctxt "female_pc"
 msgid "%s were hit for %d hit points"
 msgstr "%s foi atingida perdendo %d pontos de vida"
 
 #: game/combat.msg:564
-#| msgid "%s critically missed"
 msgctxt "female_pc"
 msgid "%s critically missed"
 msgstr "%s errou criticamente"
 
 #: game/combat.msg:565
-#| msgid "%s missed"
 msgctxt "female_pc"
 msgid "%s missed"
 msgstr "%s errou"
 
 #: game/combat.msg:570
-#| msgid "%s were critically hit for %d hit points"
 msgctxt "female_pc"
 msgid "%s were critically hit for %d hit points"
 msgstr "%s foi gravemente atingida, perdeu %d pontos de vida"
 
 #: game/combat.msg:571
-#| msgid "%s were critically hit in %s for 1 hit point"
 msgctxt "female_pc"
 msgid "%s were critically hit in %s for 1 hit point"
 msgstr "%s foi gravemente atingida %s perdendo 1 ponto de vida"
 
 #: game/combat.msg:572
-#| msgid "%s were hit in %s for 1 hit point"
 msgctxt "female_pc"
 msgid "%s were hit in %s for 1 hit point"
 msgstr "%s foi atingida %s e perdeu 1 ponto de vida"
 
 #: game/combat.msg:573
-#| msgid "%s were hit for 1 hit point"
 msgctxt "female_pc"
 msgid "%s were hit for 1 hit point"
 msgstr "%s foi atingida e perde 1 ponto de vida"
 
 #: game/combat.msg:574
-#| msgid "%s were critically hit for 1 hit point"
 msgctxt "female_pc"
 msgid "%s were critically hit for 1 hit point"
 msgstr "%s foi gravemente atingida e perde 1 ponto de vida"
 
 #: game/combat.msg:575
-#| msgid "%s were critically hit in %s for no damage"
 msgctxt "female_pc"
 msgid "%s were critically hit in %s for no damage"
 msgstr "%s foi gravemente atingida %s, sem sofrer nenhum dano"
 
 #: game/combat.msg:576
-#| msgid "%s were hit in %s for no damage"
 msgctxt "female_pc"
 msgid "%s were hit in %s for no damage"
 msgstr "%s foi atingida %s sem danos"
 
 #: game/combat.msg:577
-#| msgid "%s were hit for no damage"
 msgctxt "female_pc"
 msgid "%s were hit for no damage"
 msgstr "%s foi atingida sem sofrer nenhum dano"
 
 #: game/combat.msg:578
-#| msgid "%s were critically hit for no damage"
 msgctxt "female_pc"
 msgid "%s were critically hit for no damage"
 msgstr "%s foi gravemente atingida sem sofrer nenhum dano"
 
 #: game/combat.msg:583
-#| msgid "%s critically missed and took 1 hit point"
 msgctxt "female_pc"
 msgid "%s critically missed and took 1 hit point"
 msgstr "%s erro critico, perdeu 1 ponto de vida"
 
 #: game/combat.msg:584
-#| msgid "%s critically missed and took %d hit points"
 msgctxt "female_pc"
 msgid "%s critically missed and took %d hit points"
 msgstr "%s erro critico, perdeu %d pontos de vida"
@@ -219259,109 +219212,91 @@ msgid "%s critically missed and took %d hit points"
 msgstr "%s erro critico, perdeu %d pontos de vida"
 
 #: game/combat.msg:708
-#| msgid "Oops! %s was hit instead of you!"
 msgctxt "female_npc"
 msgid "Oops! %s was hit instead of you!"
 msgstr "Oops! %s foi atingida em vez de você!"
 
 #: game/combat.msg:709
-#| msgid "Oops! %s was hit instead of %s!"
 msgctxt "female_npc"
 msgid "Oops! %s was hit instead of %s!"
 msgstr "Oops! %s foi atingida, em vez de %s!"
 
 #: game/combat.msg:711
-#| msgid "%s was critically hit in %s for %d hit points"
 msgctxt "female_npc"
 msgid "%s was critically hit in %s for %d hit points"
 msgstr "%s é gravemente atingida %s, perdendo %d pontos de vida"
 
 #: game/combat.msg:712
-#| msgid "%s was hit in %s for %d hit points"
 msgctxt "female_npc"
 msgid "%s was hit in %s for %d hit points"
 msgstr "%s é atingida %s, perdendo %d pontos de vida"
 
 #: game/combat.msg:713
-#| msgid "%s was hit for %d hit points"
 msgctxt "female_npc"
 msgid "%s was hit for %d hit points"
 msgstr "%s é atingida, perdendo %d pontos de vida"
 
 #: game/combat.msg:714
-#| msgid "%s critically missed"
 msgctxt "female_npc"
 msgid "%s critically missed"
 msgstr "%s errou criticamente"
 
 #: game/combat.msg:715
-#| msgid "%s missed"
 msgctxt "female_npc"
 msgid "%s missed"
 msgstr "%s errou"
 
 #: game/combat.msg:720
-#| msgid "%s was critically hit for %d hit points"
 msgctxt "female_npc"
 msgid "%s was critically hit for %d hit points"
 msgstr "%s é gravemente atingida, perdendo %d pontos de vida"
 
 #: game/combat.msg:721
-#| msgid "%s was critically hit in %s for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was critically hit in %s for 1 hit point"
 msgstr "%s é gravemente atingida %s, perdendo 1 ponto de vida"
 
 #: game/combat.msg:722
-#| msgid "%s was hit in %s for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was hit in %s for 1 hit point"
 msgstr "%s é atingida %s, perdendo 1 ponto de vida"
 
 #: game/combat.msg:723
-#| msgid "%s was hit for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was hit for 1 hit point"
 msgstr "%s é atingida, perdendo 1 ponto de vida"
 
 #: game/combat.msg:724
-#| msgid "%s was critically hit for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was critically hit for 1 hit point"
 msgstr "%s é gravemente atingida, perdendo 1 ponto de vida"
 
 #: game/combat.msg:725
-#| msgid "%s was critically hit in %s for no damage"
 msgctxt "female_npc"
 msgid "%s was critically hit in %s for no damage"
 msgstr "%s é gravemente atingida %s, sem sofrer nenhum dano"
 
 #: game/combat.msg:726
-#| msgid "%s was hit in %s for no damage"
 msgctxt "female_npc"
 msgid "%s was hit in %s for no damage"
 msgstr "%s é atingida %s, sem sofrer nenhum dano"
 
 #: game/combat.msg:727
-#| msgid "%s was hit for no damage"
 msgctxt "female_npc"
 msgid "%s was hit for no damage"
 msgstr "%s é atingida, sem sofrer nenhum dano"
 
 #: game/combat.msg:728
-#| msgid "%s was critically hit for no damage"
 msgctxt "female_npc"
 msgid "%s was critically hit for no damage"
 msgstr "%s é gravemente atingida, sem sofrer nenhum dano"
 
 #: game/combat.msg:733
-#| msgid "%s critically missed and took 1 hit point"
 msgctxt "female_npc"
 msgid "%s critically missed and took 1 hit point"
 msgstr "%s erro critico, perdeu 1 ponto de vida"
 
 #: game/combat.msg:734
-#| msgid "%s critically missed and took %d hit points"
 msgctxt "female_npc"
 msgid "%s critically missed and took %d hit points"
 msgstr "%s erro critico, perdeu %d pontos de vida"

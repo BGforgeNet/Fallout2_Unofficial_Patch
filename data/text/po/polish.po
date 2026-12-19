@@ -225408,7 +225408,6 @@ msgid "Unarmed Damage"
 msgstr "Obrażenia bez broni"
 
 #: game/editor.msg:304
-#| msgid "Melee Damage"
 msgctxt "editor"
 msgid "Melee Damage"
 msgstr "Obr. wal. wręcz"
