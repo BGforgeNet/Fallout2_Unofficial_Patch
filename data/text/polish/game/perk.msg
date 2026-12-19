@@ -15,7 +15,7 @@
 {115}{}{Strzelec wyborowy}
 {116}{}{Cichobieg}
 {117}{}{Traper}
-{118}{}{Mistrz kupiecki}
+{118}{perk}{Mistrz kupiecki}
 {119}{}{Erudycja}
 {120}{}{Uzdrowiciel}
 {121}{}{Poszukiwacz skarbów}
@@ -44,7 +44,7 @@
 {144}{}{Pionier}
 {145}{}{Przyjaciel zwierząt}
 {146}{}{Zwiadowca}
-{147}{}{Tajemniczy Wędrowiec}
+{147}{perk}{Tajemniczy Wędrowiec}
 {148}{}{Obieżyświat}
 {149}{}{Szybkie kieszenie}
 {150}{}{Gładka gadka}
@@ -56,21 +56,21 @@
 {156}{}{Uzal. od Mentatów}
 {157}{}{Uzal. od Psycho}
 {158}{}{Uzal. od AntyRadu}
-{159}{}{Zasięg broni}
-{160}{}{Celność broni}
-{161}{}{Zdolność penetracji broni}
+{159}{perk_name}{Zasięg broni}
+{160}{perk_name}{Celność broni}
+{161}{perk_name}{Zdolność penetracji broni}
 {162}{}{Moc broni}
-{163}{}{Pancerz wspomagany}
+{163}{perk_name}{Pancerz wspomagany}
 {164}{}{pancerz bojowy}
-{165}{}{Zasięg broni wspomaganej optyką}
-{166}{}{Szybkie przeładowanie}
-{167}{}{Noktowizor}
-{168}{}{Ognisty podmuch}
-{169}{}{Super Pancerz I}
-{170}{}{Super Pancerz II}
+{165}{perk_name}{Zasięg broni wspomaganej optyką}
+{166}{perk_name}{Szybkie przeładowanie}
+{167}{perk_name}{Noktowizor}
+{168}{perk_name}{Ognisty podmuch}
+{169}{perk_name}{Super Pancerz I}
+{170}{perk_name}{Super Pancerz II}
 {171}{}{Uzal. od Jetu}
 {172}{}{Tragiczne uzależnienie}
-{173}{}{Urok pancerza}
+{173}{perk_name}{Urok pancerza}
 {174}{}{Patroszenie gekonów}
 {175}{}{Podskórny pancerz ochronny}
 {176}{}{Wzmocnienie pancerza podskórnego}
@@ -115,7 +115,7 @@
 {215}{}{Efekty uboczne użycia Doktomatu}
 {216}{}{Efekty uboczne użycia Doktomatu II}
 {217}{}{Wybitny Szambonurek}
-{218}{}{Wzmocniona siła uderzenia}
+{218}{perk_name}{Wzmocniona siła uderzenia}
 {219}{}{Fatum}
 {1101}{}{Łatwiej ci dostrzegać szczegóły dotyczące innych osób. Dzięki temu, poprzez obserwację uzyskujesz bardziej dokładne informacje na ich temat, łącznie z liczbą punktów wytrzymałości i używaną bronią.}
 {1102}{}{Znasz sekretne sztuki walki Wschodu lub po prostu szybciej wymachujesz rękami. Tak czy owak, ataki, których dokonujesz w trakcie walki wręcz i bronią białą, kosztują cię o 1 pkt. akcji mniej.}
@@ -227,11 +227,11 @@
 {1208}{}{Ukończyłeś praktykę medyczną w Kryptopolis.}
 {1209}{}{Dzięki swemu uporczywemu pijaństwu otrzymałeś kilka dodatkowych punktów wytrzymałości.}
 {1210}{}{Dzięki swemu uporczywemu pijaństwu otrzymałeś kolejne punkty wytrzymałości.}
-{1211}{}{Przez swe uporczywe pijaństwo straciłeś kilka punktów wytrzymałości.}
+{1211}{rank_one}{Przez swe uporczywe pijaństwo straciłeś kilka punktów wytrzymałości.}
 {1212}{}{Przez swe uporczywe pijaństwo straciłeś kilka punktów wytrzymałości.}
 {1213}{}{Dzięki zastrzykom z Doktomatu otrzymałeś kilka dodatkowych punktów wytrzymałości.}
 {1214}{}{Dzięki zastrzykom z Doktomatu otrzymałeś kolejne punkty wytrzymałości.}
-{1215}{}{Przedawkowanie zastrzyków z Doktomatu spowodowało ubytek kilku punktów wytrzymałości.}
+{1215}{rank_one}{Przedawkowanie zastrzyków z Doktomatu spowodowało ubytek kilku punktów wytrzymałości.}
 {1216}{}{Przedawkowanie zastrzyków z Doktomatu spowodowało ubytek kilku punktów wytrzymałości.}
 {1217}{}{Jesteś w tym naprawdę dobry...}
 {1218}{}{Wzmocniona siła uderzenia}

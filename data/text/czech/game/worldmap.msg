@@ -318,7 +318,7 @@
 {3508}{}{s několika lovci odměn.}
 {3509}{}{s několika lovci odměn.}
 {3510}{}{s tlupou darebáků vedených jedním z Mortonových bratrů.}
-{3511}{}{s radškorpiony skrývajícími se mezi masožravými rostlinami.}
+{3511}{}{se stříbrnými geckony skrývajícími se mezi masožravými rostlinami.}
 {3512}{}{s několika geckony.}
 {3513}{}{s radškorpiony skrývajícími se mezi masožravými rostlinami.}
 {3514}{}{s několika masožravými rostlinami.}
@@ -704,7 +704,7 @@
 {4200}{}{se skládkou toxických odpadů.}
 {4201}{}{s osamělým psem.}
 {4202}{}{se stádem brahmín.}
-{4203}{}{s několika krtčími potkany.}
+{4203}{}{s několika zmutovanými krtčími potkany.}
 {4204}{}{s několika lovci odměn.}
 {4205}{}{s několika lovci odměn.}
 {4206}{}{s několika lovci odměn.}
@@ -714,7 +714,7 @@
 {4210}{}{s několika lovci odměn.}
 {4211}{}{s několika lovci odměn.}
 {4212}{}{s tlupou darebáků vedených jedním z Mortonových bratrů.}
-{4213}{}{s několika prasečími potkany.}
+{4213}{}{s několika zmutovanými prasečími potkany.}
 {4214}{}{s několika masožravými rostlinami.}
 {4215}{}{s poustevníkem a psy bojujícími proti zmutovaným krtčím potkanům.}
 {4216}{}{s poustevníkem bránícím se divokým psům.}
@@ -731,8 +731,8 @@
 {4227}{}{s rytíři krále Artuše.}
 {4228}{}{s Plechovým Dřevorubcem.}
 {4229}{}{se špinavými vesničany pronásledujícími spammera.}
-{4250}{}{s několika krtčími potkany.}
-{4251}{}{s několika prasečími potkany.}
+{4250}{}{s několika zmutovanými krtčími potkany.}
+{4251}{}{s několika zmutovanými prasečími potkany.}
 {4252}{}{s několika masožravými rostlinami.}
 {4253}{}{s poustevníkem a psy bojujícími proti zmutovaným krtčím potkanům.}
 {4254}{}{s několika lovci odměn.}

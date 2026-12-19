@@ -15,7 +15,7 @@
 {115}{}{Tiratore Scelto}
 {116}{}{Corsa Silenziosa}
 {117}{}{Sopravvivenzista}
-{118}{}{Maestro Mercante}
+{118}{perk}{Maestro Mercante}
 {119}{}{Istruito}
 {120}{}{Guaritore}
 {121}{}{Cacciatore di Tesori}
@@ -44,7 +44,7 @@
 {144}{}{Cercapiste}
 {145}{}{Amico degli Animali}
 {146}{}{Ricognitore}
-{147}{}{Straniero Misterioso}
+{147}{perk}{Straniero Misterioso}
 {148}{}{Ranger}
 {149}{}{Tasche Rapide}
 {150}{}{Fine Dicitore}
@@ -56,21 +56,21 @@
 {156}{}{Dipendenza da Mentat}
 {157}{}{Dipendenza da Psycho}
 {158}{}{Dipendenza da RadAway}
-{159}{}{Arma a lungo raggio}
-{160}{}{Arma precisa}
-{161}{}{Penetrazione dell'arma}
+{159}{perk_name}{Arma a lungo raggio}
+{160}{perk_name}{Arma precisa}
+{161}{perk_name}{Penetrazione dell'arma}
 {162}{}{Rinculo dell'arma}
-{163}{}{Powered Armor}
+{163}{perk_name}{Powered Armor}
 {164}{}{Armatura da Combattimento}
-{165}{}{Portata con Mirino}
-{166}{}{Ricarica rapida dell'arma}
-{167}{}{Puntamento Notturno}
-{168}{}{Arma incendiaria}
-{169}{}{Armatura avanzata I}
-{170}{}{Armatura avanzata II}
+{165}{perk_name}{Portata con Mirino}
+{166}{perk_name}{Ricarica rapida dell'arma}
+{167}{perk_name}{Puntamento Notturno}
+{168}{perk_name}{Arma incendiaria}
+{169}{perk_name}{Armatura avanzata I}
+{170}{perk_name}{Armatura avanzata II}
 {171}{}{Dipendenza da Jet}
 {172}{}{Dipendenza da Tragic}
-{173}{}{Armatura Carisma}
+{173}{perk_name}{Armatura Carisma}
 {174}{}{Scuoiatura Gecki}
 {175}{}{Armatura Dermica Anti-Impatto}
 {176}{}{Pot. Imp. Dermico d'Assalto.}
@@ -115,7 +115,7 @@
 {215}{}{Punti Vita Diminuiti dall'Autodoc}
 {216}{}{Punti Vita Diminuiti dall'Autodoc II}
 {217}{}{Spalatore di Letame Esperto}
-{218}{}{Colpo da KO potenziato}
+{218}{perk_name}{Colpo da KO potenziato}
 {219}{}{Iettatore}
 {1101}{}{Con la Consapevolezza, ti vengono date informazioni dettagliate su ogni creatura da te esaminata. Puoi vedere i loro punti vita esatti e varie informazioni sull'arma da loro impugnata.}
 {1102}{}{Hai imparato le arti segrete dell'Oriente, o semplicemente sai dare pugni piu' velocemente. In ogni caso, i tuoi attacchi Corpo a Corpo richiedono 1 PA in meno.}
@@ -227,11 +227,11 @@
 {1208}{}{Hai ricevuto l'addestramento medico di Vault City.}
 {1209}{}{I tuoi punti vita sono aumentati un po' a causa delle continue ubriacature.}
 {1210}{}{I tuoi punti vita sono aumentati un po' di piu' a causa delle continue ubriacature.}
-{1211}{}{I tuoi punti vita sono diminuiti leggermente a causa delle continue ubriacature.}
+{1211}{rank_one}{I tuoi punti vita sono diminuiti leggermente a causa delle continue ubriacature.}
 {1212}{}{I tuoi punti vita sono diminuiti leggermente a causa delle continue ubriacature.}
 {1213}{}{I tuoi punti vita sono aumentati un po' a causa del continuo uso dell'autodoc.}
 {1214}{}{I tuoi punti vita sono aumentati un po' di piu' a causa del continuo uso dell'autodoc.}
-{1215}{}{I tuoi punti vita sono diminuiti leggermente a causa del continuo uso dell'autodoc.}
+{1215}{rank_one}{I tuoi punti vita sono diminuiti leggermente a causa del continuo uso dell'autodoc.}
 {1216}{}{I tuoi punti vita sono diminuiti leggermente a causa del continuo uso dell'autodoc.}
 {1217}{}{La tua abilita' nello spalare merda e' leggendaria.}
 {1218}{}{Colpo da KO potenziato}

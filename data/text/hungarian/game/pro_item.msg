@@ -76,7 +76,7 @@
 {3801}{}{Kis méretű, független energiatároló eszköz.}
 {3900}{}{Mikro-fúziós cella}
 {3901}{}{Közepes méretű, fúziós energiatermelő egység.}
-{4000}{}{Stimpakk}
+{4000}{item_name}{Stimpakk}
 {4001}{}{Gyógyító vegyület. Beadásakor azonnali gyógyulást eredményez kisebb sérülések esetén.}
 {4100}{}{Pénz}
 {4101}{}{A puszta törvényes és elfogadott fizetőeszköze.}
@@ -90,9 +90,9 @@
 {4501}{}{Ezt a kést kifejezetten dobásra egyensúlyoztak ki. Titánból készült, melyet lézerrel fentek félelmtesen élesre. Min. ER: 3.}
 {4600}{}{Zsák}
 {4601}{}{Egy teljesen hétköznapi méretű zsák, melyet brahminszőrből szőttek.}
-{4700}{}{Elsősegély csomag}
+{4700}{item_name}{Elsősegély csomag}
 {4701}{}{Egy kis készlet, mely a legalapvetőbb orvosi eszközöket tartalmazza: kötszer, fásli, fertőtlenítő folyadék, stb.}
-{4800}{}{RadAway}
+{4800}{item_name}{RadAway}
 {4801}{}{Vegyi oldat, mely megköti a radioaktív részecskéket, amik így ki tudnak ürülni a szervezetből. A megfelelő hatás eléréséhez kell némi idő.}
 {4900}{}{Ellenméreg}
 {4901}{}{Ebben az üvegben házilag kotyvasztott méreg-ellenszer található. Valami tejszerű folyadék, amiben radskorpiók különböző darabjai úszkálnak.}
@@ -100,12 +100,12 @@
 {5001}{}{Ez egy későbbi célokra fenntartott tárgy. NE HASZNÁLD!}
 {5100}{}{Dinamit}
 {5101}{}{A high explosive, consisting of nitroglycerin mixed with the absorbent substance kieselguhr. Includes a timer.}
-{5200}{}{Geiger-számláló}
+{5200}{inactive_item}{Geiger-számláló}
 {5201}{}{Wattz Electronics gyártmányú "C-Radz" Geiger-Müller számláló. Jelzi a radioaktivitást, és annak erősségét.}
-{5300}{}{Mentát}
+{5300}{item_name}{Mentát}
 {5301}{}{A pillbox of mind-altering chems. Increases memory related functions, and speeds other mental processes. Highly addictive.}
-{5400}{}{Stealth Boy}
-{5401}{}{"RobCo Stealth Boy 3001" személyi álcázó készülék. Olyan mezőt hoz létre, amely a visszavert fényt a tárgy másik oldalára irányítja.}
+{5400}{inactive_item}{Stealth Boy}
+{5401}{inactive_item}{"RobCo Stealth Boy 3001" személyi álcázó készülék. Olyan mezőt hoz létre, amely a visszavert fényt a tárgy másik oldalára irányítja.}
 {5500}{}{Víztisztító chip}
 {5501}{}{Menedék-Tek gyártmányú víztisztító chip. Általában 5-ös kiszerelésben szállították.}
 {5600}{}{Dögcédula}
@@ -114,7 +114,7 @@
 {5701}{}{Miniatűr hangfelveő és továbbító készülék.}
 {5800}{}{Hololemez}
 {5801}{}{Wattz Electronics gyártmányú hololemez. Ez a példány nagyon rossz állapotban van.}
-{5900}{}{Mozgásérzékelő}
+{5900}{inactive_item}{Mozgásérzékelő}
 {5901}{}{Wattz Electronics gyártmányú C-U típusú mozgásérzékelő. Radarjával szerves létformák mozgását érzékeli egy bizonyos hatótávolságig. Ha utazásaid során nálad van, segít elkerülni a nem kívánt találkozásokat (+20% a Túléléshez).}
 {6000}{}{Könyvespolc}
 {6001}{}{Fából készült könyvespolc.}
@@ -154,7 +154,7 @@
 {7701}{}{Wattz Electronics gyártmányú "Micromanipulator FingerStuff" típusú zárnyitó, elektromos zárak, és biztonsági berendezések feltörésére.}
 {7800}{}{Festmény}
 {7801}{}{Kép egy énekesről. Már nagyon régi, de a kép borításának köszönhetően még mindig jó állapotban van.}
-{7900}{}{Fáklya}
+{7900}{inactive_item}{Fáklya}
 {7901}{}{Jelzőfény, mely egy rövid ideig fényt bocsát ki. A papír kicsit elnyűtt, de amúgy jó állapotban van. Ha aktiválni akarod, csavard el a tetejét!}
 {8000}{}{Elsősegély könyv}
 {8001}{}{Ez a tankönyv az elsősegélynyújtás elméleti és gyakorlati lépéseit mutatja be.}
@@ -170,7 +170,7 @@
 {8501}{}{Egy nagy darab, Cordex márkájú, katonai, plasztik robbanószer. Nagyon stabil és óriási pusztítóerővel bír. Időzítő is van rajta.}
 {8600}{}{Felderítők kézikönyve}
 {8601}{}{Egy könyv, mely a felderítés elvi és gyakorlati módszereit ismerteti. Hasznos tudnivalókat nyújt a szabadban való túléléshez.}
-{8700}{}{Buffout}
+{8700}{item_name}{Buffout}
 {8701}{}{Fejlett szteroidkészítmény. Amikor hat, megnöveli az erőt és gyorsítja a reflexeket. Könnyen függőséget okoz.}
 {8800}{}{Karóra}
 {8801}{}{Egy értékes karóra. Nem működik, de még mindig jól néz ki.}
@@ -178,7 +178,7 @@
 {8901}{}{Ez egy 40 lóerős, elektromos motor.}
 {9000}{}{Hátizsák}
 {9001}{}{Hátizsák a fakultatív szíjakkal.}
-{9100}{}{Orvosi táska}
+{9100}{item_name}{Orvosi táska}
 {9101}{}{Egy táska, mely mindazon műszereket és gyógyszereket tartalmazza, melyeket az orvosok használnak munkájuk során.}
 {9200}{}{Skorpiófarok}
 {9201}{}{Egy radskorpió levágott farka.}
@@ -214,9 +214,9 @@
 {10701}{}{Egy pár fura csont.}
 {10800}{}{Csontok}
 {10801}{}{Egy pár fura csont.}
-{10900}{}{Rad-X}
+{10900}{item_name}{Rad-X}
 {10901}{}{Sugárzás elleni kapszulák. Ajánlott a fertőzött területre való belépés előtt bevenni. Nincs ismert mellékhatása.}
-{11000}{}{Pszicho}
+{11000}{item_name}{Pszicho}
 {11001}{}{Valószínűleg katonai eredetű, ismeretlen vegyületeket tartalmazó szer. A katonák harci potenciálját hivatott növelni.}
 {11100}{}{,44-es FK magnum}
 {11101}{}{Egy tár fémköpenyes, .44-es magnum lőszer.}
@@ -284,7 +284,7 @@
 {14201}{}{Egy jelvény, mely a Katedrális Gyermekeinek szimbólumát ábrázolja. Kinézete egy kulcsra emlékeztet téged.}
 {14300}{}{Mesterlövész puska}
 {14301}{}{DKS-501 mesterlövész puska. Kiváló, nagy hatótávolságú fegyver. Eredetileg .308-as kaliberű, de ezt a darabot a jóval egyszerűbb .223-as lövedékek kilövésére módosították. Min ER: 5.}
-{14400}{}{Szuper Stimpakk}
+{14400}{item_name}{Szuper Stimpakk}
 {14401}{}{An advanced healing chem. Very powerful. Superstims will cause a small amount of damage after a period of time due to the powerful nature of the chemicals used.}
 {14500}{}{Könyvespolc}
 {14501}{}{Fából készült könyvespolc.}
@@ -654,7 +654,7 @@
 {33201}{}{Ez a géppisztoly volt a Nemzetőrség rendszeresített fegyvere, mielőtt újabbra nem cserélték. Mivel könnyen és olcsón lehetett gyártani, még található belőle itt-ott néhány darab. Min ER: 4.}
 {33300}{}{Szívgyógyszer}
 {33301}{}{A szívproblémákkal küszködők számára készült gyógyszer.}
-{33400}{}{Méreg}
+{33400}{item_name}{Méreg}
 {33401}{}{Ez egy injekcióstű, tele bivalyerős méreggel.}
 {33500}{}{Moore táskája}
 {33501}{}{Thomas Moore kért meg téged, hogy vidd el ezt a brahminbőr aktatáskát a Bishop családnak, New Renóba. Biztonságosan le van zárva, nem valószínű, hogy ki tudod nyitni.}

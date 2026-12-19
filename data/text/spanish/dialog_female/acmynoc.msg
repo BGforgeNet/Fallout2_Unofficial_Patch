@@ -104,7 +104,7 @@
 {313}{}{Gracias, amigo... me será de gran ayuda.}
 {314}{}{Si, pero estaba mirando tu lanza.
  Parece algo diferente.}
-{400}{}{¡Bienvenido a casa, Elegida! ¿Has encontrado el Refugio? ¿Has traído el GECK?}
+{400}{}{¡Bienvenida a casa, Elegida! ¿Has encontrado el Refugio? ¿Has traído el GECK?}
 {401}{}{No encuentro yo todavía.}
 {402}{}{No, todavía no lo he encontrado.}
 {403}{}{No estoy de humor para preguntas. Adiós.}
@@ -125,7 +125,7 @@
 {416}{}{No quiero hablar de ello.}
 {417}{}{Debes apresurarte. Las cosas se están poniendo peor cada día. Pronto casi no quedará comida
  y la Anciana habla de racionar la que tenemos. Temo por el futuro de Arroyo.}
-{418}{}{¡Elegido!, por favor, dime que ya has completado tu búsqueda.
+{418}{}{¡Elegida!, por favor, dime que ya has completado tu búsqueda.
  Nuestro poblado está muriendo, así como nuestra gente.}
 {419}{}{No, busco aún yo.}
 {420}{}{No, sigo buscando.}

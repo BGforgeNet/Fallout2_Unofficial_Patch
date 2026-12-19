@@ -53,7 +53,7 @@
 {153}{}{Billy}
 {154}{}{Sheila}
 {155}{}{Máma}
-{156}{}{Vesničanka}
+{156}{generic_npc}{Místní}
 {157}{}{Hon otroků}
 {158}{}{Vůz na otroky}
 {159}{}{Obchodní zóna Denu}
@@ -111,7 +111,7 @@
 {211}{}{Harry}
 {212}{}{Paní Smithová}
 {213}{}{Melinda}
-{214}{}{Stopařka}
+{214}{}{Stopař}
 {215}{}{Pan Smith}
 {216}{}{Skeeve}
 {217}{}{Prokonzul Gregory}
@@ -119,7 +119,7 @@
 {219}{}{Randal}
 {220}{}{Mazlavá hmota}
 {221}{}{Barkus}
-{222}{}{Vesničanka}
+{222}{generic_npc}{Místní}
 {223}{}{Stark}
 {224}{}{Strážce vstupu do Vaultu}
 {225}{}{Starej Joe}
@@ -253,7 +253,7 @@
 {353}{}{Knihovna}
 {354}{}{Knihovna}
 {355}{}{Knihovna}
-{356}{}{Nájezdnice}
+{356}{}{Nájezdník}
 {357}{}{Rolník}
 {358}{}{Obchodnik}
 {359}{}{Stráž}
@@ -478,14 +478,14 @@
 {578}{}{Správce karavany}
 {579}{}{Řidič karavany}
 {580}{}{Strážce karavany}
-{581}{}{Nájezdnice}
+{581}{}{Nájezdník}
 {582}{}{Mafián}
 {583}{}{Lovec}
 {584}{}{Lovec}
-{585}{}{Ranger}
+{585}{faction_member}{Ranger}
 {586}{}{Žoldák}
 {587}{}{Žoldák}
-{588}{}{Nájezdnice}
+{588}{}{Nájezdník}
 {589}{}{Řidič karavany}
 {590}{}{Strážce karavany}
 {591}{}{Člen hlídky}
@@ -502,11 +502,11 @@
 {602}{}{Zloděj dobytka}
 {603}{}{Squatter}
 {604}{}{Likvidátor}
-{605}{}{Překupnice s alkoholem}
+{605}{}{Překupník s alkoholem}
 {606}{}{Supermutant}
 {607}{}{Rybář}
 {608}{}{Otrokář}
-{609}{}{Stopařka}
+{609}{}{Stopař}
 {610}{}{Carlsonovo dítě}
 {611}{}{Carlson}
 {612}{}{}
@@ -732,7 +732,7 @@
 {832}{}{Záhadný cizinec}
 {833}{}{Silene brahminy}
 {834}{}{Člen Yakuzy}
-{835}{}{Divoška}
+{835}{}{Divoch}
 {836}{}{Pes}
 {837}{}{Bedna}
 {838}{}{Člen hlídky}
@@ -760,10 +760,10 @@
 {860}{}{Ghoul}
 {861}{}{}
 {862}{}{}
-{863}{}{Prospektorka}
+{863}{generic_npc}{Prospektor}
 {864}{}{Člen gangu}
 {865}{}{Vůdce nomádů}
-{866}{}{Hubologistka}
+{866}{}{Hubologista}
 {867}{}{Blázen}
 {868}{}{Zloděj půdy}
 {869}{}{Kanibal}
@@ -783,7 +783,7 @@
 {883}{}{Správce karavany}
 {884}{}{Farmářova žena}
 {885}{}{Farmářovo dítě}
-{886}{}{Starousedlice}
+{886}{}{Starousedlík}
 {887}{}{Hospodářova žena}
 {888}{}{Hospodářovo dítě}
 {889}{}{Správce karavany}
@@ -987,8 +987,8 @@
 {1087}{}{Dr. Wong}
 {1088}{}{Stůl}
 {1089}{}{Dveře}
-{1090}{}{Punkerka}
-{1091}{}{Punkerka}
+{1090}{female_npc}{Punkerka}
+{1091}{}{Pankáč}
 {1092}{}{Ryan}
 {1093}{}{Bedna}
 {1094}{}{}
@@ -1018,7 +1018,7 @@
 {1118}{}{Silové pole}
 {1119}{}{Silové pole}
 {1120}{}{Silové pole}
-{1121}{}{Hubologistka}
+{1121}{}{Hubologista}
 {1122}{}{Počítač}
 {1123}{}{Dveře bunkru}
 {1124}{}{Brána}
@@ -1112,7 +1112,7 @@
 {1212}{}{}
 {1213}{}{}
 {1214}{}{Stráž}
-{1215}{}{Prospektorka}
+{1215}{generic_npc}{Prospektor}
 {1216}{}{Pašeráci}
 {1217}{}{}
 {1218}{}{Dan}
@@ -1291,7 +1291,7 @@
 {1391}{}{}
 {1392}{}{}
 {1393}{}{}
-{1394}{}{Překupnice s alkoholem}
+{1394}{}{Překupník s alkoholem}
 {1395}{}{}
 {1396}{}{}
 {1397}{}{Carny Kid}

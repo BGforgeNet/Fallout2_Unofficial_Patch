@@ -76,7 +76,7 @@
 {3801}{}{Uma pequena unidade de armazenamento de energia.}
 {3900}{}{Micro Fusão celular}
 {3901}{}{Uma unidade de produção de energia de tamanho médio. com reator de fusão autônomo.}
-{4000}{}{Stimpak}
+{4000}{item_name}{Stimpak}
 {4001}{}{Uma droga curativa. Quando injetado, a substância proporciona a cura imediata de feridas menores.}
 {4100}{}{Dinheiro}
 {4101}{}{Moeda legal para o mundo de fallout.}
@@ -90,9 +90,9 @@
 {4501}{}{Uma faca, projetada especificamente para arremesso. Feito de titânio e afiada a laser. Min. FO: 3.}
 {4600}{}{Bolsa}
 {4601}{}{Um saco de tamanho médio. Feita a partir de pêlos brahmin.}
-{4700}{}{Kit De Primeiros Socorros}
+{4700}{item_name}{Kit De Primeiros Socorros}
 {4701}{}{Um pequeno kit contendo equipamentos médicos básicos. Bandagens, gaze, spray de anti-séptico e muito mais.}
-{4800}{}{RadAway}
+{4800}{item_name}{RadAway}
 {4801}{}{Uma solução química que elimina partículas de radiação de seus sistema. Leva tempo para fazer efeito.}
 {4900}{}{Antídoto}
 {4901}{}{Uma garrafa contendo um antídoto caseiro para o veneno. Um líquido leitoso com pedaços flutuantes de carne radscorpion.}
@@ -100,12 +100,12 @@
 {5001}{}{This is a reserved item. DO NOT USE.}
 {5100}{}{Dinamite}
 {5101}{}{Um explosivo de alta potência, que consiste em nitroglicerina misturado com a terra de diatomáceas substância absorvente. Inclui um temporizador.}
-{5200}{}{Geiger Counter}
+{5200}{inactive_item}{Contador Geiger}
 {5201}{}{Um modelo de Wattz Eletrônica C-Radz Contador Geiger. Detecta a presença e a força de campos de radiação.}
-{5300}{}{Mentats}
+{5300}{item_name}{Mentats}
 {5301}{}{Uma caixa de remédios que alteram a mente. Aumenta as funções relacionadas à memória e acelera outros processos mentais. Altamente viciante.}
-{5400}{}{Stealth Boy}
-{5401}{}{Um dispositivo Robco de Stealth Boy 3001 discrição pessoal. Gera um campo de modulação que transmite a luz refletida de um lado de um objeto para o outro.}
+{5400}{inactive_item}{Stealth Boy}
+{5401}{inactive_item}{Um dispositivo Robco de Stealth Boy 3001 discrição pessoal. Gera um campo de modulação que transmite a luz refletida de um lado de um objeto para o outro.}
 {5500}{}{Chip de água}
 {5501}{}{Este é um chip de água Vault-Tec. Eles são tipicamente embalados em grupos de cinco unidades por caixa.}
 {5600}{}{Placas de identificação}
@@ -114,7 +114,7 @@
 {5701}{}{Um microfone em miniatura e dispositivo de transmissão.}
 {5800}{}{Fita}
 {5801}{}{Uma fita Wattz Eletrônica Holodisc. Esta fita em particular parece estar em muito mau estado.}
-{5900}{}{Sensor de Movimento}
+{5900}{inactive_item}{Sensor de Movimento}
 {5901}{}{Um sensor de movimento modelo Wattz Electronics C-U. Detecta movimento de material biológico de uma distância de varios metros usando um dispositivo de radar sintonizado. Ter um em seu inventário também o ajudará a evitar encontros ao ar livre (20% Habilidade Sobrevivência).}
 {6000}{}{Estante}
 {6001}{}{Uma estante de madeira.}
@@ -154,7 +154,7 @@
 {7701}{}{Uma gazua eletrônica Micromanipulator FingerStuff de Wattz Eletrônicos. Para abrir fechaduras eletrônicas e dispositivos de segurança.}
 {7800}{}{Pintura distorcida}
 {7801}{}{Uma imagem de um cantor. Obviamente, muito antiga. A imagem tem um revestimento de feltro que ainda está em boas condições.}
-{7900}{}{Chama}
+{7900}{inactive_item}{Chama}
 {7901}{}{Um Flare. Cria uma luz durante um curto período de tempo. O papel está um pouco desgastado, mas está em boas condições. Gire a parte superior para ativá-lo.}
 {8000}{}{First Aid Book}
 {8001}{}{Um livro de estudo sobre os conceitos e uso prático de técnicas de primeiros socorros.}
@@ -170,7 +170,7 @@
 {8501}{}{Um pedaço de Cordex, uma marca militar de explosivos plásticos. Altamente instável e muito destrutivo. Inclui um temporizador.}
 {8600}{}{Scout Handbook}
 {8601}{}{Um livro sobre os métodos e ideais para exploradores. Contem informações práticas em relação à vida ao ar livre.}
-{8700}{}{Buffout}
+{8700}{item_name}{Buffout}
 {8701}{}{Esteróides altamente avançados. Quando fazem efeito aumentam a força e reflexos. Muito viciante.}
 {8800}{}{Relógio}
 {8801}{}{Um relógio caro. Na verdade nem funciona, mas parece muito bonito.}
@@ -178,7 +178,7 @@
 {8901}{}{Um motor elétrico de 40-hp.}
 {9000}{}{Mochila}
 {9001}{}{Uma mochila básica, com correias de transporte opcional.}
-{9100}{}{Saco do médico}
+{9100}{item_name}{Saco do médico}
 {9101}{}{Esta bolsa marrom contém instrumentos e químicos usados por médicos na aplicação de sua profissão.}
 {9200}{}{Cauda de Escorpião}
 {9201}{}{Uma cauda cortada de um radscorpion.}
@@ -214,9 +214,9 @@
 {10701}{}{Uma coleção de ossos estranhos.}
 {10800}{}{Ossos}
 {10801}{}{Uma coleção de ossos estranhos.}
-{10900}{}{Rad-X}
+{10900}{item_name}{Rad-X}
 {10901}{}{Drogas anti-radiação a devem ser tomadas antes da exposição. Sem efeitos colaterais conhecidos.}
-{11000}{}{Psycho}
+{11000}{item_name}{Psycho}
 {11001}{}{Um elemento único com produtos químicos estranhos e desconhecidos, provavelmente de origem militar. Supõe-se que é para aumentar a potencial de combate de um soldado.}
 {11100}{}{.44 magnum FMJ}
 {11101}{}{Munição de calibre .44 para magnum, com jaqueta metálica.}
@@ -284,7 +284,7 @@
 {14201}{}{Um emblema na forma de um símbolo das Crianças da Catedral. De um lado você nota umas saliências e recortes que lembra de uma chave.}
 {14300}{}{Sniper Rifle}
 {14301}{}{Um rifle franco-atirador DKS-501. Uma excelente arma de longo alcance. Originalmente de calibre .308, mas foi modificado para um calibre mais comum .223. Min FO: 5.}
-{14400}{}{Super Stimpak}
+{14400}{item_name}{Super Stimpak}
 {14401}{}{Um avançado produto químico de cura. Muito poderoso. Super Stimpak irá causar uma pequena quantidade de danos após um período de tempo, devido à natureza potente dos produtos químicos utilizados.}
 {14500}{}{Prateleiras}
 {14501}{}{Uma prateleira de madeira.}
@@ -402,7 +402,7 @@
 {20501}{}{Um flare cria uma luz durante um curto período de tempo. O papel é um pouco desgastado, mas está em boas condições. Ele está iluminado.}
 {20600}{}{Dinamite}
 {20601}{}{Um explosivo de alta potência, que consiste em nitroglicerina misturado com a terra de diatomáceas substância absorvente. Inclui um temporizador, que está fazendo tic-tac.}
-{20700}{}{Geiger Counter}
+{20700}{}{Contador Geiger (ligado)}
 {20701}{}{Um modelo de Wattz Eletrônica C-Radz Contador Geiger. Detecta a presença e a força de campos de radiação. Está ligado.}
 {20800}{}{Sensor de Movimento}
 {20801}{}{Um sensor de movimento modelo Wattz Electronics C-U. Detecta movimento de material biológico de uma distância de vários metros usando um dispositivo de radar sintonizado. Está ligado.}
@@ -654,7 +654,7 @@
 {33201}{}{Esta metralhadora cheia arsenais da Guarda Nacional depois que o Exército a substituiu por armas mais recentes. No entanto, a "Grease Gun" era simples e barato de fabricar assim, há muito poucas em uso. Min. FO: 4.}
 {33300}{}{Pílulas de coração}
 {33301}{}{Estas pílulas são usados por pessoas com problemas de coração.}
-{33400}{}{Veneno}
+{33400}{item_name}{Veneno}
 {33401}{}{Uma agulha hipodérmica cheia de veneno poderoso.}
 {33500}{}{Maleta de Moore}
 {33501}{}{Thomas Moore pediu para você levar esta maleta de pele de brahmin para à família Bishop em New Reno. Ela tem uma fechadura de segurança e você não consegue abri-la.}

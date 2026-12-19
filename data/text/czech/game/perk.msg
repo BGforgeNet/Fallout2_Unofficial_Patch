@@ -15,7 +15,7 @@
 {115}{}{Ostrostřelec}
 {116}{}{Tichošlápek}
 {117}{}{Mistr v přežití}
-{118}{}{Mistr kupec}
+{118}{perk}{Mistr kupec}
 {119}{}{Vzdělanec}
 {120}{}{Léčitel}
 {121}{}{Zlatokop}
@@ -44,7 +44,7 @@
 {144}{}{Průvodce}
 {145}{}{Přítel zvířat}
 {146}{}{Pozorovatel}
-{147}{}{Záhadný cizinec}
+{147}{perk}{Záhadný cizinec}
 {148}{}{Ranger}
 {149}{}{Puntičkář}
 {150}{}{Bavič}
@@ -56,21 +56,21 @@
 {156}{}{Závislost na Mentats}
 {157}{}{Závislost na Psycho}
 {158}{}{Závislost na RadAway}
-{159}{}{Zbraň s dlouhým dosahem. Šance na zásah zvýšena o (VN-2)*8}
-{160}{}{Přesnost zbraně. Šance na zásah zvýšena o 20%.}
-{161}{}{Penetrace zbraně. Snižuje TZ o 80%.}
+{159}{perk_name}{Zbraň s dlouhým dosahem}
+{160}{perk_name}{Přesnost zbraně}
+{161}{perk_name}{Penetrace zbraně}
 {162}{}{Zbraň nepřítele povalí.}
-{163}{}{Energo zbroj. +3 SÍ +30 Odol. p. radiaci (možné další efekty)}
+{163}{perk_name}{Energo zbroj}
 {164}{}{Kevlarová zbroj}
-{165}{}{Zbraň s optikou. Šance na zásah zvýšena o (VN-2)*12.}
-{166}{}{Zbraň s rychlonabíječem. Nabíjení trvá pouze jeden Akční bod (namísto dvou).}
-{167}{}{Zbraň s infrahledem. Odstraňuje penalizaci šance na zásah ve tmě.}
-{168}{}{Zbraň nepřítele zapálí. Zaručeně zobrazí tu nejbrutálnější animaci smrti.}
-{169}{}{Zdokonalená zbroj I. +4 SÍ +60 Odol. p. radiaci (možné další efekty)}
-{170}{}{Zdokonalená zbroj II. +4 SÍ + 75 Odol. p. radiaci (možné další efekty)}
+{165}{perk_name}{Zbraň s optikou}
+{166}{perk_name}{Zbraň s rychlonabíječem}
+{167}{perk_name}{Zbraň s infrahledem}
+{168}{perk_name}{Zbraň nepřítele zapálí}
+{169}{perk_name}{Zdokonalená zbroj I}
+{170}{perk_name}{Zdokonalená zbroj II}
 {171}{}{Závislost na Jetu}
 {172}{}{Závislost na hře Tragic}
-{173}{}{Zbroj přidává +2 CH. (not used by any armor).}
+{173}{perk_name}{Zbroj přidává charisma}
 {174}{}{Stahování geckonů}
 {175}{}{Podkožní implantáty}
 {176}{}{Podkožní implantáty Mark II }
@@ -115,7 +115,7 @@
 {215}{}{Snížení hit bodů AutoDokem}
 {216}{}{Snížení hit bodů AutoDokem II}
 {217}{}{Expert Expedice Exkrementů}
-{218}{}{Zbraň nepřítele omráčí. All critical hits cause knockout in addition to their regular effects. Characters with 9 ST have a 1% chance of causing knockout on a regular hit. Characters with 10 ST have a 2% chance of causing knockout on a regular hit. Not used by any weapons in the unmodded game.}
+{218}{perk_name}{Zbraň nepřítele omráčí}
 {219}{}{Poznamenaný}
 {1101}{}{Všímáš si více detailů o lidech kolem tebe. Když někoho prozkoumáš, díky perku "Všímavost" se o něm dozvíš více podrobnějších informací. Zjistíš čím je ozbrojen i přesný počet jeho hit bodů.}
 {1102}{}{Buď jsi studoval tajná bojová umění Východu nebo prostě jen dokážeš udeřit rychleji. V každém případě tě tvoje údery při boji zblízka stojí o 1 akční bod méně.}
@@ -227,11 +227,11 @@
 {1208}{}{Absolvoval jsi lékařský výcvik ve Vault City.}
 {1209}{}{Častou a pravidelnou konzumací kvalitního alkoholu se ti zvýšilo množství tvých Hit bodů.}
 {1210}{}{Častou a pravidelnou konzumací kvalitního alkoholu se ti ještě o trochu zvýšilo množství tvých Hit bodů.}
-{1211}{}{Opakovanou opilostí se ti ještě o trochu snížilo celkové množství tvých Hit bodů. No, pěkně to vedeš!}
+{1211}{rank_one}{Opakovanou opilostí se ti o trochu snížilo celkové množství tvých Hit bodů. No, pěkně to vedeš!}
 {1212}{}{Opakovanou opilostí se ti ještě o trochu snížilo celkové množství tvých Hit bodů. No, pěkně to vedeš!}
 {1213}{}{Opakovaným používáním AutoDoku se ti zvýšilo celkové množství tvých Hit bodů.}
 {1214}{}{Opakovaným používáním AutoDoku se ti ještě o trochu zvýšilo celkové množství tvých Hit bodů.}
-{1215}{}{Opakovaným používáním AutoDoku se ti ještě o trochu snížilo celkové množství tvých Hit bodů.}
+{1215}{rank_one}{Opakovaným používáním AutoDoku se ti o trochu snížilo celkové množství tvých Hit bodů.}
 {1216}{}{Opakovaným používáním AutoDoku se ti ještě o trochu snížilo celkové množství tvých Hit bodů.}
 {1217}{}{Přijde-li na kydání hnoje, můžeš se směle postavit po bok těm nejlepším kydačům.}
 {1218}{}{Zbraň nepřítele omráčí. All critical hits cause knockout in addition to their regular effects. Characters with 9 ST have a 1% chance of causing knockout on a regular hit. Characters with 10 ST have a 2% chance of causing knockout on a regular hit. Not used by any weapons in the unmodded game.}

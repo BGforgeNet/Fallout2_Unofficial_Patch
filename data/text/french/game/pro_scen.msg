@@ -1239,7 +1239,7 @@
 {65500}{}{Tuyau}
 {65600}{}{Générateur électrique}
 {65601}{}{Un Générateur Wattz ElectroBox. Un équipement de secours standard d'avant guerre.}
-{65700}{}{Le Char}
+{65700}{}{Réservoir}
 {65701}{}{Grand réservoir à eau. Il semble en bon état, ce qui est une bonne chose.}
 {65800}{}{Cabine de police}
 {65801}{}{Cabine de police britannique datant de 1960.}
@@ -2028,10 +2028,10 @@
 {117000}{}{Porte}
 {117100}{}{Tuyaux}
 {117101}{}{A set of pipes going into the reactor.}
-{117200}{}{Le Char}
-{117300}{}{Merchi.}
-{117400}{}{Merchi.}
-{117500}{}{Merchi.}
+{117200}{}{Réservoir}
+{117300}{}{Réservoirs}
+{117400}{}{Réservoirs}
+{117500}{}{Réservoirs}
 {117600}{}{Conduit d'aération}
 {117700}{}{Conduit d'aération}
 {117800}{}{Enseigne de la Harpe}
@@ -2047,7 +2047,7 @@
 {118800}{}{Vapeur}
 {118900}{}{Machine}
 {118901}{}{Une pièce détachée pour la centrale.}
-{119000}{}{Le Char}
+{119000}{}{Réservoir}
 {119100}{}{Feu}
 {119200}{}{Eau}
 {119300}{}{Pancarte de Trapper Town}

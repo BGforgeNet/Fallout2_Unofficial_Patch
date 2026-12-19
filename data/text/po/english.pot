@@ -3,14 +3,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-24-17:10+0000\n"
+"POT-Creation-Date: 2026-12-19-19:29+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: BGforge/msg2po v.1.5.3\n"
+"X-Generator: BGforge/msg2po v.1.6.0\n"
 
 #: cuts/afailed.sve:10
 msgid "Chosen. The village dies. All of our futures die, too."
@@ -6661,9 +6661,8 @@ msgstr ""
 msgid "The well is working fine."
 msgstr ""
 
-#: dialog/bcbill.msg:100 dialog/bcjohn.msg:100 dialog/bcrobert.msg:100
-#: dialog/bcsara.msg:100 dialog/fcdocsqa.msg:101 dialog/kctrapr.msg:102
-#: dialog/scjohn.msg:100
+#: dialog/bcbill.msg:100 dialog/bcjohn.msg:100 dialog/fcdocsqa.msg:101
+#: dialog/kctrapr.msg:102 dialog/scjohn.msg:100
 msgid "You see a squatter."
 msgstr ""
 
@@ -7124,10 +7123,10 @@ msgid ""
 msgstr ""
 
 #: dialog/bcdargrd.msg:100 dialog/ccggbak.msg:100 dialog/ccgrdca.msg:100
-#: dialog/ccgrdpa.msg:100 dialog/ccmedgrd.msg:100 dialog/dcchcgrd.msg:100
-#: dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100 dialog/dcrebdor.msg:100
-#: dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100 dialog/mcslgext.msg:100
-#: dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101 dialog/scwesgrd.msg:100
+#: dialog/ccgrdpa.msg:100 dialog/dcchcgrd.msg:100 dialog/dcg1grd.msg:100
+#: dialog/dcmarc.msg:100 dialog/dcrebdor.msg:100 dialog/dcrebgrd.msg:100
+#: dialog/eccvngrd.msg:100 dialog/mcslgext.msg:100 dialog/ncmyrgrd.msg:100
+#: dialog/scbgrd.msg:101 dialog/scwesgrd.msg:100
 msgid "You see a guard."
 msgstr ""
 
@@ -7165,8 +7164,7 @@ msgid ""
 "over with. Baddog, kill!"
 msgstr ""
 
-#: dialog/bcgengrd.msg:100 dialog/bcgengrd.msg:101 dialog/bckarla.msg:100
-#: dialog/bcphil.msg:100
+#: dialog/bcgengrd.msg:100 dialog/bcgengrd.msg:101 dialog/bcphil.msg:100
 msgid "You see a Khan raider."
 msgstr ""
 
@@ -7740,6 +7738,11 @@ msgid ""
 " wants Tandi dead. He's riddled with guilt 'cause he hid and lived, rather "
 "than dying with his\n"
 " gang... and the list goes on and on."
+msgstr ""
+
+#: dialog/bckarla.msg:100
+msgctxt "female_npc"
+msgid "You see a Khan raider."
 msgstr ""
 
 #: dialog/bckarla.msg:101
@@ -8450,6 +8453,11 @@ msgid ""
 " with the vault. He's afraid that someone will take it all away from us if "
 "they find out. So, we're told\n"
 " to drive off anyone who shows up here -- especially the NCR."
+msgstr ""
+
+#: dialog/bcrobert.msg:100 dialog/bcsara.msg:100
+msgctxt "female_npc"
+msgid "You see a squatter."
 msgstr ""
 
 #: dialog/bcrobert.msg:101
@@ -13830,6 +13838,11 @@ msgstr ""
 
 #: dialog/ccmaster.msg:195
 msgid "Droog?"
+msgstr ""
+
+#: dialog/ccmedgrd.msg:100
+msgctxt "female_npc"
+msgid "You see a guard."
 msgstr ""
 
 #: dialog/ccmedgrd.msg:102
@@ -22108,7 +22121,7 @@ msgid "Question?"
 msgstr ""
 
 #: dialog/dcmaggie.msg:196
-msgid "Yeha, how about you and I..."
+msgid "Yeah, how about you and I..."
 msgstr ""
 
 #: dialog/dcmaggie.msg:198
@@ -26931,7 +26944,8 @@ msgstr ""
 msgid "Uggg-K"
 msgstr ""
 
-#: dialog/dcstory1.msg:100 dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
+#: dialog/dcstory1.msg:100
+msgctxt "female_npc"
 msgid "You see a bar patron."
 msgstr ""
 
@@ -30166,7 +30180,11 @@ msgstr ""
 msgid "You have gotten permission for Lara's gang to attack."
 msgstr ""
 
-#: dialog/denbus2.msg:100 dialog/denres1.msg:100
+#: dialog/denbus2.msg:100
+msgid "*** THIS IS WHERE THE TOWN ENTRANCE MESSAGE SHOULD BE ***."
+msgstr ""
+
+#: dialog/denres1.msg:100
 msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
 msgstr ""
 
@@ -32506,8 +32524,8 @@ msgstr ""
 msgid "You see a lean, tan looking man."
 msgstr ""
 
-#: dialog/ecfarmer.msg:101 dialog/ecfarmer.msg:201 dialog/echomest.msg:101
-#: dialog/echomwfe.msg:101
+#: dialog/ecfarmer.msg:101 dialog/echomest.msg:101
+msgctxt "male_npc"
 msgid "You see a farmer."
 msgstr ""
 
@@ -32624,6 +32642,10 @@ msgstr ""
 
 #: dialog/ecfarmer.msg:200
 msgid "You see a lean, tanned woman."
+msgstr ""
+
+#: dialog/ecfarmer.msg:201 dialog/echomwfe.msg:101
+msgid "You see a farmer."
 msgstr ""
 
 #: dialog/ecfarmer.msg:202 dialog/echomwfe.msg:102
@@ -33477,7 +33499,7 @@ msgid "You see a well-traveled person."
 msgstr ""
 
 #: dialog/ecmrchnt.msg:101 dialog/fcmercha.msg:100 dialog/fcmercha.msg:101
-#: dialog/fctnkgmr.msg:100 dialog/fctnkmer.msg:100
+#: dialog/fctnkgmr.msg:100
 msgid "You see a merchant."
 msgstr ""
 
@@ -35991,7 +36013,7 @@ msgid "Chosen One! Join us!"
 msgstr ""
 
 #: dialog/ecwash.msg:316
-msgid "UNWASHED VENGENCE!"
+msgid "UNWASHED VENGEANCE!"
 msgstr ""
 
 #: dialog/ecwash.msg:317
@@ -45815,6 +45837,11 @@ msgstr ""
 msgid "I hope that shipment comes in soon."
 msgstr ""
 
+#: dialog/fctnkmer.msg:100
+msgctxt "female_npc"
+msgid "You see a merchant."
+msgstr ""
+
 #: dialog/fctnkmer.msg:101
 msgid "You see Jenna, the merchant."
 msgstr ""
@@ -47485,7 +47512,7 @@ msgid ""
 "Why don't you talk to that old windbag, that stinking sack Festus, in the "
 "power plant and\n"
 " see if he can dredge some useful information out of his rotting skull. He "
-"may know of a means of optimzing the power plant.\n"
+"may know of a means of optimizing the power plant.\n"
 " I'll let our comrades here in Gecko know of your mission."
 msgstr ""
 
@@ -57499,7 +57526,7 @@ msgstr ""
 
 #: dialog/gsterm.msg:220
 msgid ""
-"Uplink with central PosiedoNet initiated. Enter Primary Security Access Code "
+"Uplink with central PoseidoNet initiated. Enter Primary Security Access Code "
 "Sequence: 70Y644, 008Z21, 9X7299, A46123."
 msgstr ""
 
@@ -73862,6 +73889,10 @@ msgstr ""
 msgid "You see a bar patron drinking a mug of beer."
 msgstr ""
 
+#: dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
+msgid "You see a bar patron."
+msgstr ""
+
 #: dialog/kcggcust.msg:104
 msgid "You see a scruffy looking bar patron. Possibly a trapper."
 msgstr ""
@@ -74256,7 +74287,12 @@ msgid ""
 " of our village."
 msgstr ""
 
-#: dialog/kcitizen.msg:100 dialog/kcitizen.msg:101
+#: dialog/kcitizen.msg:100
+msgctxt "male_npc"
+msgid "You see one of Klamath's citizens."
+msgstr ""
+
+#: dialog/kcitizen.msg:101
 msgid "You see one of Klamath's citizens."
 msgstr ""
 
@@ -82063,7 +82099,8 @@ msgstr ""
 msgid "I need a little space, Davin."
 msgstr ""
 
-#: dialog/mcdavin.msg:1100 dialog/mcmiria.msg:1100
+#: dialog/mcdavin.msg:1100
+msgctxt "male_speaker"
 msgid "I'm completely healed and ready to go."
 msgstr ""
 
@@ -83168,7 +83205,7 @@ msgstr ""
 
 #: dialog/mcgrisha.msg:1228
 msgid ""
-"Boy, dont even try to explain this. I dont want to hear it. I'm gonna get "
+"Boy, don't even try to explain this. I don't want to hear it. I'm gonna get "
 "the preacher, make\n"
 " this all lawful like, and you will leave and take my nephew with you when "
 "you go."
@@ -83176,7 +83213,7 @@ msgstr ""
 
 #: dialog/mcgrisha.msg:1229
 msgid ""
-"I can't say Im not just a little turned on by this, but I've got to do what "
+"I can't say I'm not just a little turned on by this, but I've got to do what "
 "Grisham would've\n"
 " wanted. You two are going to have to get hitched and leave."
 msgstr ""
@@ -85566,6 +85603,10 @@ msgstr ""
 
 #: dialog/mcmiria.msg:1020
 msgid "We need to talk about the distance between us."
+msgstr ""
+
+#: dialog/mcmiria.msg:1100
+msgid "I'm completely healed and ready to go."
 msgstr ""
 
 #: dialog/mcmiria.msg:1300
@@ -93543,8 +93584,8 @@ msgstr ""
 msgid "Ohmigod! "
 msgstr ""
 
-#: dialog/ncboxfan.msg:255 dialog/ncboxfan.msg:288 dialog/ncboxfan.msg:353
-#: dialog/ncboxfan.msg:386
+#: dialog/ncboxfan.msg:255 dialog/ncboxfan.msg:353
+msgctxt "male_speaker"
 msgid "Punch me! Punch me! I want to tell my kids you punched me!"
 msgstr ""
 
@@ -93555,6 +93596,10 @@ msgstr ""
 
 #: dialog/ncboxfan.msg:280 dialog/ncboxfan.msg:380
 msgid "Kiss for luck?"
+msgstr ""
+
+#: dialog/ncboxfan.msg:288 dialog/ncboxfan.msg:386
+msgid "Punch me! Punch me! I want to tell my kids you punched me!"
 msgstr ""
 
 #: dialog/ncboxfan.msg:289 dialog/ncboxfan.msg:354 dialog/ncboxfan.msg:387
@@ -96598,7 +96643,7 @@ msgstr ""
 
 #: dialog/nccorbro.msg:302
 msgid ""
-"*Phewww* That ghoul stinks ta high heaven! Get an air freshner in here "
+"*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here "
 "before I pass out."
 msgstr ""
 
@@ -98928,7 +98973,8 @@ msgid ""
 " having, isn't it?"
 msgstr ""
 
-#: dialog/ncethwri.msg:217 dialog/ncliljes.msg:513
+#: dialog/ncethwri.msg:217
+msgctxt "female_addressee"
 msgid "Sorry. I thought you were someone else."
 msgstr ""
 
@@ -103746,7 +103792,7 @@ msgstr ""
 msgid ""
 "He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, "
 "so don't go paying a visit unless you got REAL\n"
-" business with him. (Smiles evily.) And keep yer business away from his "
+" business with him. (Smiles evilly.) And keep yer business away from his "
 "wife. AND his daughter."
 msgstr ""
 
@@ -108643,6 +108689,10 @@ msgstr ""
 msgid "Hoo ooh?"
 msgstr ""
 
+#: dialog/ncliljes.msg:513
+msgid "Sorry. I thought you were someone else."
+msgstr ""
+
 #: dialog/ncliljes.msg:522
 msgid "Eh...? You again? What do you want now?"
 msgstr ""
@@ -110048,7 +110098,7 @@ msgstr ""
 msgid ""
 "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of "
 "town. Escort me\n"
-" to the Gologtha plain to the south, and I can pay you some chips for your "
+" to the Golgotha plain to the south, and I can pay you some chips for your "
 "trouble."
 msgstr ""
 
@@ -110497,7 +110547,7 @@ msgid "Uh... Thanks for letting me live."
 msgstr ""
 
 #: dialog/nclloyd.msg:1053
-msgid "When you reemerge from the grave Llyod is nowhere to be seen."
+msgid "When you reemerge from the grave Lloyd is nowhere to be seen."
 msgstr ""
 
 #: dialog/nclloyd.msg:1054
@@ -112491,8 +112541,7 @@ msgstr ""
 msgid "Don't go too far, Myron."
 msgstr ""
 
-#: dialog/ncmyrgrd.msg:230 dialog/ncwritee.msg:245 dialog/ncwritee.msg:250
-#: dialog/ncwritee.msg:255
+#: dialog/ncmyrgrd.msg:230 dialog/ncwritee.msg:245 dialog/ncwritee.msg:255
 msgid "It's one of the "
 msgstr ""
 
@@ -115444,8 +115493,8 @@ msgstr ""
 msgid "Sure, I'll be one of your 'companions' for a few chips."
 msgstr ""
 
-#: dialog/ncprosti.msg:314
-msgid "New stranger in towm, looks like..."
+#: dialog/ncprosti.msg:314 dialog/ncprosti.msg:499 dialog/ncprosti.msg:671
+msgid "New stranger in town, looks like..."
 msgstr ""
 
 #: dialog/ncprosti.msg:315
@@ -116185,7 +116234,7 @@ msgstr ""
 
 #: dialog/ncprosti.msg:495 dialog/ncprosti.msg:667 dialog/ncprosti.msg:895
 #: dialog/ncprosti.msg:1068 dialog/ncprosti.msg:1241
-msgid "Only sports going on in Reno nowdays in tonsil hockey..."
+msgid "Only sports going on in Reno nowadays is tonsil hockey..."
 msgstr ""
 
 #: dialog/ncprosti.msg:497 dialog/ncprosti.msg:669 dialog/ncprosti.msg:923
@@ -116197,10 +116246,6 @@ msgstr ""
 #: dialog/ncprosti.msg:498 dialog/ncprosti.msg:670 dialog/ncprosti.msg:898
 #: dialog/ncprosti.msg:1123 dialog/ncprosti.msg:1296
 msgid "I can't believe how many strippers were at Feargus' bachelor party."
-msgstr ""
-
-#: dialog/ncprosti.msg:499 dialog/ncprosti.msg:671
-msgid "New stranger in town, looks like..."
 msgstr ""
 
 #: dialog/ncprosti.msg:501 dialog/ncprosti.msg:673 dialog/ncprosti.msg:903
@@ -116269,8 +116314,8 @@ msgstr ""
 msgid "That man makes my Geiger counter tick."
 msgstr ""
 
-#: dialog/ncprosti.msg:521 dialog/ncprosti.msg:916 dialog/ncprosti.msg:1090
-#: dialog/ncprosti.msg:1263
+#: dialog/ncprosti.msg:521 dialog/ncprosti.msg:693 dialog/ncprosti.msg:916
+#: dialog/ncprosti.msg:1090 dialog/ncprosti.msg:1263
 msgid "If I have to talk to you afterwards, that's extra."
 msgstr ""
 
@@ -116546,10 +116591,6 @@ msgstr ""
 
 #: dialog/ncprosti.msg:690
 msgid "Mmmmm-mmmmm."
-msgstr ""
-
-#: dialog/ncprosti.msg:693
-msgid "If I have to talk to you aftewards, that's extra."
 msgstr ""
 
 #: dialog/ncprosti.msg:734 dialog/ncprosti.msg:965 dialog/ncprosti.msg:1140
@@ -119120,7 +119161,7 @@ msgstr ""
 #: dialog/ncresear.msg:345
 msgid ""
 "Hmmmm. All right then. Let me give you a run-down on what we do here: we "
-"test the effects and potency of a metamphetamine\n"
+"test the effects and potency of a methamphetamine\n"
 " called Jet."
 msgstr ""
 
@@ -119285,7 +119326,7 @@ msgstr ""
 
 #: dialog/ncresear.msg:446
 msgid ""
-"Doesn't purposely injecting experimental metamphetamines into enslaved "
+"Doesn't purposely injecting experimental methamphetamines into enslaved "
 "humans make you question your basic humanity?"
 msgstr ""
 
@@ -124225,7 +124266,7 @@ msgid "There's a horrible odor flowing from the grave."
 msgstr ""
 
 #: dialog/ncwillie.msg:601
-msgid "I ken hear someome movin' round out there!"
+msgid "I ken hear someone movin' round out there!"
 msgstr ""
 
 #: dialog/ncwillie.msg:602
@@ -126145,6 +126186,11 @@ msgstr ""
 msgid "Damn hot, innit,"
 msgstr ""
 
+#: dialog/ncwritee.msg:250
+msgctxt "female_pc"
+msgid "It's one of the "
+msgstr ""
+
 #: dialog/ncwritee.msg:260
 msgid "Get outta here, 'fore we fill you full of holes!"
 msgstr ""
@@ -126705,7 +126751,8 @@ msgstr ""
 msgid "Snake Eyes"
 msgstr ""
 
-#: dialog/newr1.msg:330 game/scrname.msg:443
+#: dialog/newr1.msg:330
+msgctxt "nickname"
 msgid "Wolf"
 msgstr ""
 
@@ -126861,8 +126908,8 @@ msgstr ""
 msgid "Numbers"
 msgstr ""
 
-#: dialog/newr1.msg:370 game/pro_crit.msg:1200 game/pro_crit.msg:21600
-#: game/scrname.msg:730
+#: dialog/newr1.msg:370
+msgctxt "nickname"
 msgid "Mantis"
 msgstr ""
 
@@ -126938,7 +126985,8 @@ msgstr ""
 msgid "Giuseppe"
 msgstr ""
 
-#: dialog/newr1.msg:389 game/pro_crit.msg:20000 game/scrname.msg:654
+#: dialog/newr1.msg:389
+msgctxt "nickname"
 msgid "Butcher"
 msgstr ""
 
@@ -127014,7 +127062,8 @@ msgstr ""
 msgid "Iron Maiden"
 msgstr ""
 
-#: dialog/newr1.msg:417 dialog/rcjane.msg:322 game/pro_item.msg:11600
+#: dialog/newr1.msg:417 dialog/rcjane.msg:322
+msgctxt "nickname"
 msgid "Ripper"
 msgstr ""
 
@@ -127038,7 +127087,8 @@ msgstr ""
 msgid "Rockjaw"
 msgstr ""
 
-#: dialog/newr1.msg:423 game/perk.msg:205
+#: dialog/newr1.msg:423
+msgctxt "nickname"
 msgid "Stonewall"
 msgstr ""
 
@@ -127211,7 +127261,8 @@ msgctxt "made_man_name"
 msgid "Tank"
 msgstr ""
 
-#: dialog/newr1.msg:466 game/trait.msg:101
+#: dialog/newr1.msg:466
+msgctxt "nickname"
 msgid "Bruiser"
 msgstr ""
 
@@ -127219,7 +127270,8 @@ msgstr ""
 msgid "Mynx"
 msgstr ""
 
-#: dialog/newr1.msg:468 game/scrname.msg:402 game/scrname.msg:1300
+#: dialog/newr1.msg:468
+msgctxt "nickname"
 msgid "Scorpion"
 msgstr ""
 
@@ -127575,7 +127627,8 @@ msgstr ""
 msgid "Xander \"the Sure Thing\" Holyland"
 msgstr ""
 
-#: dialog/newr1.msg:705 game/scrname.msg:185 game/scrname.msg:1203
+#: dialog/newr1.msg:705
+msgctxt "nickname"
 msgid "Slim"
 msgstr ""
 
@@ -131548,7 +131601,8 @@ msgid ""
 "day."
 msgstr ""
 
-#: dialog/ocariel.msg:128 dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
+#: dialog/ocariel.msg:128
+msgctxt "female_addressee"
 msgid "You prisoner?"
 msgstr ""
 
@@ -131568,8 +131622,8 @@ msgstr ""
 msgid "How you come here?"
 msgstr ""
 
-#: dialog/ocariel.msg:134 dialog/ocdalia.msg:120 dialog/ocgoris.msg:124
-#: dialog/ocjoseph.msg:129 dialog/ocmatt.msg:113
+#: dialog/ocariel.msg:134 dialog/ocdalia.msg:120
+msgctxt "female_addressee"
 msgid "Are you a prisoner here?"
 msgstr ""
 
@@ -132746,6 +132800,10 @@ msgstr ""
 
 #: dialog/ocgoris.msg:121
 msgid "Besides, I couldn't refuse a friend of Gruthar."
+msgstr ""
+
+#: dialog/ocgoris.msg:124 dialog/ocjoseph.msg:129 dialog/ocmatt.msg:113
+msgid "Are you a prisoner here?"
 msgstr ""
 
 #: dialog/ocgoris.msg:126
@@ -134353,6 +134411,10 @@ msgid ""
 "suggest that you\n"
 " go to one of the bigger cities and see a surgeon. Try the New California "
 "Republic. It's east of here."
+msgstr ""
+
+#: dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
+msgid "You prisoner?"
 msgstr ""
 
 #: dialog/ocjoseph.msg:126
@@ -137724,7 +137786,7 @@ msgid "I just calibrated the IR-spectrometer."
 msgstr ""
 
 #: dialog/qcgensci.msg:112
-msgid "How did the recrystalization go?"
+msgid "How did the recrystallization go?"
 msgstr ""
 
 #: dialog/qcgensci.msg:113
@@ -142637,8 +142699,8 @@ msgid ""
 " with New Reno, direct like. I heard that Ascorti might be workin' on that."
 msgstr ""
 
-#: dialog/rcdick.msg:118
-msgid "Asctorti? Who's that?"
+#: dialog/rcdick.msg:118 dialog/rcrooney.msg:128
+msgid "Ascorti? Who's that?"
 msgstr ""
 
 #: dialog/rcdick.msg:121
@@ -143058,7 +143120,8 @@ msgstr ""
 msgid "Oh, okay. Well, go on with the rest of your story, then."
 msgstr ""
 
-#: dialog/rcdick.msg:207 dialog/rcmodjes.msg:213
+#: dialog/rcdick.msg:207
+msgctxt "male_addressee"
 msgid "I think I've listened to you long enough. Goodbye."
 msgstr ""
 
@@ -145156,7 +145219,8 @@ msgstr ""
 msgid "This guy's already had too much to drink."
 msgstr ""
 
-#: dialog/rcgenpes.msg:126 dialog/rcgenpes.msg:131
+#: dialog/rcgenpes.msg:126
+msgctxt "male_npc"
 msgid "You see a tippler."
 msgstr ""
 
@@ -145174,6 +145238,10 @@ msgstr ""
 
 #: dialog/rcgenpes.msg:130
 msgid "This gal's already had too much to drink."
+msgstr ""
+
+#: dialog/rcgenpes.msg:131
+msgid "You see a tippler."
 msgstr ""
 
 #: dialog/rcgenpes.msg:132
@@ -150205,7 +150273,7 @@ msgid ""
 msgstr ""
 
 #: dialog/rcmodjes.msg:117
-msgid "Mayor Asctorti? Who is that exactly?"
+msgid "Mayor Ascorti? Who is that exactly?"
 msgstr ""
 
 #: dialog/rcmodjes.msg:120
@@ -150520,6 +150588,10 @@ msgid ""
 "Ascorti's the Mayor. He runs Ascorti's Ace downtown. He takes care of buying "
 "and selling a lot\n"
 " of stuff. He's right in the middle of all kinds o' thangs."
+msgstr ""
+
+#: dialog/rcmodjes.msg:213
+msgid "I think I've listened to you long enough. Goodbye."
 msgstr ""
 
 #: dialog/rcmodjes.msg:214
@@ -151009,10 +151081,6 @@ msgstr ""
 
 #: dialog/rcrooney.msg:127
 msgid "I hope that eases what serves you for a conscience."
-msgstr ""
-
-#: dialog/rcrooney.msg:128
-msgid "Ascorti? Who's that?"
 msgstr ""
 
 #: dialog/rcrooney.msg:129
@@ -181655,11 +181723,11 @@ msgid ""
 msgstr ""
 
 #: dialog/wihowitz.msg:200
-msgid "The howizter is already loaded."
+msgid "The howitzer is already loaded."
 msgstr ""
 
 #: dialog/wihowitz.msg:201
-msgid "You load the shell into the howizter."
+msgid "You load the shell into the howitzer."
 msgstr ""
 
 #: dialog/wihowitz.msg:210
@@ -183584,7 +183652,7 @@ msgstr ""
 #: dialog/zcbrahmn.msg:101
 msgid ""
 "The reason for brahmin having two heads is due to\n"
-" early exposure of radation to what used to be called a\n"
+" early exposure of radiation to what used to be called a\n"
 " cow."
 msgstr ""
 
@@ -191422,11 +191490,13 @@ msgstr ""
 msgid " and "
 msgstr ""
 
-#: game/combat.msg:200 game/combat.msg:300
+#: game/combat.msg:200
+msgctxt "male_pc"
 msgid "knocked out"
 msgstr ""
 
-#: game/combat.msg:201 game/combat.msg:301
+#: game/combat.msg:201
+msgctxt "male_pc"
 msgid "knocked down"
 msgstr ""
 
@@ -191446,7 +191516,8 @@ msgstr ""
 msgid "crippled your right arm"
 msgstr ""
 
-#: game/combat.msg:206 game/combat.msg:306
+#: game/combat.msg:206
+msgctxt "male_pc"
 msgid "blinded"
 msgstr ""
 
@@ -191454,7 +191525,8 @@ msgstr ""
 msgid "were killed"
 msgstr ""
 
-#: game/combat.msg:208 game/combat.msg:308
+#: game/combat.msg:208
+msgctxt "male_pc"
 msgid "hit"
 msgstr ""
 
@@ -191463,8 +191535,8 @@ msgstr ""
 msgid "critical"
 msgstr ""
 
-#: game/combat.msg:210 game/combat.msg:260 game/combat.msg:310
-#: game/combat.msg:410
+#: game/combat.msg:210
+msgctxt "male_pc"
 msgid "on fire"
 msgstr ""
 
@@ -191496,7 +191568,8 @@ msgstr ""
 msgid "lost the rest of your ammo"
 msgstr ""
 
-#: game/combat.msg:218 game/combat.msg:318
+#: game/combat.msg:218
+msgctxt "male_pc"
 msgid "fired a dud shot"
 msgstr ""
 
@@ -191504,15 +191577,18 @@ msgstr ""
 msgid "hurt yourself"
 msgstr ""
 
-#: game/combat.msg:220 game/combat.msg:320
+#: game/combat.msg:220
+msgctxt "male_pc"
 msgid "hit randomly"
 msgstr ""
 
-#: game/combat.msg:221 game/combat.msg:321
+#: game/combat.msg:221
+msgctxt "male_pc"
 msgid "crippled a random limb"
 msgstr ""
 
-#: game/combat.msg:222 game/combat.msg:322
+#: game/combat.msg:222
+msgctxt "male_pc"
 msgid "peppered with fragments"
 msgstr ""
 
@@ -191559,6 +191635,11 @@ msgstr ""
 #: game/combat.msg:258
 msgctxt "female_pc"
 msgid "hit"
+msgstr ""
+
+#: game/combat.msg:260
+msgctxt "female_pc"
+msgid "on fire"
 msgstr ""
 
 #: game/combat.msg:261
@@ -191621,6 +191702,14 @@ msgctxt "female_pc"
 msgid "peppered with fragments"
 msgstr ""
 
+#: game/combat.msg:300
+msgid "knocked out"
+msgstr ""
+
+#: game/combat.msg:301
+msgid "knocked down"
+msgstr ""
+
 #: game/combat.msg:302
 msgid "crippled his left leg"
 msgstr ""
@@ -191637,8 +191726,20 @@ msgstr ""
 msgid "crippled his right arm"
 msgstr ""
 
+#: game/combat.msg:306
+msgid "blinded"
+msgstr ""
+
 #: game/combat.msg:307
 msgid "was killed"
+msgstr ""
+
+#: game/combat.msg:308
+msgid "hit"
+msgstr ""
+
+#: game/combat.msg:310
+msgid "on fire"
 msgstr ""
 
 #: game/combat.msg:311
@@ -191669,8 +191770,24 @@ msgstr ""
 msgid "lost the rest of his ammo"
 msgstr ""
 
+#: game/combat.msg:318
+msgid "fired a dud shot"
+msgstr ""
+
 #: game/combat.msg:319
 msgid "hurt himself"
+msgstr ""
+
+#: game/combat.msg:320
+msgid "hit randomly"
+msgstr ""
+
+#: game/combat.msg:321
+msgid "crippled a random limb"
+msgstr ""
+
+#: game/combat.msg:322
+msgid "peppered with fragments"
 msgstr ""
 
 #: game/combat.msg:400
@@ -191712,6 +191829,11 @@ msgstr ""
 #: game/combat.msg:408
 msgctxt "female_npc"
 msgid "hit"
+msgstr ""
+
+#: game/combat.msg:410
+msgctxt "female_npc"
+msgid "on fire"
 msgstr ""
 
 #: game/combat.msg:411
@@ -191786,11 +191908,13 @@ msgstr ""
 msgid "%s were hit for %d hit points"
 msgstr ""
 
-#: game/combat.msg:514 game/combat.msg:614
+#: game/combat.msg:514
+msgctxt "male_pc"
 msgid "%s critically missed"
 msgstr ""
 
-#: game/combat.msg:515 game/combat.msg:615
+#: game/combat.msg:515
+msgctxt "male_pc"
 msgid "%s missed"
 msgstr ""
 
@@ -191830,11 +191954,13 @@ msgstr ""
 msgid "%s were critically hit for no damage"
 msgstr ""
 
-#: game/combat.msg:533 game/combat.msg:633
+#: game/combat.msg:533
+msgctxt "male_pc"
 msgid "%s critically missed and took 1 hit point"
 msgstr ""
 
-#: game/combat.msg:534 game/combat.msg:634
+#: game/combat.msg:534
+msgctxt "male_pc"
 msgid "%s critically missed and took %d hit points"
 msgstr ""
 
@@ -191943,6 +192069,14 @@ msgstr ""
 msgid "%s was hit for %d hit points"
 msgstr ""
 
+#: game/combat.msg:614
+msgid "%s critically missed"
+msgstr ""
+
+#: game/combat.msg:615
+msgid "%s missed"
+msgstr ""
+
 #: game/combat.msg:620
 msgid "%s was critically hit for %d hit points"
 msgstr ""
@@ -191977,6 +192111,14 @@ msgstr ""
 
 #: game/combat.msg:628
 msgid "%s was critically hit for no damage"
+msgstr ""
+
+#: game/combat.msg:633
+msgid "%s critically missed and took 1 hit point"
+msgstr ""
+
+#: game/combat.msg:634
+msgid "%s critically missed and took %d hit points"
 msgstr ""
 
 #: game/combat.msg:708
@@ -192082,17 +192224,13 @@ msgstr ""
 msgid "the head"
 msgstr ""
 
-#: game/combat.msg:1111 game/combat.msg:1181 game/combat.msg:1211
-#: game/combat.msg:1251 game/combat.msg:1271 game/combat.msg:1461
-#: game/combat.msg:1491 game/combat.msg:1511 game/combat.msg:1601
-#: game/combat.msg:1851 game/combat.msg:1991 game/combat.msg:2001
+#: game/combat.msg:1111
+msgctxt "human_hit_location"
 msgid "the left arm"
 msgstr ""
 
-#: game/combat.msg:1112 game/combat.msg:1182 game/combat.msg:1212
-#: game/combat.msg:1252 game/combat.msg:1272 game/combat.msg:1462
-#: game/combat.msg:1492 game/combat.msg:1512 game/combat.msg:1602
-#: game/combat.msg:1852 game/combat.msg:1992 game/combat.msg:2002
+#: game/combat.msg:1112
+msgctxt "human_hit_location"
 msgid "the right arm"
 msgstr ""
 
@@ -192103,21 +192241,19 @@ msgstr ""
 msgid "the torso"
 msgstr ""
 
-#: game/combat.msg:1114 game/combat.msg:1184 game/combat.msg:1194
-#: game/combat.msg:1214 game/combat.msg:1244 game/combat.msg:1254
+#: game/combat.msg:1114 game/combat.msg:1184 game/combat.msg:1214
 #: game/combat.msg:1274 game/combat.msg:1464 game/combat.msg:1494
-#: game/combat.msg:1514 game/combat.msg:1554 game/combat.msg:1604
-#: game/combat.msg:1664 game/combat.msg:1674 game/combat.msg:1684
-#: game/combat.msg:1854 game/combat.msg:1994 game/combat.msg:2004
+#: game/combat.msg:1514 game/combat.msg:1604 game/combat.msg:1664
+#: game/combat.msg:1674 game/combat.msg:1684 game/combat.msg:1854
+#: game/combat.msg:1994 game/combat.msg:2004
 msgid "the right leg"
 msgstr ""
 
-#: game/combat.msg:1115 game/combat.msg:1185 game/combat.msg:1195
-#: game/combat.msg:1215 game/combat.msg:1245 game/combat.msg:1255
+#: game/combat.msg:1115 game/combat.msg:1185 game/combat.msg:1215
 #: game/combat.msg:1275 game/combat.msg:1465 game/combat.msg:1495
-#: game/combat.msg:1515 game/combat.msg:1555 game/combat.msg:1605
-#: game/combat.msg:1665 game/combat.msg:1675 game/combat.msg:1685
-#: game/combat.msg:1855 game/combat.msg:1995 game/combat.msg:2005
+#: game/combat.msg:1515 game/combat.msg:1605 game/combat.msg:1665
+#: game/combat.msg:1675 game/combat.msg:1685 game/combat.msg:1855
+#: game/combat.msg:1995 game/combat.msg:2005
 msgid "the left leg"
 msgstr ""
 
@@ -192221,12 +192357,36 @@ msgstr ""
 msgid "the regulator"
 msgstr ""
 
+#: game/combat.msg:1181 game/combat.msg:1211 game/combat.msg:1251
+#: game/combat.msg:1271 game/combat.msg:1461 game/combat.msg:1491
+#: game/combat.msg:1511 game/combat.msg:1601 game/combat.msg:1851
+#: game/combat.msg:1991 game/combat.msg:2001
+msgid "the left arm"
+msgstr ""
+
+#: game/combat.msg:1182 game/combat.msg:1212 game/combat.msg:1252
+#: game/combat.msg:1272 game/combat.msg:1462 game/combat.msg:1492
+#: game/combat.msg:1512 game/combat.msg:1602 game/combat.msg:1852
+#: game/combat.msg:1992 game/combat.msg:2002
+msgid "the right arm"
+msgstr ""
+
 #: game/combat.msg:1191 game/combat.msg:1241 game/combat.msg:1551
 msgid "the left paw"
 msgstr ""
 
 #: game/combat.msg:1192 game/combat.msg:1242 game/combat.msg:1552
 msgid "the right paw"
+msgstr ""
+
+#: game/combat.msg:1194 game/combat.msg:1244 game/combat.msg:1554
+msgctxt "hind_leg"
+msgid "the right leg"
+msgstr ""
+
+#: game/combat.msg:1195 game/combat.msg:1245 game/combat.msg:1555
+msgctxt "hind_leg"
+msgid "the left leg"
 msgstr ""
 
 #: game/combat.msg:1221 game/combat.msg:1235 game/combat.msg:1591
@@ -192271,6 +192431,16 @@ msgstr ""
 
 #: game/combat.msg:1237
 msgid "the ovipositor"
+msgstr ""
+
+#: game/combat.msg:1254
+msgctxt "creature_leg"
+msgid "the right leg"
+msgstr ""
+
+#: game/combat.msg:1255
+msgctxt "creature_leg"
+msgid "the left leg"
 msgstr ""
 
 #: game/combat.msg:1501 game/combat.msg:1502 game/combat.msg:1504
@@ -193326,8 +193496,8 @@ msgstr ""
 msgid ", knocking the pollen out of it"
 msgstr ""
 
-#: game/combat.msg:6405 game/combat.msg:6705 game/combat.msg:6805
-#: game/combat.msg:6905 game/combat.msg:7005
+#: game/combat.msg:6405
+msgctxt "spore_plant"
 msgid ", almost tipping it over"
 msgstr ""
 
@@ -193474,6 +193644,11 @@ msgstr ""
 
 #: game/combat.msg:6704
 msgid ", knocking the stuffing out of it"
+msgstr ""
+
+#: game/combat.msg:6705 game/combat.msg:6805 game/combat.msg:6905
+#: game/combat.msg:7005
+msgid ", almost tipping it over"
 msgstr ""
 
 #: game/combat.msg:6706
@@ -200650,7 +200825,8 @@ msgstr ""
 msgid "You must use all character points"
 msgstr ""
 
-#: game/editor.msg:119 game/editor.msg:143 game/editor.msg:158
+#: game/editor.msg:119
+msgctxt "character_points"
 msgid "before starting the game!"
 msgstr ""
 
@@ -200742,7 +200918,8 @@ msgstr ""
 msgid "OPTIONAL TRAITS"
 msgstr ""
 
-#: game/editor.msg:140 game/editor.msg:148
+#: game/editor.msg:140
+msgctxt "tag_skills"
 msgid "You already have the maximum of"
 msgstr ""
 
@@ -200752,6 +200929,11 @@ msgstr ""
 
 #: game/editor.msg:142
 msgid "You must select all tag skills"
+msgstr ""
+
+#: game/editor.msg:143
+msgctxt "tag_skills"
+msgid "before starting the game!"
 msgstr ""
 
 #: game/editor.msg:144
@@ -200773,6 +200955,10 @@ msgid ""
 "Optional traits describe your character in more detail.  All traits will "
 "have positive and negative effects.  You may choose up to two traits during "
 "creation."
+msgstr ""
+
+#: game/editor.msg:148
+msgid "You already have the maximum of"
 msgstr ""
 
 #: game/editor.msg:149
@@ -200812,6 +200998,10 @@ msgstr ""
 
 #: game/editor.msg:157
 msgid "All stats must be between 1 and 10"
+msgstr ""
+
+#: game/editor.msg:158
+msgid "before starting the game!"
 msgstr ""
 
 #: game/editor.msg:160
@@ -201334,10 +201524,9 @@ msgstr ""
 msgid "Porn Star"
 msgstr ""
 
-#: game/editor.msg:1020 game/pro_crit.msg:21700 game/pro_crit.msg:21800
-#: game/scrname.msg:147 game/scrname.msg:608 game/scrname.msg:727
-#: game/scrname.msg:1009 game/scrname.msg:1014 game/scrname.msg:1015
-#: game/scrname.msg:1034
+#: game/editor.msg:1020 game/pro_crit.msg:21700 game/scrname.msg:147
+#: game/scrname.msg:608 game/scrname.msg:727 game/scrname.msg:1009
+#: game/scrname.msg:1014 game/scrname.msg:1015 game/scrname.msg:1034
 msgid "Slaver"
 msgstr ""
 
@@ -203408,7 +203597,8 @@ msgstr ""
 msgid "Survivalist"
 msgstr ""
 
-#: game/perk.msg:118 game/pro_crit.msg:6000 game/pro_crit.msg:6100
+#: game/perk.msg:118
+msgctxt "perk"
 msgid "Master Trader"
 msgstr ""
 
@@ -203524,14 +203714,12 @@ msgstr ""
 msgid "Scout"
 msgstr ""
 
-#: game/perk.msg:147 game/pro_crit.msg:27000 game/pro_crit.msg:27100
-#: game/pro_crit.msg:28000 game/pro_crit.msg:28100 game/pro_crit.msg:28200
-#: game/pro_crit.msg:28300 game/pro_crit.msg:28400 game/pro_crit.msg:28500
-#: game/pro_crit.msg:28600 game/pro_crit.msg:28700 game/scrname.msg:832
+#: game/perk.msg:147
+msgctxt "perk"
 msgid "Mysterious Stranger"
 msgstr ""
 
-#: game/perk.msg:148 game/scrname.msg:585
+#: game/perk.msg:148
 msgid "Ranger"
 msgstr ""
 
@@ -203575,15 +203763,18 @@ msgstr ""
 msgid "RadAway Addiction"
 msgstr ""
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr ""
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr ""
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr ""
 
@@ -203591,7 +203782,8 @@ msgstr ""
 msgid "Weapon Knockback"
 msgstr ""
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr ""
 
@@ -203599,27 +203791,33 @@ msgstr ""
 msgid "Combat Armor"
 msgstr ""
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr ""
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr ""
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr ""
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr ""
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr ""
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr ""
 
@@ -203631,7 +203829,8 @@ msgstr ""
 msgid "Tragic Addiction"
 msgstr ""
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr ""
 
@@ -203759,6 +203958,10 @@ msgstr ""
 msgid "Salesman"
 msgstr ""
 
+#: game/perk.msg:205
+msgid "Stonewall"
+msgstr ""
+
 #: game/perk.msg:206
 msgid "Thief"
 msgstr ""
@@ -203807,7 +204010,8 @@ msgstr ""
 msgid "Expert Excrement Expeditor"
 msgstr ""
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr ""
 
@@ -204177,6 +204381,46 @@ msgstr ""
 msgid "You feel nauseous."
 msgstr ""
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr ""
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr ""
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr ""
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr ""
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr ""
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr ""
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr ""
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr ""
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr ""
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr ""
+
 #: game/perk.msg:1171
 msgid ""
 "Everything is moving so slowly... you need to get some more Jet, right NOW!"
@@ -204184,6 +204428,10 @@ msgstr ""
 
 #: game/perk.msg:1172
 msgid "You feel a burning desire to open another box of Tragic cards."
+msgstr ""
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
 msgstr ""
 
 #: game/perk.msg:1174
@@ -204375,7 +204623,12 @@ msgid ""
 "Your hit points have been enhanced a little more by repeated drunkeness."
 msgstr ""
 
-#: game/perk.msg:1211 game/perk.msg:1212
+#: game/perk.msg:1211
+msgctxt "rank_one"
+msgid "Your hit points have been lowered slightly by repeated drunkeness."
+msgstr ""
+
+#: game/perk.msg:1212
 msgid "Your hit points have been lowered slightly by repeated drunkeness."
 msgstr ""
 
@@ -204390,13 +204643,23 @@ msgid ""
 "Doc."
 msgstr ""
 
-#: game/perk.msg:1215 game/perk.msg:1216
+#: game/perk.msg:1215
+msgctxt "rank_one"
+msgid ""
+"Your hit points have been lowered slightly by repeated use of the Auto-Doc."
+msgstr ""
+
+#: game/perk.msg:1216
 msgid ""
 "Your hit points have been lowered slightly by repeated use of the Auto-Doc."
 msgstr ""
 
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
+msgstr ""
+
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
 msgstr ""
 
 #: game/perk.msg:1219
@@ -204413,8 +204676,12 @@ msgstr ""
 msgid "Hero Female"
 msgstr ""
 
-#: game/pro_crit.msg:300 game/pro_crit.msg:400 game/scrname.msg:156
-#: game/scrname.msg:222
+#: game/pro_crit.msg:300
+msgctxt "male_npc"
+msgid "Villager"
+msgstr ""
+
+#: game/pro_crit.msg:400
 msgid "Villager"
 msgstr ""
 
@@ -204469,6 +204736,10 @@ msgstr ""
 msgid "A typical large rat."
 msgstr ""
 
+#: game/pro_crit.msg:1200 game/pro_crit.msg:21600 game/scrname.msg:730
+msgid "Mantis"
+msgstr ""
+
 #: game/pro_crit.msg:1201
 msgid "A mutated Mantis."
 msgstr ""
@@ -204489,23 +204760,48 @@ msgstr ""
 msgid "Handsome Slave"
 msgstr ""
 
-#: game/pro_crit.msg:1900 game/pro_crit.msg:2000
+#: game/pro_crit.msg:1900
+msgctxt "female_npc"
 msgid "Healthy Slave"
 msgstr ""
 
-#: game/pro_crit.msg:2100 game/pro_crit.msg:2200
+#: game/pro_crit.msg:2000
+msgid "Healthy Slave"
+msgstr ""
+
+#: game/pro_crit.msg:2100
+msgctxt "female_npc"
 msgid "Strong Slave"
 msgstr ""
 
-#: game/pro_crit.msg:2300 game/pro_crit.msg:2400
+#: game/pro_crit.msg:2200
+msgid "Strong Slave"
+msgstr ""
+
+#: game/pro_crit.msg:2300
+msgctxt "female_npc"
 msgid "Combat Slave"
 msgstr ""
 
-#: game/pro_crit.msg:2500 game/pro_crit.msg:2600
+#: game/pro_crit.msg:2400
+msgid "Combat Slave"
+msgstr ""
+
+#: game/pro_crit.msg:2500
+msgctxt "female_npc"
 msgid "Clever Slave"
 msgstr ""
 
-#: game/pro_crit.msg:2700 game/pro_crit.msg:2800
+#: game/pro_crit.msg:2600
+msgid "Clever Slave"
+msgstr ""
+
+#: game/pro_crit.msg:2700
+msgctxt "female_npc"
+msgid "Generic Slave"
+msgstr ""
+
+#: game/pro_crit.msg:2800
 msgid "Generic Slave"
 msgstr ""
 
@@ -204513,43 +204809,93 @@ msgstr ""
 msgid "Anna"
 msgstr ""
 
-#: game/pro_crit.msg:3000 game/pro_crit.msg:3100
+#: game/pro_crit.msg:3000
+msgctxt "male_npc"
 msgid "Tough Thug"
 msgstr ""
 
-#: game/pro_crit.msg:3200 game/pro_crit.msg:3300
+#: game/pro_crit.msg:3100
+msgid "Tough Thug"
+msgstr ""
+
+#: game/pro_crit.msg:3200
+msgctxt "male_npc"
 msgid "Melee Thug"
 msgstr ""
 
-#: game/pro_crit.msg:3400 game/pro_crit.msg:3500
+#: game/pro_crit.msg:3300
+msgid "Melee Thug"
+msgstr ""
+
+#: game/pro_crit.msg:3400
+msgctxt "male_npc"
 msgid "Agile Thug"
 msgstr ""
 
-#: game/pro_crit.msg:3600 game/pro_crit.msg:3700
+#: game/pro_crit.msg:3500
+msgid "Agile Thug"
+msgstr ""
+
+#: game/pro_crit.msg:3600
+msgctxt "male_npc"
 msgid "Gun Thug"
 msgstr ""
 
-#: game/pro_crit.msg:3800 game/pro_crit.msg:3900
+#: game/pro_crit.msg:3700
+msgid "Gun Thug"
+msgstr ""
+
+#: game/pro_crit.msg:3800
+msgctxt "male_npc"
 msgid "Big Gun Thug"
 msgstr ""
 
-#: game/pro_crit.msg:4000 game/pro_crit.msg:4100
+#: game/pro_crit.msg:3900
+msgid "Big Gun Thug"
+msgstr ""
+
+#: game/pro_crit.msg:4000
+msgctxt "male_npc"
 msgid "Tough Guard"
 msgstr ""
 
-#: game/pro_crit.msg:4200 game/pro_crit.msg:4300
+#: game/pro_crit.msg:4100
+msgid "Tough Guard"
+msgstr ""
+
+#: game/pro_crit.msg:4200
 msgid "Melee Guard"
 msgstr ""
 
-#: game/pro_crit.msg:4400 game/pro_crit.msg:4500
+#: game/pro_crit.msg:4300
+msgctxt "female_npc"
+msgid "Melee Guard"
+msgstr ""
+
+#: game/pro_crit.msg:4400
 msgid "Agile Guard"
 msgstr ""
 
-#: game/pro_crit.msg:4600 game/pro_crit.msg:4700
+#: game/pro_crit.msg:4500
+msgctxt "female_npc"
+msgid "Agile Guard"
+msgstr ""
+
+#: game/pro_crit.msg:4600
+msgctxt "male_npc"
 msgid "Gun Guard"
 msgstr ""
 
-#: game/pro_crit.msg:4800 game/pro_crit.msg:4900
+#: game/pro_crit.msg:4700
+msgid "Gun Guard"
+msgstr ""
+
+#: game/pro_crit.msg:4800
+msgctxt "male_npc"
+msgid "Big Gun Guard"
+msgstr ""
+
+#: game/pro_crit.msg:4900
 msgid "Big Gun Guard"
 msgstr ""
 
@@ -204569,35 +204915,84 @@ msgstr ""
 msgid "Child (Female)"
 msgstr ""
 
-#: game/pro_crit.msg:5400 game/pro_crit.msg:5500
+#: game/pro_crit.msg:5400
+msgctxt "male_npc"
 msgid "Loser"
 msgstr ""
 
-#: game/pro_crit.msg:5600 game/pro_crit.msg:5700
+#: game/pro_crit.msg:5500
+msgid "Loser"
+msgstr ""
+
+#: game/pro_crit.msg:5600
+msgctxt "male_npc"
 msgid "Bad Merchant"
 msgstr ""
 
-#: game/pro_crit.msg:5800 game/pro_crit.msg:5900
+#: game/pro_crit.msg:5700
+msgid "Bad Merchant"
+msgstr ""
+
+#: game/pro_crit.msg:5800
+msgctxt "male_npc"
 msgid "Average Merchant"
 msgstr ""
 
-#: game/pro_crit.msg:6300 game/pro_crit.msg:6400
+#: game/pro_crit.msg:5900
+msgid "Average Merchant"
+msgstr ""
+
+#: game/pro_crit.msg:6000
+msgctxt "male_npc"
+msgid "Master Trader"
+msgstr ""
+
+#: game/pro_crit.msg:6100
+msgid "Master Trader"
+msgstr ""
+
+#: game/pro_crit.msg:6300
+msgctxt "male_npc"
 msgid "Weak Peasant"
 msgstr ""
 
-#: game/pro_crit.msg:6500 game/pro_crit.msg:6600
+#: game/pro_crit.msg:6400
+msgid "Weak Peasant"
+msgstr ""
+
+#: game/pro_crit.msg:6500
+msgctxt "male_npc"
 msgid "Average Peasant"
 msgstr ""
 
-#: game/pro_crit.msg:6700 game/pro_crit.msg:6800
+#: game/pro_crit.msg:6600
+msgid "Average Peasant"
+msgstr ""
+
+#: game/pro_crit.msg:6700
+msgctxt "male_npc"
 msgid "Strong Peasant"
 msgstr ""
 
-#: game/pro_crit.msg:6900 game/pro_crit.msg:7000
+#: game/pro_crit.msg:6800
+msgid "Strong Peasant"
+msgstr ""
+
+#: game/pro_crit.msg:6900
 msgid "Weak Melee Guard"
 msgstr ""
 
-#: game/pro_crit.msg:7100 game/pro_crit.msg:7200
+#: game/pro_crit.msg:7000
+msgctxt "female_npc"
+msgid "Weak Melee Guard"
+msgstr ""
+
+#: game/pro_crit.msg:7100
+msgctxt "male_npc"
+msgid "Weak Gun Guard"
+msgstr ""
+
+#: game/pro_crit.msg:7200
 msgid "Weak Gun Guard"
 msgstr ""
 
@@ -204685,8 +205080,12 @@ msgstr ""
 msgid "Up Class Citizen (M)"
 msgstr ""
 
-#: game/pro_crit.msg:9500 game/pro_crit.msg:9600 game/scrname.msg:214
-#: game/scrname.msg:609
+#: game/pro_crit.msg:9500 game/scrname.msg:214 game/scrname.msg:609
+msgid "Trapper"
+msgstr ""
+
+#: game/pro_crit.msg:9600
+msgctxt "female_npc"
 msgid "Trapper"
 msgstr ""
 
@@ -204837,7 +205236,12 @@ msgstr ""
 msgid "Slaver Overseer"
 msgstr ""
 
-#: game/pro_crit.msg:14200 game/pro_crit.msg:14300
+#: game/pro_crit.msg:14200
+msgctxt "male_npc"
+msgid "Grand Master Trader"
+msgstr ""
+
+#: game/pro_crit.msg:14300
 msgid "Grand Master Trader"
 msgstr ""
 
@@ -204903,8 +205307,12 @@ msgstr ""
 msgid "Rondo"
 msgstr ""
 
-#: game/pro_crit.msg:16700 game/pro_crit.msg:16800 game/pro_crit.msg:16900
-#: game/scrname.msg:569
+#: game/pro_crit.msg:16700 game/pro_crit.msg:16900 game/scrname.msg:569
+msgid "Ranch Hand"
+msgstr ""
+
+#: game/pro_crit.msg:16800
+msgctxt "female_npc"
 msgid "Ranch Hand"
 msgstr ""
 
@@ -204948,7 +205356,12 @@ msgstr ""
 msgid "B. Hunter Lead (7-12)"
 msgstr ""
 
-#: game/pro_crit.msg:18400 game/pro_crit.msg:18500
+#: game/pro_crit.msg:18400
+msgid "Bounty Hunter (7-12)"
+msgstr ""
+
+#: game/pro_crit.msg:18500
+msgctxt "female_npc"
 msgid "Bounty Hunter (7-12)"
 msgstr ""
 
@@ -204956,7 +205369,12 @@ msgstr ""
 msgid "B. Hunter Lead (13-18)"
 msgstr ""
 
-#: game/pro_crit.msg:18700 game/pro_crit.msg:18800
+#: game/pro_crit.msg:18700
+msgid "Bounty Hunter (13-18)"
+msgstr ""
+
+#: game/pro_crit.msg:18800
+msgctxt "female_npc"
 msgid "Bounty Hunter (13-18)"
 msgstr ""
 
@@ -204996,11 +205414,20 @@ msgstr ""
 msgid "Zeke"
 msgstr ""
 
+#: game/pro_crit.msg:20000 game/scrname.msg:654
+msgid "Butcher"
+msgstr ""
+
 #: game/pro_crit.msg:20100 game/scrname.msg:144
 msgid "Petey"
 msgstr ""
 
-#: game/pro_crit.msg:20200 game/pro_crit.msg:20300
+#: game/pro_crit.msg:20200
+msgid "Primitive Hunter"
+msgstr ""
+
+#: game/pro_crit.msg:20300
+msgctxt "female_npc"
 msgid "Primitive Hunter"
 msgstr ""
 
@@ -205017,7 +205444,7 @@ msgstr ""
 msgid "Holy Woman"
 msgstr ""
 
-#: game/pro_crit.msg:20800 game/pro_crit.msg:21000
+#: game/pro_crit.msg:20800
 msgid "Nomad- Low"
 msgstr ""
 
@@ -205025,27 +205452,57 @@ msgstr ""
 msgid "Nomad- Med"
 msgstr ""
 
+#: game/pro_crit.msg:21000
+msgctxt "female_npc"
+msgid "Nomad- Low"
+msgstr ""
+
 #: game/pro_crit.msg:21200 game/pro_crit.msg:21300 game/scrname.msg:724
 msgid "Bandit"
 msgstr ""
 
-#: game/pro_crit.msg:21400 game/pro_crit.msg:21500 game/scrname.msg:593
+#: game/pro_crit.msg:21400
+msgctxt "male_npc"
 msgid "Farmer"
+msgstr ""
+
+#: game/pro_crit.msg:21500 game/scrname.msg:593
+msgid "Farmer"
+msgstr ""
+
+#: game/pro_crit.msg:21800
+msgctxt "female_npc"
+msgid "Slaver"
 msgstr ""
 
 #: game/pro_crit.msg:21900
 msgid "Wild Brahmin"
 msgstr ""
 
-#: game/pro_crit.msg:22000 game/pro_crit.msg:22100 game/scrname.msg:886
+#: game/pro_crit.msg:22000 game/scrname.msg:886
 msgid "Homesteader"
 msgstr ""
 
-#: game/pro_crit.msg:22200 game/pro_crit.msg:22300
+#: game/pro_crit.msg:22100
+msgctxt "female_npc"
+msgid "Homesteader"
+msgstr ""
+
+#: game/pro_crit.msg:22200
 msgid "Vault City Patrol"
 msgstr ""
 
-#: game/pro_crit.msg:22400 game/pro_crit.msg:22500
+#: game/pro_crit.msg:22300
+msgctxt "female_npc"
+msgid "Vault City Patrol"
+msgstr ""
+
+#: game/pro_crit.msg:22400
+msgid "Strong Slaver"
+msgstr ""
+
+#: game/pro_crit.msg:22500
+msgctxt "female_npc"
 msgid "Strong Slaver"
 msgstr ""
 
@@ -205073,22 +205530,40 @@ msgstr ""
 msgid "Fisherwoman"
 msgstr ""
 
-#: game/pro_crit.msg:23200 game/pro_crit.msg:23300 game/scrname.msg:835
+#: game/pro_crit.msg:23200 game/scrname.msg:835
 msgid "Wilder"
 msgstr ""
 
-#: game/pro_crit.msg:23400 game/pro_crit.msg:23500 game/scrname.msg:605
-#: game/scrname.msg:1394
+#: game/pro_crit.msg:23300
+msgctxt "female_npc"
+msgid "Wilder"
+msgstr ""
+
+#: game/pro_crit.msg:23400 game/scrname.msg:605 game/scrname.msg:1394
 msgid "Bootlegger"
 msgstr ""
 
-#: game/pro_crit.msg:23600 game/pro_crit.msg:23700 game/scrname.msg:863
-#: game/scrname.msg:1215
+#: game/pro_crit.msg:23500
+msgctxt "female_npc"
+msgid "Bootlegger"
+msgstr ""
+
+#: game/pro_crit.msg:23600
+msgctxt "male_npc"
 msgid "Prospector"
 msgstr ""
 
-#: game/pro_crit.msg:23800 game/pro_crit.msg:23900 game/scrname.msg:356
-#: game/scrname.msg:581 game/scrname.msg:588
+#: game/pro_crit.msg:23700
+msgid "Prospector"
+msgstr ""
+
+#: game/pro_crit.msg:23800 game/scrname.msg:356 game/scrname.msg:581
+#: game/scrname.msg:588
+msgid "Raider"
+msgstr ""
+
+#: game/pro_crit.msg:23900
+msgctxt "female_npc"
 msgid "Raider"
 msgstr ""
 
@@ -205132,16 +205607,31 @@ msgstr ""
 msgid "Mean Centaur"
 msgstr ""
 
-#: game/pro_crit.msg:25000 game/pro_crit.msg:25100
+#: game/pro_crit.msg:25000
 msgid "Enclave Patrol"
 msgstr ""
 
-#: game/pro_crit.msg:25200 game/pro_crit.msg:25300
+#: game/pro_crit.msg:25100
+msgctxt "female_npc"
+msgid "Enclave Patrol"
+msgstr ""
+
+#: game/pro_crit.msg:25200
+msgctxt "male_npc"
 msgid "Press Gang"
 msgstr ""
 
-#: game/pro_crit.msg:25400 game/pro_crit.msg:25500 game/pro_crit.msg:35900
-#: game/pro_crit.msg:36000 game/scrname.msg:586 game/scrname.msg:587
+#: game/pro_crit.msg:25300
+msgid "Press Gang"
+msgstr ""
+
+#: game/pro_crit.msg:25400 game/pro_crit.msg:35900 game/pro_crit.msg:36000
+#: game/scrname.msg:586 game/scrname.msg:587
+msgid "Mercenary"
+msgstr ""
+
+#: game/pro_crit.msg:25500
+msgctxt "female_npc"
 msgid "Mercenary"
 msgstr ""
 
@@ -205169,7 +205659,12 @@ msgstr ""
 msgid "NCR Ranger"
 msgstr ""
 
-#: game/pro_crit.msg:26300 game/pro_crit.msg:26400 game/scrname.msg:871
+#: game/pro_crit.msg:26300 game/scrname.msg:871
+msgid "Marauder"
+msgstr ""
+
+#: game/pro_crit.msg:26400
+msgctxt "female_npc"
 msgid "Marauder"
 msgstr ""
 
@@ -205191,6 +205686,17 @@ msgstr ""
 
 #: game/pro_crit.msg:26900
 msgid "Bridge Guardian"
+msgstr ""
+
+#: game/pro_crit.msg:27000 game/pro_crit.msg:28000 game/pro_crit.msg:28200
+#: game/pro_crit.msg:28400 game/pro_crit.msg:28600
+msgctxt "male_npc"
+msgid "Mysterious Stranger"
+msgstr ""
+
+#: game/pro_crit.msg:27100 game/pro_crit.msg:28100 game/pro_crit.msg:28300
+#: game/pro_crit.msg:28500 game/pro_crit.msg:28700 game/scrname.msg:832
+msgid "Mysterious Stranger"
 msgstr ""
 
 #: game/pro_crit.msg:27200 game/scrname.msg:778
@@ -205217,8 +205723,12 @@ msgstr ""
 msgid "Lo Pan"
 msgstr ""
 
-#: game/pro_crit.msg:27800 game/pro_crit.msg:27900 game/scrname.msg:866
-#: game/scrname.msg:1121
+#: game/pro_crit.msg:27800 game/scrname.msg:866 game/scrname.msg:1121
+msgid "Hubologist"
+msgstr ""
+
+#: game/pro_crit.msg:27900
+msgctxt "female_npc"
 msgid "Hubologist"
 msgstr ""
 
@@ -205262,7 +205772,12 @@ msgstr ""
 msgid "Dr. Fung"
 msgstr ""
 
-#: game/pro_crit.msg:29800 game/pro_crit.msg:29900
+#: game/pro_crit.msg:29800
+msgid "Kid"
+msgstr ""
+
+#: game/pro_crit.msg:29900
+msgctxt "female_npc"
 msgid "Kid"
 msgstr ""
 
@@ -205278,11 +205793,21 @@ msgstr ""
 msgid "Shi Guard"
 msgstr ""
 
-#: game/pro_crit.msg:30300 game/pro_crit.msg:30400
+#: game/pro_crit.msg:30300
 msgid "Shi Peasant"
 msgstr ""
 
-#: game/pro_crit.msg:30500 game/pro_crit.msg:30600
+#: game/pro_crit.msg:30400
+msgctxt "female_npc"
+msgid "Shi Peasant"
+msgstr ""
+
+#: game/pro_crit.msg:30500
+msgid "Lo Pan Peasant"
+msgstr ""
+
+#: game/pro_crit.msg:30600
+msgctxt "female_npc"
 msgid "Lo Pan Peasant"
 msgstr ""
 
@@ -205490,8 +206015,12 @@ msgstr ""
 msgid "Shadow-Who-Walks"
 msgstr ""
 
-#: game/pro_crit.msg:36200 game/pro_crit.msg:36300 game/scrname.msg:1090
-#: game/scrname.msg:1091
+#: game/pro_crit.msg:36200 game/scrname.msg:1090
+msgctxt "female_npc"
+msgid "Punk"
+msgstr ""
+
+#: game/pro_crit.msg:36300 game/scrname.msg:1091
 msgid "Punk"
 msgstr ""
 
@@ -206339,6 +206868,7 @@ msgid "A medium sized energy production unit. Self-contained fusion plant."
 msgstr ""
 
 #: game/pro_item.msg:4000
+msgctxt "item_name"
 msgid "Stimpak"
 msgstr ""
 
@@ -206391,6 +206921,7 @@ msgid "An average sized bag. Made from weaved brahmin hairs."
 msgstr ""
 
 #: game/pro_item.msg:4700
+msgctxt "item_name"
 msgid "First Aid Kit"
 msgstr ""
 
@@ -206401,6 +206932,7 @@ msgid ""
 msgstr ""
 
 #: game/pro_item.msg:4800
+msgctxt "item_name"
 msgid "RadAway"
 msgstr ""
 
@@ -206438,7 +206970,8 @@ msgid ""
 "substance kieselguhr. Includes a timer."
 msgstr ""
 
-#: game/pro_item.msg:5200 game/pro_item.msg:20700
+#: game/pro_item.msg:5200
+msgctxt "inactive_item"
 msgid "Geiger Counter"
 msgstr ""
 
@@ -206449,6 +206982,7 @@ msgid ""
 msgstr ""
 
 #: game/pro_item.msg:5300
+msgctxt "item_name"
 msgid "Mentats"
 msgstr ""
 
@@ -206458,11 +206992,13 @@ msgid ""
 "speeds other mental processes. Highly addictive."
 msgstr ""
 
-#: game/pro_item.msg:5400 game/pro_item.msg:21000
+#: game/pro_item.msg:5400
+msgctxt "inactive_item"
 msgid "Stealth Boy"
 msgstr ""
 
-#: game/pro_item.msg:5401 game/pro_item.msg:21001
+#: game/pro_item.msg:5401
+msgctxt "inactive_item"
 msgid ""
 "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
 "field that transmits the reflected light from one side of an object to the "
@@ -206507,7 +207043,8 @@ msgid ""
 "very poor condition."
 msgstr ""
 
-#: game/pro_item.msg:5900 game/pro_item.msg:20800
+#: game/pro_item.msg:5900
+msgctxt "inactive_item"
 msgid "Motion Sensor"
 msgstr ""
 
@@ -206630,7 +207167,8 @@ msgid ""
 "is still in good condition."
 msgstr ""
 
-#: game/pro_item.msg:7900 game/pro_item.msg:20500 game/pro_misc.msg:2400
+#: game/pro_item.msg:7900
+msgctxt "inactive_item"
 msgid "Flare"
 msgstr ""
 
@@ -206703,6 +207241,7 @@ msgid ""
 msgstr ""
 
 #: game/pro_item.msg:8700
+msgctxt "item_name"
 msgid "Buffout"
 msgstr ""
 
@@ -206737,6 +207276,7 @@ msgid "A basic backpack, with optional carrying straps."
 msgstr ""
 
 #: game/pro_item.msg:9100
+msgctxt "item_name"
 msgid "Doctor's Bag"
 msgstr ""
 
@@ -206880,6 +207420,7 @@ msgid "A collection of strange bones."
 msgstr ""
 
 #: game/pro_item.msg:10900
+msgctxt "item_name"
 msgid "Rad-X"
 msgstr ""
 
@@ -206889,6 +207430,7 @@ msgid ""
 msgstr ""
 
 #: game/pro_item.msg:11000
+msgctxt "item_name"
 msgid "Psycho"
 msgstr ""
 
@@ -206940,6 +207482,10 @@ msgid ""
 "A Super Sledgehammer, manufactured by the Brotherhood of Steel, using the "
 "finest weapons technology available. Includes a kinetic energy storage "
 "device, to increase knockback. Min ST: 5."
+msgstr ""
+
+#: game/pro_item.msg:11600
+msgid "Ripper"
 msgstr ""
 
 #: game/pro_item.msg:11601
@@ -207111,6 +207657,7 @@ msgid ""
 msgstr ""
 
 #: game/pro_item.msg:14400
+msgctxt "item_name"
 msgid "Super Stimpak"
 msgstr ""
 
@@ -207374,6 +207921,10 @@ msgstr ""
 msgid "Box"
 msgstr ""
 
+#: game/pro_item.msg:20500 game/pro_misc.msg:2400
+msgid "Flare"
+msgstr ""
+
 #: game/pro_item.msg:20501
 msgid ""
 "A flare. Creates light for a short period of time. The paper is a little "
@@ -207386,10 +207937,18 @@ msgid ""
 "substance kieselguhr. Includes a timer, which is ticking."
 msgstr ""
 
+#: game/pro_item.msg:20700
+msgid "Geiger Counter"
+msgstr ""
+
 #: game/pro_item.msg:20701
 msgid ""
 "A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and "
 "strength of radiation fields. It is on."
+msgstr ""
+
+#: game/pro_item.msg:20800
+msgid "Motion Sensor"
 msgstr ""
 
 #: game/pro_item.msg:20801
@@ -207403,6 +207962,17 @@ msgstr ""
 msgid ""
 "A chunk of Cordex, a military brand of plastic explosives. Highly stable, "
 "very destructive. Includes a timer, which is ticking."
+msgstr ""
+
+#: game/pro_item.msg:21000
+msgid "Stealth Boy"
+msgstr ""
+
+#: game/pro_item.msg:21001
+msgid ""
+"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
+"field that transmits the reflected light from one side of an object to the "
+"other."
 msgstr ""
 
 #: game/pro_item.msg:21101
@@ -208445,6 +209015,7 @@ msgid "These pills are used by people with heart problems."
 msgstr ""
 
 #: game/pro_item.msg:33400
+msgctxt "item_name"
 msgid "Poison"
 msgstr ""
 
@@ -216469,6 +217040,11 @@ msgstr ""
 msgid "Mom"
 msgstr ""
 
+#: game/scrname.msg:156 game/scrname.msg:222
+msgctxt "generic_npc"
+msgid "Villager"
+msgstr ""
+
 #: game/scrname.msg:157
 msgid "Slave Run"
 msgstr ""
@@ -216550,6 +217126,10 @@ msgstr ""
 
 #: game/scrname.msg:184
 msgid "Jenny"
+msgstr ""
+
+#: game/scrname.msg:185 game/scrname.msg:1203
+msgid "Slim"
 msgstr ""
 
 #: game/scrname.msg:187
@@ -216893,6 +217473,10 @@ msgstr ""
 msgid "Slaves"
 msgstr ""
 
+#: game/scrname.msg:402 game/scrname.msg:1300
+msgid "Scorpion"
+msgstr ""
+
 #: game/scrname.msg:410
 msgid "Corvega"
 msgstr ""
@@ -216947,6 +217531,10 @@ msgstr ""
 
 #: game/scrname.msg:441
 msgid "Fluffer"
+msgstr ""
+
+#: game/scrname.msg:443
+msgid "Wolf"
 msgstr ""
 
 #: game/scrname.msg:444 game/scrname.msg:1233 game/scrname.msg:1301
@@ -217259,6 +217847,11 @@ msgstr ""
 
 #: game/scrname.msg:583 game/scrname.msg:584
 msgid "Hunter"
+msgstr ""
+
+#: game/scrname.msg:585
+msgctxt "faction_member"
+msgid "Ranger"
 msgstr ""
 
 #: game/scrname.msg:591 game/scrname.msg:597 game/scrname.msg:599
@@ -217732,6 +218325,11 @@ msgstr ""
 
 #: game/scrname.msg:858
 msgid "Kerith"
+msgstr ""
+
+#: game/scrname.msg:863 game/scrname.msg:1215
+msgctxt "generic_npc"
+msgid "Prospector"
 msgstr ""
 
 #: game/scrname.msg:864
@@ -219121,6 +219719,10 @@ msgstr ""
 
 #: game/trait.msg:100
 msgid "Fast Metabolism"
+msgstr ""
+
+#: game/trait.msg:101
+msgid "Bruiser"
 msgstr ""
 
 #: game/trait.msg:102

@@ -15,7 +15,7 @@
 {115}{}{Céllövő}
 {116}{}{Csendes futás}
 {117}{}{Túlélő}
-{118}{}{Ügyes kereskedő}
+{118}{perk}{Ügyes kereskedő}
 {119}{}{Művelt}
 {120}{}{Gyógyító}
 {121}{}{Kincskereső}
@@ -44,7 +44,7 @@
 {144}{}{Nyomkereső}
 {145}{}{Állatbarát}
 {146}{}{Felderítő}
-{147}{}{Titokzatos idegen}
+{147}{perk}{Titokzatos idegen}
 {148}{}{Cserkész}
 {149}{}{Gyors zsebek}
 {150}{}{Jó társalgó}
@@ -56,21 +56,21 @@
 {156}{}{Mentats Addiction}
 {157}{}{Psycho Addiction}
 {158}{}{RadAway Addiction}
-{159}{}{Nagy távolságú fegyver}
-{160}{}{Pontos fegyver}
-{161}{}{Páncéltörő fegyver}
+{159}{perk_name}{Nagy távolságú fegyver}
+{160}{perk_name}{Pontos fegyver}
+{161}{perk_name}{Páncéltörő fegyver}
 {162}{}{Fegyver-visszarúgás}
-{163}{}{Erőpáncél}
+{163}{perk_name}{Erőpáncél}
 {164}{}{Harci páncél}
-{165}{}{Távcsöves fegyver}
-{166}{}{Gyorsabb újratöltés}
-{167}{}{Éjjellátós fegyver}
-{168}{}{Tüzes fegyver}
-{169}{}{Fejlesztett páncél I}
-{170}{}{Fejlesztett páncél II}
+{165}{perk_name}{Távcsöves fegyver}
+{166}{perk_name}{Gyorsabb újratöltés}
+{167}{perk_name}{Éjjellátós fegyver}
+{168}{perk_name}{Tüzes fegyver}
+{169}{perk_name}{Fejlesztett páncél I}
+{170}{perk_name}{Fejlesztett páncél II}
 {171}{}{Jet Addiction}
 {172}{}{Tragic Addiction}
-{173}{}{Páncél karizma}
+{173}{perk_name}{Páncél karizma}
 {174}{}{Gekkónyúzó}
 {175}{}{Dermális páncél}
 {176}{}{Dermális páncél II.}
@@ -115,7 +115,7 @@
 {215}{}{Autodoki által lecsökkent életerő}
 {216}{}{Autodoki által lecsökkent életerő II}
 {217}{}{Szakavatott ürülékkutató}
-{218}{}{Fegyver általi kiütés}
+{218}{perk_name}{Fegyver általi kiütés}
 {219}{}{Balszerencse}
 {1101}{}{A Megfigyeléssel minden lényről részletes információt kapsz, ha megvizsgálod őket. Láthatod, hogy pontosan hány életpontja van, és milyen fegyvert tart a kezében.}
 {1102}{}{You have learned the secret arts of the East, or you just punch faster. In any case, your hand-to-hand and melee attacks cost 1 AP less to perform.}
@@ -227,12 +227,12 @@
 {1208}{}{Te is részesültél a Menedékváros által nyújtott orvosi képzésben.}
 {1209}{}{Your hit points have been enhanced a little by repeated drunkeness.}
 {1210}{}{Your hit points have been enhanced a little more by repeated drunkeness.}
-{1211}{}{Your hit points have been lowered slightly by repeated drunkeness.}
+{1211}{rank_one}{Your hit points have been lowered slightly by repeated drunkeness.}
 {1212}{}{Your hit points have been lowered slightly by repeated drunkeness.}
 {1213}{}{Az autodoki rendszeres használata kevéssel növelte az életpontjaidat.}
 {1214}{}{Az autodoki rendszeres használata kicsivel tovább növelte az életpontjaidat.}
-{1215}{}{Az autodoki rendszeres haszálata kevéssel csökkentette az életpontjaidat.}
-{1216}{}{Az autodoki rendszeres haszálata kevéssel csökkentette az életpontjaidat.}
+{1215}{rank_one}{Az autodoki rendszeres használata kevéssel csökkentette az életpontjaidat.}
+{1216}{}{Az autodoki rendszeres használata tovább csökkentette az életpontjaidat.}
 {1217}{}{Ez a képesség talán még a nyelvezeteden is meglátszik majd!}
 {1218}{}{Fegyver általi kiütés}
 {1219}{}{A jó hír az, hogy körülötted mindenki többször vét kritikus hibát csatában, a rossz hír az, hogy te is!}

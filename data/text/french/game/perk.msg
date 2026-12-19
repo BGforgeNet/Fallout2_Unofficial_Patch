@@ -15,7 +15,7 @@
 {115}{}{Tireur d'élite}
 {116}{}{Course silencieuse}
 {117}{}{Survivant}
-{118}{}{Marchande endurcie}
+{118}{perk}{Maître marchand}
 {119}{}{Erudit}
 {120}{}{Guérisseur}
 {121}{}{Découvreur de trésor}
@@ -44,7 +44,7 @@
 {144}{}{Pionnier}
 {145}{}{Ami des animaux}
 {146}{}{Eclaireur}
-{147}{}{Etrangère mystérieuse}
+{147}{perk}{Etranger mystérieux}
 {148}{}{Commando}
 {149}{}{Poches}
 {150}{}{Beau parleur}
@@ -56,21 +56,21 @@
 {156}{}{Dépendance au Mentats}
 {157}{}{Dépendance au Psycho}
 {158}{}{Dépendance à l'Anti-Rad}
-{159}{}{Armes à longue portée}
-{160}{}{Armes de précision}
-{161}{}{Armes pénétrantes}
+{159}{perk_name}{Armes à longue portée}
+{160}{perk_name}{Armes de précision}
+{161}{perk_name}{Armes pénétrantes}
 {162}{}{Armes contondantes (Pousser)}
-{163}{}{SuperArmure}
+{163}{perk_name}{SuperArmure}
 {164}{}{Armure de combat}
-{165}{}{Arme à lunette}
-{166}{}{Arme à recharge rapide}
-{167}{}{Arme avec viseur de nuit}
-{168}{}{Arme lance-flamme (Torche Humaine)}
-{169}{}{Armure avancée I}
-{170}{}{Armure avancée II}
+{165}{perk_name}{Arme à lunette}
+{166}{perk_name}{Arme à recharge rapide}
+{167}{perk_name}{Arme avec viseur de nuit}
+{168}{perk_name}{Arme lance-flamme (Torche Humaine)}
+{169}{perk_name}{Armure avancée I}
+{170}{perk_name}{Armure avancée II}
 {171}{}{Dépendance au Jet}
 {172}{}{Dépendance aux cartes Tragic}
-{173}{}{Charisme d'armure}
+{173}{perk_name}{Charisme d'armure}
 {174}{}{Ecorchage de gecko}
 {175}{}{Armure à impact dermique}
 {176}{}{Meilleure attaque à impact dermique}
@@ -102,7 +102,7 @@
 {202}{}{Pyromane}
 {203}{}{Récupération rapide}
 {204}{}{Vendeur}
-{205}{}{Mur de pierre}
+{205}{}{Muraille}
 {206}{}{Voleur}
 {207}{}{Manipulation des armes}
 {208}{}{Entraînement de la Cité}
@@ -115,7 +115,7 @@
 {215}{}{PI réduits par l'autodoc}
 {216}{}{PI réduits par l'autodoc II}
 {217}{}{Expéditeur d'Excréments Expert}
-{218}{}{Chances de K.O accrues avec l'utilisation d'une arme.}
+{218}{perk_name}{Chances de K.O accrues avec l'utilisation d'une arme.}
 {219}{}{La-Poisse}
 {1101}{}{Grâce à l'Intuition, tu recevras des informations détaillées sur toutes les créatures que tu examineras. Tu peux ainsi connaître leur nombre exact de points d'impact et obtenir des informations sur leurs armes.}
 {1102}{}{You have learned the secret arts of the East, or you just punch faster. In any case, your hand-to-hand and melee attacks cost 1 AP less to perform.}
@@ -194,7 +194,7 @@
 {1175}{}{Tu possèdes une protection inhérente contre les attaques physiques.}
 {1176}{}{Tu possèdes une protection inhérente supplémentaire contre les attaques physiques.}
 {1177}{}{Tu possèdes une protection inhérente contre les attaques thermiques.}
-{1178}{}{Tu possèdes une protection inhérente supplémentaire contre les attaques physiques.}
+{1178}{}{Tu possèdes une protection inhérente supplémentaire contre les attaques thermiques.}
 {1179}{}{Tu as acquis une résistance de +10 % au poison et aux radiations.}
 {1180}{}{Avec cette aptitude, tu ajoutes +1 à ta force lorsque tu descends sous la moitié du maximum de tes points d'impact.}
 {1181}{}{Tu es plus alerte à l'extérieur et tes ennemis risquent moins de te surprendre. Avec cette aptitude, tu ajoutes +3 à ta perception pour déterminer le placement (Séquence) lors des rencontres aléatoires.}
@@ -227,11 +227,11 @@
 {1208}{}{Tu as reçu une formation médicale à la Cité de l'Abri.}
 {1209}{}{Tes points d'impact sont quelque peu accrus par ton ivrognerie.}
 {1210}{}{Tes points d'impact sont accrus encore un peu plus par ton ivrognerie.}
-{1211}{}{Tes points d'impact sont réduits encore un peu plus par ton ivrognerie.}
+{1211}{rank_one}{Tes points d'impact sont quelque peu réduits par ton ivrognerie.}
 {1212}{}{Tes points d'impact sont réduits encore un peu plus par ton ivrognerie.}
 {1213}{}{Tes points d'impact sont quelque peu accrus par l'usage répété de l'autodoc.}
 {1214}{}{Tes points d'impact sont accrus encore un peu plus par l'usage répété de l'autodoc.}
-{1215}{}{Tes points d'impact sont réduits encore un peu plus par l'usage répété de l'autodoc.}
+{1215}{rank_one}{Tes points d'impact sont quelque peu réduits par l'usage répété de l'autodoc.}
 {1216}{}{Tes points d'impact sont réduits encore un peu plus par l'usage répété de l'autodoc.}
 {1217}{}{Tu sais sortir des bouses comme les meilleurs.}
 {1218}{}{Chances de K.O accrues avec l'utilisation d'une arme.}

@@ -76,7 +76,7 @@
 {3801}{}{Una pequeña unidad autónoma de almacenamiento de energía.}
 {3900}{}{Células MF}
 {3901}{}{Una unidad de producción de energía de tamaño medio. Con reactor de fusión autónomo.}
-{4000}{}{Estimulante}
+{4000}{item_name}{Estimulante}
 {4001}{}{Un producto químico curativo. Cuando se inyecta, la sustancia química cura inmediatamente heridas menores.}
 {4100}{}{Dinero}
 {4101}{}{Moneda de curso legal en el Yermo.}
@@ -90,9 +90,9 @@
 {4501}{}{Un cuchillo específicamente equilibrado para ser lanzado. Hecho de titanio, y afilado con láser. Min FU: 3.}
 {4600}{}{Maleta}
 {4601}{}{Una bolsa de tamaño medio. Hecha con tejido de pelo de brahmin.}
-{4700}{}{Botiquín de 1º Auxilios}
+{4700}{item_name}{Botiquín de 1º Auxilios}
 {4701}{}{Un pequeño kit que contiene equipamiento médico básico. Vendas, gasas, spray antiséptico, y más.}
-{4800}{}{RadAway}
+{4800}{item_name}{RadAway}
 {4801}{}{Una solución química que enlaza con las partículas radiactivas y las elimina de tu sistema. Necesita tiempo para que funcione.}
 {4900}{}{Antídoto}
 {4901}{}{Una botella que contiene un antídoto casero para el veneno. Un líquido espeso con trozos de carne de escorpiones rad.}
@@ -100,12 +100,12 @@
 {5001}{}{Esto es un objeto reservado. NO USAR.}
 {5100}{}{Dinamita}
 {5101}{}{Un explosivo de alta potencia, elaborado al mezclar la nitroglicerina con una sustancia absorbente llamada kiselguhr. Incluye un temporizador.}
-{5200}{}{Contador Geiger}
+{5200}{inactive_item}{Contador Geiger}
 {5201}{}{Un modelo C-Radz de contador Geiger, de Wattz Electronics. Detecta la presencia y la intensidad de los campos radiactivos.}
-{5300}{}{Mentats}
+{5300}{item_name}{Mentats}
 {5301}{}{Una caja de píldoras que alteran la mente. Incrementa las funciones relacionadas con la memoria, y la velocidad de otros procesos mentales. Altamente adictiva.}
-{5400}{}{Sigilante}
-{5401}{}{Un dispositivo personal de sigilo Stealth Boy 3001, de RobCo. Genera un campo modulado que transmite la luz reflejada de la cara de un objeto sobre otra.}
+{5400}{inactive_item}{Sigilante}
+{5401}{inactive_item}{Un dispositivo personal de sigilo Stealth Boy 3001, de RobCo. Genera un campo modulado que transmite la luz reflejada de la cara de un objeto sobre otra.}
 {5500}{}{Chip De Agua}
 {5501}{}{Un chip de agua de Vault-Tec. Normalmente se empaquetan en grupos de cinco por caja.}
 {5600}{}{Chapas de identificación}
@@ -114,7 +114,7 @@
 {5701}{}{Un pequeño micrófono y dispositivo de trasmisión.}
 {5800}{}{Holodisco}
 {5801}{}{Una holodisco de Wattz Electronics. Este disco en particular parece estar en muy malas condiciones.}
-{5900}{}{Sensor de movimiento}
+{5900}{inactive_item}{Sensor de movimiento}
 {5901}{}{Un sensor de movimiento modelo C-U de Wattz Electronics. Detecta el movimiento de la materia biológica a varios metros de distancia usando un radar sintonizado. Tener uno en tu inventario también te ayudará a evitar encuentros al aire libre (+20% a la habilidad Supervivencia).}
 {6000}{}{Estantería}
 {6001}{}{Una estantería de madera.}
@@ -154,7 +154,7 @@
 {7701}{}{Una ganzúa electrónica Micromanipulator FingerStuff de Wattz Electronics. Para librarse de cerraduras electrónicas y aparatos de seguridad.}
 {7800}{}{Cuadro borroso}
 {7801}{}{Una imagen de un cantante. Obviamente, muy antigua. La imagen tiene un tacto áspero y se mantiene en buenas condiciones.}
-{7900}{}{Bengala}
+{7900}{inactive_item}{Bengala}
 {7901}{}{Una bengala. Crea luz durante un corto periodo de tiempo. El papel está un poco usado, pero por lo demás está en buenas condiciones. Gira la parte superior para activarla.}
 {8000}{}{Libro de primeros auxilios}
 {8001}{}{Un libro de estudio sobre los conceptos y la práctica de los primeros auxilios.}
@@ -170,7 +170,7 @@
 {8501}{}{Un trozo de Cordex, una marca militar de explosivo plástico. Altamente inestable, y muy destructivo. Incluye un temporizador.}
 {8600}{}{Manual del explorador}
 {8601}{}{Un libro de ideales y consejos para exploradores. Contiene mucha información práctica respecto a la vida en el exterior.}
-{8700}{}{Musculeína}
+{8700}{item_name}{Musculeína}
 {8701}{}{Esteroides altamente avanzados. Mientras hacen efecto, incrementan la fuerza y los reflejos. Muy adictivos.}
 {8800}{}{Reloj}
 {8801}{}{Un reloj caro. En realidad no funciona, pero sigue pareciendo bonito.}
@@ -178,7 +178,7 @@
 {8901}{}{Un motor eléctrico de 40CV.}
 {9000}{}{Mochila}
 {9001}{}{Una mochila sencilla, con correas opcionales.}
-{9100}{}{Maletín de Médico}
+{9100}{item_name}{Maletín de Médico}
 {9101}{}{Esta bolsa marrón contiene instrumentos y productos químicos que usan los médicos en el ejercicio de su profesión.}
 {9200}{}{Cola de escorpión}
 {9201}{}{La cola cortada de un escorpión rad.}
@@ -214,9 +214,9 @@
 {10701}{}{Una colección de extraños huesos.}
 {10800}{}{Huesos}
 {10801}{}{Una colección de extraños huesos.}
-{10900}{}{Rad-X}
+{10900}{item_name}{Rad-X}
 {10901}{}{Producto químico anti-radiación que debe tomarse antes de la exposición. No tiene efectos secundarios conocidos.}
-{11000}{}{Psico}
+{11000}{item_name}{Psico}
 {11001}{}{Un elemento especial lleno de extraños y desconocidos componentes químicos de probable origen militar. Se supone que incrementa el potencial de combate de un soldado.}
 {11100}{}{.44 mágnum CM}
 {11101}{}{Munición de calibre .44 para mágnum, con chaqueta metálica.}
@@ -284,7 +284,7 @@
 {14201}{}{Una insignia con la forma del símbolo de los Niños de la Catedral. En un lado notas unas protuberancias y hendiduras que casi te recuerdan a una llave.}
 {14300}{}{Rifle francotirador}
 {14301}{}{Un rifle francotirador DKS-501. Un excelente arma de largo alcance. Originalmente de calibre .308, pero se ha modificado a un calibre más común, el .223. Min FU: 5.}
-{14400}{}{Superestimulante}
+{14400}{item_name}{Superestimulante}
 {14401}{}{Un avanzado producto químico curativo. Muy potente. Los superestimulantes producirán una pequeña cantidad de daño después de un periodo de tiempo, debido a la potencia de los productos químicos utilizados.}
 {14500}{}{Estantería}
 {14501}{}{Una estantería de madera.}
@@ -654,7 +654,7 @@
 {33201}{}{Esta ametralladora llenó los arsenales de la Guardia Nacional después de que el Ejército la reemplazara por armas más modernas. Sin embargo, la "Ametralladora Grasienta" era sencilla y barata de fabricar, por lo que aún hay bastantes en uso. Min FU: 4.}
 {33300}{}{Píldoras para el corazón}
 {33301}{}{Estas píldoras las usan las personas con problemas de corazón.}
-{33400}{}{Veneno}
+{33400}{item_name}{Veneno}
 {33401}{}{Una jeringuilla llena de un potente veneno.}
 {33500}{}{Maletín de Moore}
 {33501}{}{Thomas Moore te pidió que llevases este maletín de piel de brahmin a la Familia Bishop en Nuevo Reno. Tiene una cerradura de seguridad, y parece que no puedes abrirlo.}

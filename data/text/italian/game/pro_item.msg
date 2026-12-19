@@ -76,7 +76,7 @@
 {3801}{}{Una piccola unita' autonoma per lo stoccaggio di energia.}
 {3900}{}{Cella a Micro-Fusione}
 {3901}{}{Un'unita' di produzione d'energia di medie dimensioni. Centrale a fusione autonoma.}
-{4000}{}{Stimpak}
+{4000}{item_name}{Stimpak}
 {4001}{}{Un farmaco curativo. Quando iniettato, il farmaco assicura l'immediata guarigione di piccole ferite.}
 {4100}{}{Soldi}
 {4101}{}{Valuta corrente nel mondo delle Lande.}
@@ -90,9 +90,9 @@
 {4501}{}{Un coltello, bilanciato appositamente per il lancio. Costruito in titanio e affilato al laser. Min FZ: 3.}
 {4600}{}{Borsa}
 {4601}{}{Una borsa di media grandezza. Tessuta con peli di brahmin.}
-{4700}{}{Kit di Pronto Soccorso}
+{4700}{item_name}{Kit di Pronto Soccorso}
 {4701}{}{Un piccolo kit contenente dell'equipaggiamento medico di base. Bende, fasce, spray antisettico, e altro.}
-{4800}{}{RadAway}
+{4800}{item_name}{RadAway}
 {4801}{}{Una soluzione chimica che si lega alle particelle radioattive, permettendo all'organismo di eliminarle. Necessita di tempo per funzionare.}
 {4900}{}{Antidoto}
 {4901}{}{Una bottiglia contenente un antidoto fatto in casa. Un liquido latteo con pezzi di radscorpione in sospensione.}
@@ -100,12 +100,12 @@
 {5001}{}{Questo e' un elemento riservato. NON USARE.}
 {5100}{}{Dinamite}
 {5101}{}{Un potente esplosivo, a base di nitroglicerina mischiata con del kieselgur, una sostanza assorbente. E' provvista di un timer.}
-{5200}{}{Contatore Geiger}
+{5200}{inactive_item}{Contatore Geiger}
 {5201}{}{Un contatore Geiger Wattz Electronics modello C-Radz. Rileva la presenza e l'intensita' di campi di radioattivita'.}
-{5300}{}{Mentat}
+{5300}{item_name}{Mentat}
 {5301}{}{Una confezione di droghe alteranti la mente. Aumenta le funzioni legate alla memoria, e velocizza gli altri processi mentali. Alto rischio di dipendenza.}
-{5400}{}{Mimetizzatore}
-{5401}{}{Un meccanismo di occultamento personale RobCo Stealth Boy 3001. Genera un campo modulante che trasmette la luce riflessa da un lato all'altro di un oggetto.}
+{5400}{inactive_item}{Mimetizzatore}
+{5401}{inactive_item}{Un meccanismo di occultamento personale RobCo Stealth Boy 3001. Genera un campo modulante che trasmette la luce riflessa da un lato all'altro di un oggetto.}
 {5500}{}{Chip di depurazione dell'acqua}
 {5501}{}{Questo e' un chip dell'acqua della Vault-Tec. Di solito ogni scatola ne contiene cinque.}
 {5600}{}{Targhette Militari}
@@ -114,7 +114,7 @@
 {5701}{}{Un microfono in miniatura e un dispositivo trasmittente.}
 {5800}{}{Nastro}
 {5801}{}{Un Olodisco Wattz Electronics. Questo nastro in particolare sembra essere davvero in cattive condizioni.}
-{5900}{}{Sensore di Movimento}
+{5900}{inactive_item}{Sensore di Movimento}
 {5901}{}{Un sensore di movimento Wattz Electronics modello C-U. Rileva il movimento di materiale biologico su una distanza di metri usando un dispositivo radar. Averne uno nel tuo inventario ti aiutera' anche ad evitare incontri fuori dei centri abitati (+20% nell'abilita' Escursionista).}
 {6000}{}{Libreria}
 {6001}{}{Una libreria in legno.}
@@ -154,7 +154,7 @@
 {7701}{}{Un grimaldello elettronico Wattz Electronics Micromanipolatore DitaVellutate. Per superare lucchetti elettronici e dispositivi di sicurezza.}
 {7800}{}{Dipinto Rovinato}
 {7801}{}{L'immagine di un cantante. Ovviamente, molto vecchia. L'immagine ha un rivestimento in feltro ancora in buone condizioni.}
-{7900}{}{Torcia Chimica}
+{7900}{inactive_item}{Torcia Chimica}
 {7901}{}{Una torcia chimica. Fornisce luce per brevi periodi di tempo. La carta e' un po' rovinata, ma per il resto e' in buone condizioni. Gira la punta per accenderla.}
 {8000}{}{Manuale di Pronto Soccorso}
 {8001}{}{Un libro per studenti che descrive i concetti base e l'uso pratico delle abilita' di Pronto Soccorso.}
@@ -170,7 +170,7 @@
 {8501}{}{Un pezzo di Cordex, una marca militare di esplosivi al plastico. Altamente stabile, molto distruttivo. E' provvisto di un timer.}
 {8600}{}{Manuale Scout}
 {8601}{}{Un libro sui metodi e gli ideali degli Scout. Informazioni molto utili su come vivere all'aperto.}
-{8700}{}{Buffout}
+{8700}{item_name}{Buffout}
 {8701}{}{Steroidi altamente avanzati. Per il periodo d'efficacia, aumentano forza e riflessi. Alto rischio di dipendenza.}
 {8800}{}{Orologio}
 {8801}{}{Un orologio costoso. In realta' non funziona, ma e' comunque bello.}
@@ -178,7 +178,7 @@
 {8901}{}{Un motore elettrico da 40cv.}
 {9000}{}{Zaino}
 {9001}{}{Uno zaino normale, con cinghie rimovibili.}
-{9100}{}{Borsa del Dottore}
+{9100}{item_name}{Borsa del Dottore}
 {9101}{}{Questa borsa marrone contiene strumenti e medicine usate dai dottori nell'applicazione della loro arte.}
 {9200}{}{Coda di Scorpione}
 {9201}{}{La coda recisa di un radscorpione.}
@@ -214,9 +214,9 @@
 {10701}{}{Un insieme di strane ossa.}
 {10800}{}{Ossa}
 {10801}{}{Un insieme di strane ossa.}
-{10900}{}{Rad-X}
+{10900}{item_name}{Rad-X}
 {10901}{}{Medicina anti-radiazioni da prendersi prima dell'esposizione. Nessun effetto collaterale conosciuto.}
-{11000}{}{Psycho}
+{11000}{item_name}{Psycho}
 {11001}{}{Una fiala monodose riempita con strane sostanze chimiche di probabile origine militare. Dovrebbe aumentare il potenziale in combattimento di un soldato.}
 {11100}{}{.44 magnum FMJ}
 {11101}{}{Un caricatore di munizioni, calibro .44 magnum, full metal jacket.}
@@ -284,7 +284,7 @@
 {14201}{}{Un distintivo di forma uguale al simbolo dei Figli della Cattedrale. Su un lato noti degli sbalzi e delle dentellature che ti ricordano quelle di una chiave.}
 {14300}{}{Fucile da Cecchino}
 {14301}{}{Un fucile da cecchino DKS-501. Eccellente arma a proiettili a lunga gittata. In origine un calibro .308, questo fucile e' stato modificato per utilizzare il piu' comune calibro .223. Min FZ: 5.}
-{14400}{}{Super Stimpak}
+{14400}{item_name}{Super Stimpak}
 {14401}{}{Una medicina curativa avanzata. Molto potente. I Super Stimpak causano lievi danni sistemici a causa della potenza delle sostanze chimiche utilizzate.}
 {14500}{}{Scaffale}
 {14501}{}{Uno scaffale di legno per riporre libri.}
@@ -654,7 +654,7 @@
 {33201}{}{Questa mitraglietta e' andata a riempire gli arsenali della Guardia Nazionale dopo che l'esercito l'ha sostituita con armi piu' nuove. Tuttavia, la "Grease Gun" era facile ed economica da costruire e percio' ce ne sono ancora un discreto numero in uso. Min FZ: 4.}
 {33300}{}{Pillole per il Cuore}
 {33301}{}{Queste pillole sono usate da persone con problemi cardiaci.}
-{33400}{}{Veleno}
+{33400}{item_name}{Veleno}
 {33401}{}{Una siringa ipodermica piena di un potente veleno.}
 {33500}{}{Valigetta di Moore}
 {33501}{}{Thomas Moore ti ha chiesto di portare questa valigetta in cuoio di brahmin alla famiglia Bishop a New Reno. E' chiusa saldamente a chiave e non sembra che tu riesca ad aprirla.}

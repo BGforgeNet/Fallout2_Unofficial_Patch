@@ -21,7 +21,7 @@
 {115}{}{Sharpshooter}
 {116}{}{Silent Running}
 {117}{}{Survivalist}
-{118}{}{Master Trader}
+{118}{perk}{Master Trader}
 {119}{}{Educated}
 {120}{}{Healer}
 {121}{}{Fortune Finder}
@@ -50,7 +50,7 @@
 {144}{}{Pathfinder}
 {145}{}{Animal Friend}
 {146}{}{Scout}
-{147}{}{Mysterious Stranger}
+{147}{perk}{Mysterious Stranger}
 {148}{}{Ranger}
 {149}{}{Quick Pockets}
 {150}{}{Smooth Talker}
@@ -62,21 +62,21 @@
 {156}{}{Mentats Addiction}
 {157}{}{Psycho Addiction}
 {158}{}{RadAway Addiction}
-{159}{}{Weapon Long Range}
-{160}{}{Weapon Accurate}
-{161}{}{Weapon Penetrate}
+{159}{perk_name}{Weapon Long Range}
+{160}{perk_name}{Weapon Accurate}
+{161}{perk_name}{Weapon Penetrate}
 {162}{}{Weapon Knockback}
-{163}{}{Powered Armor}
+{163}{perk_name}{Powered Armor}
 {164}{}{Combat Armor}
-{165}{}{Weapon Scope Range}
-{166}{}{Weapon Fast Reload}
-{167}{}{Weapon Night Sight}
-{168}{}{Weapon Flameboy}
-{169}{}{Armor Advanced I}
-{170}{}{Armor Advanced II}
+{165}{perk_name}{Weapon Scope Range}
+{166}{perk_name}{Weapon Fast Reload}
+{167}{perk_name}{Weapon Night Sight}
+{168}{perk_name}{Weapon Flameboy}
+{169}{perk_name}{Armor Advanced I}
+{170}{perk_name}{Armor Advanced II}
 {171}{}{Jet Addiction}
 {172}{}{Tragic Addiction}
-{173}{}{Armor Charisma}
+{173}{perk_name}{Armor Charisma}
 {174}{}{Gecko Skinning}
 {175}{}{Dermal Impact Armor}
 {176}{}{Dermal Impact Asslt. Enhance.}
@@ -121,7 +121,7 @@
 {215}{}{Auto-Doc Lowered hit points}
 {216}{}{Auto-Doc Lowered hit points II}
 {217}{}{Expert Excrement Expeditor}
-{218}{}{Weapon Enhanced Knockout}
+{218}{perk_name}{Weapon Enhanced Knockout}
 {219}{}{Jinxed}
 
 #
@@ -237,11 +237,11 @@
 {1208}{}{You have received the Vault City medical training.}  # Vault City Training
 {1209}{}{Your hit points have been enhanced a little by repeated drunkeness.}  # Alcohol Enhanced hit points
 {1210}{}{Your hit points have been enhanced a little more by repeated drunkeness.}  # Alcohol Enhanced hit points II
-{1211}{}{Your hit points have been lowered slightly by repeated drunkeness.}  # Alcohol Lowered hit points
+{1211}{rank_one}{Your hit points have been lowered slightly by repeated drunkeness.}  # Alcohol Lowered hit points
 {1212}{}{Your hit points have been lowered slightly by repeated drunkeness.}  # Alcohol Lowered hit points II
 {1213}{}{Your hit points have been enhanced a little by repeated use of the Auto-Doc.}  # Auto-Doc Enhanced hit points !!! Seraph's Fix: changed 1209 to 1213
 {1214}{}{Your hit points have been enhanced a little more by repeated use of the Auto-Doc.}  # Auto-Doc Enhanced hit points II !!! Seraph's Fix: changed 1210 to 1214
-{1215}{}{Your hit points have been lowered slightly by repeated use of the Auto-Doc.}  # Auto-Doc Lowered hit points !!! Seraph's Fix: changed 1211 to 1215
+{1215}{rank_one}{Your hit points have been lowered slightly by repeated use of the Auto-Doc.}  # Auto-Doc Lowered hit points !!! Seraph's Fix: changed 1211 to 1215
 {1216}{}{Your hit points have been lowered slightly by repeated use of the Auto-Doc.}  # Auto-Doc Lowered hit points II !!! Seraph's Fix: changed 1212 to 1216
 {1217}{}{You can sling bull with the best of them.}
 {1218}{}{Weapon Enhanced Knockout}

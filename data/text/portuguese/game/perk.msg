@@ -15,7 +15,7 @@
 {115}{}{Atirador}
 {116}{}{Corrida silenciosa}
 {117}{}{Sobrevivente}
-{118}{}{Mestre Comerciante}
+{118}{perk}{Mestre Comerciante}
 {119}{}{Educado}
 {120}{}{Curador}
 {121}{}{Buscador de Fortuna}
@@ -44,7 +44,7 @@
 {144}{}{Desbravador}
 {145}{}{Amigo dos animais}
 {146}{}{Rastreador}
-{147}{}{Estranho Misterioso}
+{147}{perk}{Estranho Misterioso}
 {148}{}{Ranger}
 {149}{}{Bolsos rapidos}
 {150}{}{Charlatao}
@@ -56,21 +56,21 @@
 {156}{}{Viciado em Mentats}
 {157}{}{Viciado em Psycho}
 {158}{}{Viciado em RadAway}
-{159}{}{Arma de longo alcance}
-{160}{}{Precisao da arma}
-{161}{}{Penetracao da arma}
+{159}{perk_name}{Arma de longo alcance}
+{160}{perk_name}{Precisao da arma}
+{161}{perk_name}{Penetracao da arma}
 {162}{}{Recuo da arma}
-{163}{}{Powered Armor}
+{163}{perk_name}{Powered Armor}
 {164}{}{Armadura de Combate}
-{165}{}{Alcance telescopica da arma}
-{166}{}{Recarregamento rapido da arma}
-{167}{}{Visao noturna da arma}
-{168}{}{Arma Lança Chamas}
-{169}{}{Armadura Avançada I}
-{170}{}{Armadura Avançada II}
+{165}{perk_name}{Alcance telescopica da arma}
+{166}{perk_name}{Recarregamento rapido da arma}
+{167}{perk_name}{Visao noturna da arma}
+{168}{perk_name}{Arma Lança Chamas}
+{169}{perk_name}{Armadura Avançada I}
+{170}{perk_name}{Armadura Avançada II}
 {171}{}{Viciado em jet}
 {172}{}{Viciado em Tragic}
-{173}{}{Armadura de Carisma}
+{173}{perk_name}{Armadura de Carisma}
 {174}{}{Esfolador de geckos}
 {175}{}{Armadura de Impacto Dermico}
 {176}{}{Armad. de Impac. Derm. Mel.}
@@ -115,7 +115,7 @@
 {215}{}{HP diminuido por Auto-Doc}
 {216}{}{HP diminuido por Auto-Doc II}
 {217}{}{Especialista em manusear excremento}
-{218}{}{Melhora em nocaute com arma}
+{218}{perk_name}{Melhora em nocaute com arma}
 {219}{}{Azarado}
 {1101}{}{Com a Consciencia, você recebe informaçoes detalhadas sobre qualquer criatura que examinar. Voce ve seus pontos de vida exatos e informaçoes sobre as armas que eles equipam.}
 {1102}{}{Voce aprendeu as artes secretas do Leste, ou simplesmente soca mais rapido. De qualquer forma, seus ataques corpo a corpo te custam 1 PA a menos ao serem executados.}
@@ -193,8 +193,8 @@
 {1174}{}{Voce tem o conhecimento de como esfolar geckos corretamente para conseguir peles.}
 {1175}{}{Voce tem proteçao inerente contra ataques fisicos.}
 {1176}{}{Voce tem proteçao inerente extra contra ataques fisicos.}
-{1177}{}{Voce tem proteçao inerente contra ataques fisicos.}
-{1178}{}{Voce tem proteçao inerente extra contra ataques fisicos.}
+{1177}{}{Você tem proteção inerente contra ataques térmicos.}
+{1178}{}{Você tem proteção inerente extra contra ataques térmicos.}
 {1179}{}{Voce ganhou +10% de resistencia a veneno e radiaçao.}
 {1180}{}{Com este Perk, voce ganha +1 em sua Força quando fica abaixo de 1/2 de seus pontos de vida maximos.}
 {1181}{}{Voce esta mais alerta ao ar livre e os inimigos sao menos propensos a se aproximar de voce. Com este Perk, você recebe +3 em sua percepçao em encontros aleatorios ao determinar a colocaçao.}
@@ -227,11 +227,11 @@
 {1208}{}{Voce recebeu o treinamento medico de Vault City.}
 {1209}{}{Seus pontos de vida foram aumentados um pouco pela embriaguez repetida.}
 {1210}{}{Seus pontos de vida foram aumentados um pouco mais pela embriaguez repetida.}
-{1211}{}{Seus pontos de vida foram ligeiramente reduzidos pela embriaguez repetida.}
+{1211}{rank_one}{Seus pontos de vida foram ligeiramente reduzidos pela embriaguez repetida.}
 {1212}{}{Seus pontos de vida foram ligeiramente reduzidos pela embriaguez repetida.}
 {1213}{}{Seus pontos de vida foram melhorados um pouco pelo uso repetido do Auto-Doc.}
 {1214}{}{Seus pontos de vida foram melhorados um pouco mais pelo uso repetido do Auto-Doc.}
-{1215}{}{Seus pontos de vida foram ligeiramente reduzidos pelo uso repetido do Auto-Doc.}
+{1215}{rank_one}{Seus pontos de vida foram ligeiramente reduzidos pelo uso repetido do Auto-Doc.}
 {1216}{}{Seus pontos de vida foram ligeiramente reduzidos pelo uso repetido do Auto-Doc.}
 {1217}{}{Voce pode recolher merda como o melhor.}
 {1218}{}{Melhora em nocaute com arma}

@@ -76,7 +76,7 @@
 {3801}{}{Une petite unité indépendante de stockage d'énergie.}
 {3900}{}{Cellule à micro fusion}
 {3901}{}{Une unité de production d'énergie de taille moyenne. Centrale autonome à fusion.}
-{4000}{}{Stimpak}
+{4000}{item_name}{Stimpak}
 {4001}{}{Une substance curative. Une fois injecté, ce stimulant permet de soigner les blessures superficielles.}
 {4100}{}{Argent}
 {4101}{}{Monnaie courante dans le monde du désert.}
@@ -90,9 +90,9 @@
 {4501}{}{Un couteau conçu spécifiquement pour le lancer. Composé de titane et affûté au laser. FO min. : 3.}
 {4600}{}{Sac}
 {4601}{}{Un sac de taille moyenne. Tissé à partir de crins de Brahmine.}
-{4700}{}{Trousse de premiers secours}
+{4700}{item_name}{Trousse de premiers secours}
 {4701}{}{Une petite trousse contenant du matériel médical de base. Bandages, couvertures, désinfectant etc.}
-{4800}{}{Anti-Rad}
+{4800}{item_name}{Anti-Rad}
 {4801}{}{Une solution chimique absorbant les particules radioactives pour les faire quitter ton organisme. Nécessite du temps avant de fonctionner.}
 {4900}{}{Antidote}
 {4901}{}{Un flacon contenant un antidote de fabrication artisanale contre le poison. Liquide laiteux avec des morceaux flottants de chair de radscorpion.}
@@ -100,12 +100,12 @@
 {5001}{}{Ceci est un objet réservé. NE PAS UTILISER.}
 {5100}{}{Dynamite}
 {5101}{}{Un explosif puissant, composé de nitroglycérine mélangée avec de la substance absorbante à base de kiselguhr. Comprend une minuterie.}
-{5200}{}{Compteur Geiger (Activé)}
+{5200}{inactive_item}{Compteur Geiger}
 {5201}{}{Un compteur Geiger Wattz Electronics, modèle C-Radz. Cet appareil détecte et indique le taux des radiations.}
-{5300}{}{Mentats}
+{5300}{item_name}{Mentats}
 {5301}{}{Une boîte de pilules stimulantes altérant l'esprit. Augmente les facultés de mémorisation et accélère les autres processus mentaux. Provoque une forte dépendance.}
-{5400}{}{Homme invisible (Activé)}
-{5401}{}{Appareil de furtivité personnel Homme Invisible 3001 de RobCo. Génère un champ de modulation transmettant la lumière réfléchie d'un côté à l'autre d'un objet, ce qui rend son porteur beaucoup plus difficile à voir.}
+{5400}{inactive_item}{Homme invisible}
+{5401}{inactive_item}{Appareil de furtivité personnel Homme Invisible 3001 de RobCo. Génère un champ de modulation transmettant la lumière réfléchie d'un côté à l'autre d'un objet, ce qui rend son porteur beaucoup plus difficile à voir.}
 {5500}{}{Puce d'eau}
 {5501}{}{Une puce d'eau Vault-Tek. En général, on les trouve conditionnées par boîtes de cinq.}
 {5600}{}{Plaques d'identification}
@@ -114,7 +114,7 @@
 {5701}{}{Un appareil d'enregistrement et d'émission miniaturisé.}
 {5800}{}{Bande}
 {5801}{}{Une bande holodisque de Wattz Electronics. Cette bande semble être en particulièrement mauvais état.}
-{5900}{}{Détecteur de mouvements (Activé)}
+{5900}{inactive_item}{Détecteur de mouvements}
 {5901}{}{Un détecteur de mouvements Wattz Electronics, modèle C-U. Détecte les mouvements des créatures biologiques sur plusieurs mètres à la ronde. En avoir un dans ton inventaire t'aidera aussi à éviter les rencontres en extérieur (+20% à la compétence Vie en plein air pour les rencontres en extérieur uniquement ).}
 {6000}{}{Bibliothèque}
 {6001}{}{Une bibliothèque en bois.}
@@ -154,7 +154,7 @@
 {7701}{}{Un passe électronique Micromanipulator FingerStuff de Wattz Electronics. Pour tous les problèmes de verrous électroniques et de systèmes de sécurité.}
 {7800}{}{Peinture floue}
 {7801}{}{L'image d'un chanteur. A l'évidence, très ancien. L'image comporte un revêtement en feutre toujours en bon état.}
-{7900}{}{Fusée éclairante (Allumée)}
+{7900}{inactive_item}{Fusée éclairante}
 {7901}{}{Une fusée éclairante. Produit de la lumière pour une courte période. Le carton est un peu écorné, mais elle est en bon état. Tordre l'extrémité pour l'activer.}
 {8000}{}{Guide de secourisme}
 {8001}{}{Un guide consacré à la théorie et à l'application pratique du secourisme.}
@@ -170,7 +170,7 @@
 {8501}{}{Un morceau de Cordex, une marque militaire d'explosifs au plastic. Très stable, très dévastateur. Comprend une minuterie.}
 {8600}{}{Guide de l'Eclaireur}
 {8601}{}{Un livre sur les méthodes de reconnaissance. Comporte des informations très pratiques pour la vie au grand air.}
-{8700}{}{Buffout}
+{8700}{item_name}{Buffout}
 {8701}{}{Stéroïdes de la nouvelle génération. Tant qu'ils font effet, ils augmentent la force et les réflexes. Très forte dépendance.}
 {8800}{}{Montre}
 {8801}{}{Une montre de grande valeur. Elle ne fonctionne pas vraiment mais elle fait joli.}
@@ -178,7 +178,7 @@
 {8901}{}{Un moteur électrique de 40 chevaux.}
 {9000}{}{Sac à dos}
 {9001}{}{Un sac à dos ordinaire avec des lanières en option.}
-{9100}{}{Sacoche de médecin}
+{9100}{item_name}{Sacoche de médecin}
 {9101}{}{Cette trousse contient des instruments et des produits chimiques utilisés par les médecins dans l'exercice de leur art.}
 {9200}{}{Queue de radscorpion}
 {9201}{}{La queue coupée d'un radscorpion.}
@@ -214,9 +214,9 @@
 {10701}{}{Un gisement d'ossements bizarres.}
 {10800}{}{Os}
 {10801}{}{Un gisement d'ossements bizarres.}
-{10900}{}{Rad-X}
+{10900}{item_name}{Rad-X}
 {10901}{}{Produit anti-radiations à absorber avant toute exposition. Aucun effet secondaire connu. Sans accoutumance.}
-{11000}{}{Psycho}
+{11000}{item_name}{Psycho}
 {11001}{}{Un vecteur unique rempli de produits chimiques inconnus et étranges, probablement d'origine militaire. Supposé améliorer le potentiel de combat d'un soldat.}
 {11100}{}{MEM .44 Magnum}
 {11101}{}{Munitions, calibre .44 Magnum, manchon entièrement métallique.}
@@ -228,7 +228,7 @@
 {11401}{}{Un manipulateur cybernétique, qui à la forme exacte d'une main. Endommagé du fait d'un manque d'expertise au démontage.}
 {11500}{}{Super Marteau}
 {11501}{}{Une Super Massue, fabriquée par la Confrérie de l'Acier, utilisant les dernières technologies en matière d'armement. Comprend un mécanisme de stockage d'énergie cinétique pour renforcer les percussions. FO min. : 5.}
-{11600}{}{l'Eventreur}
+{11600}{}{Ripper}
 {11601}{}{Une lame vibrante Ripper(tm). Alimentée par une petite cellule énergétique, les lames entraînées par une chaîne pénètrent et déchiquettent la cible. FO min : 4.}
 {11700}{}{Fleur}
 {11701}{}{Une très jolie fleur.}
@@ -284,7 +284,7 @@
 {14201}{}{Un badge portant le symbole des Enfants de la Cathédrale. Sur l'un des côtés tu vois des renfoncements et des ergots, rappelant presque une clé.}
 {14300}{}{Fusil d'embuscade}
 {14301}{}{Un fusil d'embuscade DKS-501. Une arme excellente pour les tirs à distance. D'un calibre .308 à l'origine, ce modèle a été ramené au calibre .223, beaucoup plus courant. FO min. : 5.}
-{14400}{}{SuperStimpak}
+{14400}{item_name}{SuperStimpak}
 {14401}{}{Une substance curative évoluée. Très puissante. Les Superstims provoquent quelques dégâts au bout d'une certaine période du fait de la nature puissante du produit chimique utilisé.}
 {14500}{}{Etagère}
 {14501}{}{Une étagère en bois.}
@@ -654,7 +654,7 @@
 {33201}{}{Cette mitraillette, après sa réforme par l'armée, est allée remplir les arsenaux de la Garde Nationale. Mais le « Grease Gun » était simple et peu coûteux à fabriquer, de sorte qu'on en voit encore pas mal en circulation. FO min. : 4.}
 {33300}{}{Pilules pour le coeur}
 {33301}{}{Ces pilules sont destinées aux personnes cardiaques.}
-{33400}{}{Poison}
+{33400}{item_name}{Poison}
 {33401}{}{Une seringue hypodermique pleine de poison.}
 {33500}{}{Valise de Moore}
 {33501}{}{Thomas Moore t'a demandé d'apporter cette valise en peau de Brahmine aux Bishop à New Reno. Elle est fermée à clé, et tu n'arrives pas à l'ouvrir.}
