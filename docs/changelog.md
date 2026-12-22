@@ -51,11 +51,15 @@ Sometimes UPU or RPU may be updated independently, which is why you might see ga
 - Bookshelf corners can no longer be picked up when using carry weight cheats, and using a corner now uses the bookshelf itself.
 - Blackjack hands now follow the gambling roll: the second card was always drawn at random.
 - The included hi-res patch has `EXTRA_WIN_MSG_CHECKS` enabled, to avoid issues in combat on some systems.
+- The included hi-res patch also checks for raw input (`QS_RAWINPUT`).
+- Powered melee and unarmed weapons now have their reload sound.
+- `mods_order.txt` lists Cassidy's Joey Bracken voice as `cassidy_voice_joey_bracken.dat`.
 
 ### Locations
 
 - Arroyo
   - Hakunin and the temple villager now check the stolen-from-shaman and Temple of Trials states only on their own maps, instead of reading an unrelated variable elsewhere.
+  - Fixed the Arroyo Caves ambient sounds list.
 - Broken Hills
   - The doctor now compares a party member's current HP to that member's own max HP, not the player's, when setting the healing price.
 - Den
@@ -84,6 +88,8 @@ Sometimes UPU or RPU may be updated independently, which is why you might see ga
   - Dr. Fung now judges the PC's health by the real HP percentage.
 - Sierra
   - Skynet's betrayal outside the depot now actually happens.
+- Vault City
+  - Cassidy in the party now offers "I wanted to ask you some questions...", and gets a reply line when he joins.
 - Random encounters
   - [Fixed](https://github.com/BGforgeNet/Fallout2_Unofficial_Patch/issues/105) encounter teams:
     - Wolves led by raiders fight on the raiders' side.
@@ -101,6 +107,7 @@ Sometimes UPU or RPU may be updated independently, which is why you might see ga
 ### Localizations
 
 - Translations updated: Czech, French, Hungarian, Italian, Polish, Portuguese, Spanish, Swedish, Vietnamese.
+- Added sfall translations for Czech, French, German, Polish, Portuguese, Russian and Spanish.
 - Italian
   - Added `credits.txt`.
   - "Melee Damage" on the character screen no longer overflows.
