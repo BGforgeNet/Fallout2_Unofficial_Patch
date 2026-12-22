@@ -67,6 +67,7 @@ Sometimes UPU or RPU may be updated independently, which is why you might see ga
 - NCR
   - Sheriff Dumont now [reacts](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/395) when the PC talks Jack into surrendering.
   - Elise can now say her first line about the rangers.
+  - Merk no longer ends a phantom Lenny fight on the Council map, which teleported the PC, offered the Dr. Henry papers job again after it was done and reset what Feargus knows.
 - New Reno
   - Orville Wright no longer turns hostile when the PC is outside his room.
   - T-Ray now restocks small energy cells and micro fusion cells.
