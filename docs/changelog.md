@@ -54,6 +54,8 @@ Sometimes UPU or RPU may be updated independently, which is why you might see ga
 
 ### Locations
 
+- Arroyo
+  - Hakunin and the temple villager now check the stolen-from-shaman and Temple of Trials states only on their own maps, instead of reading an unrelated variable elsewhere.
 - Broken Hills
   - The doctor now compares a party member's current HP to that member's own max HP, not the player's, when setting the healing price.
 - Den
@@ -62,6 +64,8 @@ Sometimes UPU or RPU may be updated independently, which is why you might see ga
   - Vic keeps Repair as his tag skill in his later stages.
 - Gecko
   - [Fixed](https://github.com/BGforgeNet/Fallout2_Unofficial_Patch/issues/168) the keycard in Harold's desk: it is now the pass key instead of the yellow reactor keycard.
+- Klamath
+  - Torr reacts to killed brahmin only on the grazing grounds, instead of reading an unrelated variable elsewhere.
 - Military Base
   - Fixed a script error in Melchior's pets when Melchior is missing.
 - NCR
