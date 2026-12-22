@@ -28,6 +28,7 @@
 #define SCRIPT_REALNAME "rcdrjohn"
 #include "../headers/define.h"
 #include "../headers/reddown.h" // seraph's code
+#include "../sfall/lib.math.h"
 
 #define NAME                    SCRIPT_RCDRJOHN
 #define TOWN_REP_VAR            (GVAR_TOWN_REP_REDDING)
@@ -148,6 +149,8 @@ procedure Node053a;
 #define LVAR_Said_48                    (12)
 #define LVAR_Said_8                     (13)
 #define LVAR_Gave_Antidote              (14)
+#define LVAR_Restock_Time               (15) //added by killap
+#define LVAR_Restock_Time_Fix           (16) //added by killap
 
 /* Imported variables from the Map scripts. These should only be
    pointers and variables that need not be saved. If a variable
@@ -173,6 +176,16 @@ procedure map_enter_p_proc begin
    set_self_team(TEAM_REDDING);
    set_self_ai(AI_DOCTOR);
    Doc_Johnson_Ptr:=self_obj;
+
+   //added by killap - expansion
+   if (unsigned_int_compare(local_var(LVAR_Restock_Time), game_time) < 0) then begin
+      ndebug("Should have restocked");
+      check_restock_item(PID_STIMPAK, 4, 5, 100)
+      check_restock_item(PID_ANTIDOTE, 1, 1, 80)
+      check_restock_item(PID_BOTTLE_CAPS, 123, 200, 50)
+      set_local_var(LVAR_Restock_Time, (random(2,6) * ONE_GAME_DAY) + game_time);
+   end
+   //end added
 
    ndebug("local_var(LVAR_Gave_Antidote) == "+local_var(LVAR_Gave_Antidote));
 

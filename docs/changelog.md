@@ -78,6 +78,7 @@ Sometimes UPU or RPU may be updated independently, which is why you might see ga
   - Renesco's mine reward options no longer depend on a flag that could stay unset.
 - Redding
   - A caravan trip without encounters (Redding and Broken Hills lines) is now [paid](https://github.com/BGforgeNet/Fallout2_Restoration_Project/issues/403) as an average success, not based on the previous trip's losses.
+  - Doc Johnson now restocks his stimpaks, antidote and money every few days, as in RPU.
 - San Francisco
   - Suze stays in her safe spot during combat instead of trying to fight monsters.
   - Dr. Fung now judges the PC's health by the real HP percentage.
