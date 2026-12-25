@@ -64,7 +64,6 @@ procedure Node004;
 procedure Node005;
 procedure Node006;
 procedure Node007;
-procedure Node008;
 
 //~~~~~~~~~~~~~~~~ DESIGN TOOL ENDS HERE
 // The Following lines are for anything that is not needed to be
@@ -279,9 +278,5 @@ end
 procedure Node007 begin
    NMessage(124);
 end
-
-procedure Node008 begin
-end
-
 
 //xxxxxxxxxxxxxxxxxxxx
